@@ -38,6 +38,11 @@ class GapTests(unittest.TestCase):
         _, _, tbd = self.run_gaps([api("Georgetown", "TBD", status="in_progress")], [])
         self.assertEqual(len(tbd), 1)
 
+    def test_tbd_with_saved_game_not_flagged(self):
+        res = [{"date": "2026-11-27", "home": "georgetown", "away": "texas", "neutral": True, "homeScore": 73, "awayScore": 76}]
+        _, _, tbd = self.run_gaps([api("Georgetown", "TBD", status="in_progress")], [], results=res)
+        self.assertEqual(tbd, [])
+
     def test_unmatched_final_flagged(self):
         _, issues, _ = self.run_gaps([api("Navy", "Army")], [])
         self.assertEqual(len(issues), 1)
