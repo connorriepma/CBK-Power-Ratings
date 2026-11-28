@@ -1,86 +1,31 @@
 {
  "games": {
-  "2026-11-28_air-force_brown": {
-   "away": "brown",
-   "date": "2026-11-28",
-   "home": "air-force",
-   "lines": {
-    "Draft Kings": {
-     "open": -2.5,
-     "spread": -2.5,
-     "total": 157.5
-    }
-   }
-  },
-  "2026-11-28_alcorn-st_georgia-tech": {
-   "away": "alcorn-st",
-   "date": "2026-11-28",
-   "home": "georgia-tech",
-   "lines": {
-    "Draft Kings": {
-     "open": -27.5,
-     "spread": -27.5,
-     "total": 162.5
-    }
-   }
-  },
-  "2026-11-28_american_umass-lowell": {
-   "away": "umass-lowell",
-   "date": "2026-11-28",
-   "home": "american",
-   "lines": {
-    "Draft Kings": {
-     "open": -9.5,
-     "spread": -6.5,
-     "total": 140.5
-    }
-   }
-  },
   "2026-11-28_army_rider": {
    "away": "rider",
    "date": "2026-11-28",
    "home": "army",
    "lines": {
+    "Bovada": {
+     "open": -7.5,
+     "spread": -7.5,
+     "total": 136.5
+    },
     "Draft Kings": {
      "open": -8.5,
+     "spread": -6.5,
+     "total": 135.5
+    }
+   }
+  },
+  "2026-11-28_bethune-cookman_san-francisco": {
+   "away": "bethune-cookman",
+   "date": "2026-11-28",
+   "home": "san-francisco",
+   "lines": {
+    "Draft Kings": {
+     "open": -9.5,
      "spread": -9.5,
-     "total": 136.5
-    }
-   }
-  },
-  "2026-11-28_ball-st_southern-indiana": {
-   "away": "ball-st",
-   "date": "2026-11-28",
-   "home": "southern-indiana",
-   "lines": {
-    "Draft Kings": {
-     "open": 3.5,
-     "spread": 3.5,
-     "total": 138.5
-    }
-   }
-  },
-  "2026-11-28_boise-st_north-texas": {
-   "away": "north-texas",
-   "date": "2026-11-28",
-   "home": "boise-st",
-   "lines": {
-    "Draft Kings": {
-     "open": -3.5,
-     "spread": -4.5,
-     "total": 153.5
-    }
-   }
-  },
-  "2026-11-28_bradley_chicago-st": {
-   "away": "chicago-st",
-   "date": "2026-11-28",
-   "home": "bradley",
-   "lines": {
-    "Draft Kings": {
-     "open": -14.5,
-     "spread": -15.5,
-     "total": 128.5
+     "total": 146.5
     }
    }
   },
@@ -89,34 +34,15 @@
    "date": "2026-11-28",
    "home": "penn",
    "lines": {
-    "Draft Kings": {
-     "open": -16.5,
+    "Bovada": {
+     "open": -15.5,
      "spread": -15.5,
      "total": 149.5
-    }
-   }
-  },
-  "2026-11-28_cal-st-bakersfield_northern-arizona": {
-   "away": "northern-arizona",
-   "date": "2026-11-28",
-   "home": "cal-st-bakersfield",
-   "lines": {
+    },
     "Draft Kings": {
-     "open": -5.5,
-     "spread": -5.5,
-     "total": 148.5
-    }
-   }
-  },
-  "2026-11-28_cal-st-fullerton_weber-st": {
-   "away": "weber-st",
-   "date": "2026-11-28",
-   "home": "cal-st-fullerton",
-   "lines": {
-    "Draft Kings": {
-     "open": -12.5,
-     "spread": -11.5,
-     "total": 168.5
+     "open": -16.5,
+     "spread": -13.5,
+     "total": 146.5
     }
    }
   },
@@ -125,94 +51,44 @@
    "date": "2026-11-28",
    "home": "california",
    "lines": {
+    "Bovada": {
+     "open": 7.0,
+     "spread": 7.0,
+     "total": 143.5
+    },
     "Draft Kings": {
      "open": 9.5,
-     "spread": 7.5,
+     "spread": 6.5,
      "total": 143.5
     }
    }
   },
-  "2026-11-28_central-connecticut_navy": {
-   "away": "central-connecticut",
+  "2026-11-28_charleston-southern_morehead-st": {
+   "away": "morehead-st",
    "date": "2026-11-28",
-   "home": "navy",
-   "lines": {
-    "Draft Kings": {
-     "open": -1.5,
-     "spread": 1.5,
-     "total": 127.5
-    }
-   }
-  },
-  "2026-11-28_chattanooga_troy": {
-   "away": "troy",
-   "date": "2026-11-28",
-   "home": "chattanooga",
+   "home": "charleston-southern",
    "lines": {
     "Draft Kings": {
      "open": -3.5,
-     "spread": -4.5,
-     "total": 146.5
-    }
-   }
-  },
-  "2026-11-28_coastal-carolina_western-illinois": {
-   "away": "western-illinois",
-   "date": "2026-11-28",
-   "home": "coastal-carolina",
-   "lines": {
-    "Draft Kings": {
-     "open": -12.5,
-     "spread": -11.5,
-     "total": 140.5
-    }
-   }
-  },
-  "2026-11-28_colgate_vermont": {
-   "away": "colgate",
-   "date": "2026-11-28",
-   "home": "vermont",
-   "lines": {
-    "Draft Kings": {
-     "open": 1.5,
-     "spread": 1.5,
-     "total": 142.5
-    }
-   }
-  },
-  "2026-11-28_columbia_north-florida": {
-   "away": "north-florida",
-   "date": "2026-11-28",
-   "home": "columbia",
-   "lines": {
-    "Draft Kings": {
-     "open": -16.5,
-     "spread": -14.5,
-     "total": 157.5
-    }
-   }
-  },
-  "2026-11-28_delaware-st_north-carolina-a-t": {
-   "away": "delaware-st",
-   "date": "2026-11-28",
-   "home": "north-carolina-a-t",
-   "lines": {
-    "Draft Kings": {
-     "open": -11.5,
-     "spread": -10.5,
-     "total": 141.5
-    }
-   }
-  },
-  "2026-11-28_denver_new-mexico-st": {
-   "away": "denver",
-   "date": "2026-11-28",
-   "home": "new-mexico-st",
-   "lines": {
-    "Draft Kings": {
-     "open": -5.5,
      "spread": -3.5,
-     "total": 143.5
+     "total": 150.5
+    }
+   }
+  },
+  "2026-11-28_creighton_louisville": {
+   "away": "creighton",
+   "date": "2026-11-28",
+   "home": "louisville",
+   "lines": {
+    "Bovada": {
+     "open": -4.5,
+     "spread": -4.5,
+     "total": 160.5
+    },
+    "Draft Kings": {
+     "open": -4.5,
+     "spread": -6.5,
+     "total": 158.5
     }
    }
   },
@@ -221,238 +97,27 @@
    "date": "2026-11-28",
    "home": "drake",
    "lines": {
+    "Bovada": {
+     "open": -5.0,
+     "spread": -5.0,
+     "total": 143.0
+    },
     "Draft Kings": {
      "open": -5.5,
-     "spread": -5.5,
-     "total": 142.5
+     "spread": -4.5,
+     "total": 141.5
     }
    }
   },
-  "2026-11-28_drexel_mount-st-mary-s": {
-   "away": "drexel",
+  "2026-11-28_duquesne_south-carolina-st": {
+   "away": "south-carolina-st",
    "date": "2026-11-28",
-   "home": "mount-st-mary-s",
+   "home": "duquesne",
    "lines": {
     "Draft Kings": {
-     "open": 4.5,
-     "spread": 4.5,
-     "total": 136.5
-    }
-   }
-  },
-  "2026-11-28_east-texas-a-m_marshall": {
-   "away": "east-texas-a-m",
-   "date": "2026-11-28",
-   "home": "marshall",
-   "lines": {
-    "Draft Kings": {
-     "open": -9.5,
-     "spread": -8.5,
-     "total": 146.5
-    }
-   }
-  },
-  "2026-11-28_eastern-illinois_northern-illinois": {
-   "away": "northern-illinois",
-   "date": "2026-11-28",
-   "home": "eastern-illinois",
-   "lines": {
-    "Draft Kings": {
-     "open": 10.5,
-     "spread": 10.5,
-     "total": 139.5
-    }
-   }
-  },
-  "2026-11-28_eastern-kentucky_tennessee-tech": {
-   "away": "tennessee-tech",
-   "date": "2026-11-28",
-   "home": "eastern-kentucky",
-   "lines": {
-    "Draft Kings": {
-     "open": 3.5,
-     "spread": 4.5,
-     "total": 169.5
-    }
-   }
-  },
-  "2026-11-28_elon_nc-state": {
-   "away": "elon",
-   "date": "2026-11-28",
-   "home": "nc-state",
-   "lines": {
-    "Draft Kings": {
-     "open": -22.5,
-     "spread": -20.5,
-     "total": 149.5
-    }
-   }
-  },
-  "2026-11-28_fordham_harvard": {
-   "away": "fordham",
-   "date": "2026-11-28",
-   "home": "harvard",
-   "lines": {
-    "Draft Kings": {
-     "open": 2.5,
-     "spread": 2.5,
-     "total": 140.5
-    }
-   }
-  },
-  "2026-11-28_gardner-webb_north-carolina-central": {
-   "away": "north-carolina-central",
-   "date": "2026-11-28",
-   "home": "gardner-webb",
-   "lines": {
-    "Draft Kings": {
-     "open": 1.5,
-     "spread": -1.5,
-     "total": 137.5
-    }
-   }
-  },
-  "2026-11-28_george-mason_marist": {
-   "away": "marist",
-   "date": "2026-11-28",
-   "home": "george-mason",
-   "lines": {
-    "Draft Kings": {
-     "open": -19.5,
-     "spread": -20.5,
-     "total": 130.5
-    }
-   }
-  },
-  "2026-11-28_georgia-southern_unc-asheville": {
-   "away": "georgia-southern",
-   "date": "2026-11-28",
-   "home": "unc-asheville",
-   "lines": {
-    "Draft Kings": {
-     "open": -1.5,
-     "spread": 1.5,
-     "total": 157.5
-    }
-   }
-  },
-  "2026-11-28_hampton_radford": {
-   "away": "hampton",
-   "date": "2026-11-28",
-   "home": "radford",
-   "lines": {
-    "Draft Kings": {
-     "open": -1.5,
-     "spread": 1.5,
-     "total": 133.5
-    }
-   }
-  },
-  "2026-11-28_high-point_the-citadel": {
-   "away": "the-citadel",
-   "date": "2026-11-28",
-   "home": "high-point",
-   "lines": {
-    "Draft Kings": {
-     "open": -28.5,
-     "spread": -26.5,
-     "total": 143.5
-    }
-   }
-  },
-  "2026-11-28_hofstra_merrimack": {
-   "away": "merrimack",
-   "date": "2026-11-28",
-   "home": "hofstra",
-   "lines": {
-    "Draft Kings": {
-     "open": -5.5,
-     "spread": -1.5,
-     "total": 124.5
-    }
-   }
-  },
-  "2026-11-28_iowa_prairie-view-a-m": {
-   "away": "prairie-view-a-m",
-   "date": "2026-11-28",
-   "home": "iowa",
-   "lines": {
-    "Draft Kings": {
-     "open": -30.5,
-     "spread": -33.5,
-     "total": 136.5
-    }
-   }
-  },
-  "2026-11-28_kansas-city_se-missouri-st": {
-   "away": "se-missouri-st",
-   "date": "2026-11-28",
-   "home": "kansas-city",
-   "lines": {
-    "Draft Kings": {
-     "open": -2.5,
-     "spread": -2.5,
-     "total": 146.5
-    }
-   }
-  },
-  "2026-11-28_lafayette_maine": {
-   "away": "maine",
-   "date": "2026-11-28",
-   "home": "lafayette",
-   "lines": {
-    "Draft Kings": {
-     "open": -6.5,
-     "spread": -6.5,
-     "total": 134.5
-    }
-   }
-  },
-  "2026-11-28_le-moyne_niagara": {
-   "away": "le-moyne",
-   "date": "2026-11-28",
-   "home": "niagara",
-   "lines": {
-    "Draft Kings": {
-     "open": 1.5,
-     "spread": 1.5,
-     "total": 144.5
-    }
-   }
-  },
-  "2026-11-28_lehigh_pepperdine": {
-   "away": "lehigh",
-   "date": "2026-11-28",
-   "home": "pepperdine",
-   "lines": {
-    "Draft Kings": {
-     "open": -9.5,
-     "spread": -9.5,
-     "total": 148.5
-    }
-   }
-  },
-  "2026-11-28_liberty_unc-wilmington": {
-   "away": "liberty",
-   "date": "2026-11-28",
-   "home": "unc-wilmington",
-   "lines": {
-    "Draft Kings": {
-     "open": -6.5,
-     "spread": -5.5,
-     "total": 149.5
-    }
-   }
-  },
-  "2026-11-28_louisiana_mcneese": {
-   "away": "mcneese",
-   "date": "2026-11-28",
-   "home": "louisiana",
-   "lines": {
-    "Draft Kings": {
-     "open": 10.5,
-     "spread": 7.5,
-     "total": 138.5
+     "open": -20.5,
+     "spread": -17.5,
+     "total": 141.5
     }
    }
   },
@@ -461,106 +126,75 @@
    "date": "2026-11-28",
    "home": "uc-san-diego",
    "lines": {
-    "Draft Kings": {
-     "open": -2.5,
-     "spread": -1.5,
+    "Bovada": {
+     "open": -2.0,
+     "spread": -2.0,
      "total": 154.5
-    }
-   }
-  },
-  "2026-11-28_manhattan_morgan-st": {
-   "away": "manhattan",
-   "date": "2026-11-28",
-   "home": "morgan-st",
-   "lines": {
+    },
     "Draft Kings": {
      "open": -2.5,
-     "spread": -2.5,
-     "total": 150.5
-    }
-   }
-  },
-  "2026-11-28_northern-iowa_robert-morris": {
-   "away": "robert-morris",
-   "date": "2026-11-28",
-   "home": "northern-iowa",
-   "lines": {
-    "Draft Kings": {
-     "open": -6.5,
-     "spread": -6.5,
-     "total": 147.5
-    }
-   }
-  },
-  "2026-11-28_presbyterian_sacramento-st": {
-   "away": "sacramento-st",
-   "date": "2026-11-28",
-   "home": "presbyterian",
-   "lines": {
-    "Draft Kings": {
-     "open": -1.5,
      "spread": -1.5,
-     "total": 156.5
-    }
-   }
-  },
-  "2026-11-28_princeton_st-thomas": {
-   "away": "st-thomas",
-   "date": "2026-11-28",
-   "home": "princeton",
-   "lines": {
-    "Draft Kings": {
-     "open": 2.5,
-     "spread": 2.5,
-     "total": 142.5
-    }
-   }
-  },
-  "2026-11-28_purdue-fort-wayne_wofford": {
-   "away": "wofford",
-   "date": "2026-11-28",
-   "home": "purdue-fort-wayne",
-   "lines": {
-    "Draft Kings": {
-     "open": -1.5,
-     "spread": -2.5,
      "total": 153.5
     }
    }
   },
-  "2026-11-28_san-jose-st_utah-valley": {
-   "away": "san-jose-st",
+  "2026-11-28_monmouth_saint-joseph-s": {
+   "away": "saint-joseph-s",
    "date": "2026-11-28",
-   "home": "utah-valley",
+   "home": "monmouth",
+   "lines": {
+    "Draft Kings": {
+     "open": 1.5,
+     "spread": 4.5,
+     "total": 147.5
+    }
+   }
+  },
+  "2026-11-28_notre-dame_stonehill": {
+   "away": "stonehill",
+   "date": "2026-11-28",
+   "home": "notre-dame",
+   "lines": {
+    "Draft Kings": {
+     "open": -31.5,
+     "spread": -29.5,
+     "total": 149.5
+    }
+   }
+  },
+  "2026-11-28_portland-st_southern-illinois": {
+   "away": "portland-st",
+   "date": "2026-11-28",
+   "home": "southern-illinois",
    "lines": {
     "Draft Kings": {
      "open": -7.5,
-     "spread": -5.5,
-     "total": 154.5
+     "spread": -6.5,
+     "total": 155.5
     }
    }
   },
-  "2026-11-28_seattle_uc-irvine": {
-   "away": "uc-irvine",
+  "2026-11-28_richmond_vmi": {
+   "away": "vmi",
    "date": "2026-11-28",
-   "home": "seattle",
+   "home": "richmond",
    "lines": {
     "Draft Kings": {
-     "open": -4.5,
-     "spread": -4.5,
-     "total": 137.5
+     "open": -16.5,
+     "spread": -14.5,
+     "total": 149.5
     }
    }
   },
-  "2026-11-28_seton-hall_siena": {
-   "away": "siena",
+  "2026-11-28_santa-clara_utah-tech": {
+   "away": "utah-tech",
    "date": "2026-11-28",
-   "home": "seton-hall",
+   "home": "santa-clara",
    "lines": {
     "Draft Kings": {
-     "open": -17.5,
+     "open": -19.5,
      "spread": -17.5,
-     "total": 156.5
+     "total": 165.5
     }
    }
   },
@@ -569,34 +203,75 @@
    "date": "2026-11-28",
    "home": "south-alabama",
    "lines": {
+    "Bovada": {
+     "open": 1.0,
+     "spread": 1.0,
+     "total": 139.0
+    },
     "Draft Kings": {
      "open": 1.5,
      "spread": 1.5,
-     "total": 139.5
+     "total": 137.5
     }
    }
   },
-  "2026-11-28_toledo_valparaiso": {
-   "away": "toledo",
-   "date": "2026-11-28",
-   "home": "valparaiso",
+  "2026-11-29_davidson_florida-atlantic": {
+   "away": "davidson",
+   "date": "2026-11-29",
+   "home": "florida-atlantic",
    "lines": {
     "Draft Kings": {
-     "open": -4.5,
-     "spread": -3.5,
-     "total": 151.5
+     "open": 2.5,
+     "spread": 2.5,
+     "total": 145.5
     }
    }
   },
-  "2026-11-28_unlv_ut-rio-grande-valley": {
-   "away": "ut-rio-grande-valley",
-   "date": "2026-11-28",
-   "home": "unlv",
+  "2026-11-29_dayton_memphis": {
+   "away": "memphis",
+   "date": "2026-11-29",
+   "home": "dayton",
    "lines": {
     "Draft Kings": {
-     "open": -9.5,
-     "spread": -10.5,
-     "total": 149.5
+     "open": 6.5,
+     "spread": 6.5,
+     "total": 154.5
+    }
+   }
+  },
+  "2026-11-29_loyola-chicago_umass": {
+   "away": "loyola-chicago",
+   "date": "2026-11-29",
+   "home": "umass",
+   "lines": {
+    "Draft Kings": {
+     "open": 1.5,
+     "spread": 1.5,
+     "total": 145.5
+    }
+   }
+  },
+  "2026-11-29_new-mexico_utah-st": {
+   "away": "utah-st",
+   "date": "2026-11-29",
+   "home": "new-mexico",
+   "lines": {
+    "Draft Kings": {
+     "open": 4.5,
+     "spread": 3.5,
+     "total": 162.5
+    }
+   }
+  },
+  "2026-11-29_saint-louis_south-florida": {
+   "away": "south-florida",
+   "date": "2026-11-29",
+   "home": "saint-louis",
+   "lines": {
+    "Draft Kings": {
+     "open": -3.5,
+     "spread": -4.5,
+     "total": 165.5
     }
    }
   },
@@ -613,5 +288,5 @@
    }
   }
  },
- "updated": "2026-11-28T07:37:13Z"
+ "updated": "2026-11-28T22:28:41Z"
 }
