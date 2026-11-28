@@ -43402,5 +43402,12 @@
   "conf": false,
   "site": "Las Vegas",
   "bracket": "PE16-CH"
+ },
+ {
+  "date": "2026-12-04",
+  "home": "Prairie View A&M",
+  "away": "Non D1 Opponent",
+  "neutral": false,
+  "conf": false
  }
 ]
