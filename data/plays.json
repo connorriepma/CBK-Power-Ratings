@@ -133,5 +133,39 @@
   "confidence": "Medium",
   "modelLine": -3,
   "ts": "2026-11-27T23:38:34.379Z"
+ },
+ {
+  "id": "2026-11-28_cal-st-bakersfield_northern-arizona_northern-arizona",
+  "gameId": "2026-11-28_cal-st-bakersfield_northern-arizona",
+  "date": "2026-11-28",
+  "home": "Cal St Bakersfield",
+  "away": "Northern Arizona",
+  "neutral": false,
+  "pick": "Northern Arizona",
+  "type": "spread",
+  "line": 6.5,
+  "odds": 119,
+  "units": 1.19,
+  "book": "BetMGM",
+  "confidence": "High",
+  "modelLine": 3.5,
+  "ts": "2026-11-28T20:50:00.000Z"
+ },
+ {
+  "id": "2026-11-28_richmond_vmi_richmond",
+  "gameId": "2026-11-28_richmond_vmi",
+  "date": "2026-11-28",
+  "home": "Richmond",
+  "away": "VMI",
+  "neutral": false,
+  "pick": "Richmond",
+  "type": "spread",
+  "line": -14.5,
+  "odds": -115,
+  "units": 1,
+  "book": "BetMGM",
+  "confidence": "High",
+  "modelLine": -17,
+  "ts": "2026-11-28T20:50:00.000Z"
  }
 ]
