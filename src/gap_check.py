@@ -47,8 +47,15 @@ def find_gaps(games, names, schedule, results, postponed, now, days=DAYS):
     rows, _new = ing.classify(window, names, schedule, results, now.strftime("%Y-%m-%dT%H:%M:%S.000Z"))
     api_issues = [f'{r["label"]} ({r["score"]}): {r["note"].split(" [")[0]}' for r in rows if r["status"] == "UNMATCHED"]
     api_issues += [f'{r["label"]} ({r["score"]}): final in the API but not saved' for r in rows if r["status"] == "NEW"]
+    played = {(r["date"], r["home"]) for r in results} | {(r["date"], r["away"]) for r in results}
+
+    def covered(g):
+        """The API never replaced its TBD placeholder, but the real game is already saved for the named team."""
+        named = names.resolve(g["awayTeam"] if g["homeTeam"].upper() == "TBD" else g["homeTeam"])
+        return bool(named) and any((d, ing.cbk_key(named)) in played for d in ing.local_dates(g["startDate"]))
+
     tbd = [f'{g["awayTeam"]} @ {g["homeTeam"]} [{g.get("status")}]' for g in window
-           if "TBD" in (g["homeTeam"].upper(), g["awayTeam"].upper())]
+           if "TBD" in (g["homeTeam"].upper(), g["awayTeam"].upper()) and not covered(g)]
     return no_score, api_issues, tbd
 
 
