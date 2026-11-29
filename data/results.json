@@ -1544,6 +1544,7 @@
 {"date":"2026-11-28","home":"radford","away":"hampton","neutral":true,"homeScore":74,"awayScore":54,"line":0,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"sam-houston-st","away":"non-d1-opponent","neutral":false,"homeScore":73,"awayScore":61,"line":null,"ts":"2026-11-28T22:40:01.000Z"},
 {"date":"2026-11-28","home":"san-diego","away":"northern-colorado","neutral":false,"homeScore":78,"awayScore":66,"line":-9,"ts":"2026-11-28T22:55:02.000Z"},
+{"date":"2026-11-28","home":"seattle","away":"uc-irvine","neutral":false,"homeScore":80,"awayScore":83,"line":-8.0,"ts":"2026-11-29T00:40:18.000Z"},
 {"date":"2026-11-28","home":"seton-hall","away":"siena","neutral":false,"homeScore":91,"awayScore":89,"line":-15.5,"buy":0.59,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"southern-indiana","away":"ball-st","neutral":false,"homeScore":60,"awayScore":62,"line":5.5,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"stetson","away":"non-d1-opponent","neutral":false,"homeScore":94,"awayScore":48,"line":null,"ts":"2026-11-28T22:09:56.000Z"},
