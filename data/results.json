@@ -1512,6 +1512,7 @@
 {"date":"2026-11-28","home":"chattanooga","away":"troy","neutral":false,"homeScore":80,"awayScore":62,"line":-2,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"coastal-carolina","away":"western-illinois","neutral":false,"homeScore":60,"awayScore":57,"line":-11.5,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"columbia","away":"north-florida","neutral":false,"homeScore":89,"awayScore":93,"line":-12.5,"ts":"2026-11-28T22:09:56.000Z"},
+{"date":"2026-11-28","home":"drake","away":"north-dakota-st","neutral":true,"homeScore":82,"awayScore":70,"line":-2.5,"ts":"2026-11-29T01:25:24.000Z"},
 {"date":"2026-11-28","home":"eastern-illinois","away":"northern-illinois","neutral":false,"homeScore":68,"awayScore":72,"line":7.5,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"eastern-kentucky","away":"tennessee-tech","neutral":false,"homeScore":70,"awayScore":95,"line":3.5,"ts":"2026-11-28T23:25:07.000Z"},
 {"date":"2026-11-28","home":"furman","away":"austin-peay","neutral":false,"homeScore":90,"awayScore":86,"line":-6.5,"ts":"2026-11-28T23:40:09.000Z"},
