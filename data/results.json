@@ -1531,6 +1531,7 @@
 {"date":"2026-11-28","home":"mount-st-mary-s","away":"drexel","neutral":false,"homeScore":60,"awayScore":70,"line":3.5,"ts":"2026-11-28T23:25:07.000Z"},
 {"date":"2026-11-28","home":"navy","away":"central-connecticut","neutral":true,"homeScore":50,"awayScore":49,"line":0,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"nc-state","away":"elon","neutral":false,"homeScore":96,"awayScore":72,"line":-23.0,"buy":3.59,"ts":"2026-11-28T22:09:56.000Z"},
+{"date":"2026-11-28","home":"nevada","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":51,"line":null,"ts":"2026-11-29T00:10:13.000Z"},
 {"date":"2026-11-28","home":"new-mexico-st","away":"denver","neutral":false,"homeScore":65,"awayScore":54,"line":-2.0,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"niagara","away":"le-moyne","neutral":true,"homeScore":75,"awayScore":83,"line":2.0,"ts":"2026-11-28T22:09:56.000Z"},
 {"date":"2026-11-28","home":"north-carolina-a-t","away":"delaware-st","neutral":false,"homeScore":72,"awayScore":61,"line":-12.0,"ts":"2026-11-28T22:09:56.000Z"},
