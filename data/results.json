@@ -1627,5 +1627,6 @@
 {"date":"2026-11-29","home":"usc-upstate","away":"west-georgia","neutral":false,"homeScore":82,"awayScore":72,"line":-1.0,"ts":"2026-11-29T22:11:23.000Z"},
 {"date":"2026-11-29","home":"washington","away":"norfolk-st","neutral":false,"homeScore":68,"awayScore":59,"line":-27.0,"buy":4.0,"ts":"2026-11-30T02:45:57.000Z"},
 {"date":"2026-11-29","home":"wyoming","away":"eastern-washington","neutral":false,"homeScore":88,"awayScore":45,"line":-11.5,"ts":"2026-11-29T22:11:23.000Z"},
-{"date":"2026-11-29","home":"yale","away":"quinnipiac","neutral":false,"homeScore":63,"awayScore":56,"line":-10.5,"ts":"2026-11-29T22:11:23.000Z"}
+{"date":"2026-11-29","home":"yale","away":"quinnipiac","neutral":false,"homeScore":63,"awayScore":56,"line":-10.5,"ts":"2026-11-29T22:11:23.000Z"},
+{"date":"2026-11-30","home":"texas-a-m-cc","away":"non-d1-opponent","neutral":false,"homeScore":79,"awayScore":36,"line":null,"ts":"2026-11-30T19:31:11.000Z"}
 ]
