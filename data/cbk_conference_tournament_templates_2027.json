@@ -564,7 +564,7 @@
       },
       "projected_spreads": {
         "as_of": "2026-11-30",
-        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for first-round seed-vs-seed pairings only.",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for seed-vs-seed pairings only (first round and the 3 v 6 and 4 v 5 quarterfinals).",
         "lines": [
           {
             "favorite": "San Jose St",
@@ -575,6 +575,16 @@
             "favorite": "Hawaii",
             "underdog": "UC Davis",
             "spread": 1.0
+          },
+          {
+            "favorite": "Wyoming",
+            "underdog": "UTEP",
+            "spread": 6.0
+          },
+          {
+            "favorite": "New Mexico",
+            "underdog": "UNLV",
+            "spread": 3.0
           }
         ]
       }
