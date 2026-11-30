@@ -6,8 +6,10 @@
 
   // 15-team bracket: seeds 1-4 double bye, seeds 5-9 first-round bye, seeds 10-15 play round 1.
   // s = projected seed names, index 0 = seed 1. Pairings are projected high-low until the conference publishes them.
-  function accBracket(s) {
-    var n = function (k) { return k + ' ' + s[k - 1]; };
+  function accBracket(s, sp) {
+    var sfx = {};
+    (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
+    var n = function (k) { return k + ' ' + s[k - 1] + (sfx[s[k - 1]] || ''); };
     return '<svg width="100%" viewBox="0 0 680 360" role="img"><title>ACC 2027 men\'s tournament bracket, projected from current ratings</title><desc>15-team single-elimination bracket with teams projected from current ratings. Matchups not yet published.</desc>' +
       '<text class="ts" x="76" y="22" text-anchor="middle">Round 1</text><text class="ts" x="208" y="22" text-anchor="middle">Round 2</text><text class="ts" x="340" y="22" text-anchor="middle">Quarterfinals</text><text class="ts" x="472" y="22" text-anchor="middle">Semifinals</text><text class="ts" x="604" y="22" text-anchor="middle">Final</text>' +
       box('c-gray', 18, 60, n(10), n(15)) + box('c-gray', 18, 160, n(11), n(14)) + box('c-gray', 18, 260, n(12), n(13)) +
@@ -30,7 +32,7 @@
 
   function card(name, c) {
     var ps = c.projected_seeds;
-    var bracket = (name === 'ACC' && ps) ? '<div class="ct-bracket">' + accBracket(ps.seeds) + '</div>' : '<p class="page-note">Bracket pending.</p>';
+    var bracket = (name === 'ACC' && ps) ? '<div class="ct-bracket">' + accBracket(ps.seeds, c.projected_spreads && c.projected_spreads.lines) + '</div>' : '<p class="page-note">Bracket pending.</p>';
     return '<section class="ct-card"><h2>' + esc(name) + '</h2>' + bracket +
       '<p class="ct-meta"><strong>Dates:</strong> ' + esc(c.dates || 'TBD') + '<br><strong>Venue:</strong> ' + esc(c.venue || 'TBD') + '</p></section>';
   }
