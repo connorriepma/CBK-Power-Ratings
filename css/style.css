@@ -780,3 +780,10 @@ body.has-ticker .sidebar { top: 52px; }
 /* Brand: "CR" stands out from "atings" */
 .brand { font-weight: 500; font-size: 26px; }
 .brand .brand-cr { color: var(--paint); font-weight: 800; font-size: 1.25em; letter-spacing: -.03em; }
+
+/* ---- Conference Tournaments ---- */
+.ct-card { margin: 0 0 24px; }
+.ct-card h2 { font-size: 18px; margin: 0 0 8px; }
+.ct-table { width: 100%; border-collapse: collapse; }
+.ct-table th { text-align: left; width: 120px; padding: 6px 8px; font-weight: 500; color: var(--muted); }
+.ct-table td { padding: 6px 8px; }

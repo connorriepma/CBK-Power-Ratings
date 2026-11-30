@@ -1,0 +1,74 @@
+{
+  "_about": "2027 conference tournament bracket templates. Step 1 of the plan. Only formats checked against the conference's official site are marked verified. Nothing here is guessed. Season: 2026-27. Seeding fallback (decided 2026-11-30): rating-based until conference records exist, preseason rating as tiebreaker.",
+  "_status": {
+    "verified": [
+      "ACC"
+    ],
+    "verified_but_partial": [],
+    "pending": [
+      "30 conferences not yet researched (incl. WCC)",
+      "MAC first-round pairings"
+    ]
+  },
+  "conferences": {
+    "ACC": {
+      "site_name": "ACC",
+      "status": "verified",
+      "members": 18,
+      "team_count": 15,
+      "qualifiers": "Top 15 teams at the end of the 2026-27 regular season (per ACC announcement).",
+      "seeding_method": "Conference standing at end of regular season. Tiebreaker rules not yet verified.",
+      "byes": {
+        "seeds_1_4": "double bye to quarterfinals",
+        "seeds_5_9": "first-round bye"
+      },
+      "first_round_pairings": {
+        "seeds": "10-15",
+        "status": "Not published. Seeds 10-15 are the six teams without a bye (derived from the bye structure). Matchups unknown until the official bracket is released."
+      },
+      "dates": "2027-03-09 to 2027-03-13",
+      "venue": "First Horizon Coliseum, Greensboro, N.C.",
+      "sources": [
+        "https://theacc.com/news/2026/6/17/baseball-sites-and-dates-announced-for-2026-27-acc-championships.aspx (format line: 15-team bracket, seeds 5-9 first-round bye, seeds 1-4 double-bye)",
+        "https://hokiesports.com/news/2026/05/28/acc-announces-opponents-game-locations-for-2026-27-mens-basketball-season (reprints ACC release: top 15 teams qualify). Not yet checked directly on theacc.com."
+      ]
+    }
+  },
+  "pending_conferences": [
+    "A10",
+    "AAC",
+    "America East",
+    "ASUN",
+    "Big 12",
+    "Big East",
+    "Big Sky",
+    "Big South",
+    "Big Ten",
+    "Big West",
+    "CAA",
+    "C-USA",
+    "Horizon",
+    "Ivy",
+    "MAAC",
+    "MAC",
+    "MEAC",
+    "Missouri Valley",
+    "Mountain West",
+    "NEC",
+    "OVC",
+    "Pac-12",
+    "Patriot",
+    "SEC",
+    "SWAC",
+    "Southern",
+    "Southland",
+    "Summit League",
+    "Sun Belt",
+    "UAC",
+    "WCC"
+  ],
+  "_notes": {
+    "SWAC": "Verified in an earlier session (10 qualifiers, new format). Details not yet entered here.",
+    "MAC": "Verified in an earlier session (8 qualifiers). Seeds 5-8 first-round pairings unknown. Details not yet entered here."
+  }
+}
