@@ -77,36 +77,14 @@
     }
   }
 
-  // Conference average rating, the same measure as the Conference Rankings page (highest first).
-  function rankIndex(model) {
-    var by = {};
-    model.teams.forEach(function (t) {
-      var r = model.current[t.key];
-      if (typeof r !== 'number') return;
-      (by[t.conference] = by[t.conference] || []).push(r);
-    });
-    var avg = Object.keys(by).map(function (cn) {
-      return { cn: cn, a: by[cn].reduce(function (x, y) { return x + y; }, 0) / by[cn].length };
-    });
-    avg.sort(function (x, y) { return y.a - x.a || x.cn.localeCompare(y.cn); });
-    var idx = {};
-    avg.forEach(function (x, i) { idx[x.cn] = i; });
-    return idx;
-  }
-
   var templates = fetch('data/cbk_conference_tournament_templates_2027.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
-  var ranks = window.CBK.load().then(rankIndex).catch(function () { return {}; });
 
-  Promise.all([templates, ranks])
-    .then(function (both) {
-      var d = both[0], idx = both[1];
+  templates
+    .then(function (d) {
       var verified = Object.keys(d.conferences);
       var pending = (d.pending_conferences || []).filter(function (n) { return !d.conferences[n]; });
-      var powerSix = ['ACC', 'Big 12', 'Big East', 'Big Ten', 'Pac-12', 'SEC'].sort(function (a, b) {
-        var ia = idx[a] === undefined ? 1e9 : idx[a], ib = idx[b] === undefined ? 1e9 : idx[b];
-        return ia - ib || a.localeCompare(b);
-      });
+      var powerSix = ['ACC', 'Big Ten', 'Big 12', 'SEC', 'Big East', 'Pac-12'];
       var everyone = verified.concat(pending);
       var rest = everyone.filter(function (n) { return powerSix.indexOf(n) < 0; })
         .sort(function (a, b) { return a.localeCompare(b); });
