@@ -5,7 +5,8 @@
       "ACC",
       "Big 12 (2025-26 format; 2027 not yet published)",
       "Big Ten",
-      "SEC (2025-26 format; 2027 not yet published)"
+      "SEC (2025-26 format; 2027 not yet published)",
+      "Big East"
     ],
     "verified_but_partial": [],
     "pending": [
@@ -301,6 +302,70 @@
           }
         ]
       }
+    },
+    "Big East": {
+      "site_name": "Big East",
+      "status": "verified",
+      "members": 11,
+      "team_count": 11,
+      "qualifiers": "All 11 members.",
+      "seeding_method": "Regular-season conference standing. Tiebreaker rules per the Big East, not yet entered here.",
+      "byes": {
+        "seeds_1_5": "bye into the quarterfinals (Thursday)"
+      },
+      "first_round_pairings": {
+        "seeds": "6-11",
+        "status": "8 v 9, 7 v 10, 6 v 11 on Wednesday, March 10 (official). Quarterfinal pairing 2 v 7/10 winner and 3 v 6/11 winner confirmed; 1 v 8/9 winner and 4 v 5 follow the standard pattern."
+      },
+      "dates": "March 10–13, 2027",
+      "venue": "Madison Square Garden, New York",
+      "sources": [
+        "https://www.bigeast.com/tournaments/?id=227 (first round Wednesday March 10; 8v9, 7v10, 6v11; 2 v 7/10 winner and 3 v 6/11 winner)",
+        "https://www.bigeast.com/sports/2026/7/24/GEN_0724264741.aspx (2027 men's tournament March 10–13 at Madison Square Garden)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating. First-round and quarterfinal pairings follow the official format; semifinals and final projected.",
+        "seeds": [
+          "UConn",
+          "St Johns",
+          "Creighton",
+          "Villanova",
+          "Marquette",
+          "DePaul",
+          "Providence",
+          "Georgetown",
+          "Xavier",
+          "Seton Hall",
+          "Butler"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for first-round and seed-vs-seed pairings only.",
+        "lines": [
+          {
+            "favorite": "Georgetown",
+            "underdog": "Xavier",
+            "spread": -0.0
+          },
+          {
+            "favorite": "Providence",
+            "underdog": "Seton Hall",
+            "spread": -2.0
+          },
+          {
+            "favorite": "DePaul",
+            "underdog": "Butler",
+            "spread": -3.5
+          },
+          {
+            "favorite": "Villanova",
+            "underdog": "Marquette",
+            "spread": -0.0
+          }
+        ]
+      }
     }
   },
   "pending_conferences": [
@@ -308,7 +373,6 @@
     "AAC",
     "America East",
     "ASUN",
-    "Big East",
     "Big Sky",
     "Big South",
     "Big West",
