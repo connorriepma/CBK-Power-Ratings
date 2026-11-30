@@ -85,7 +85,8 @@
     var c = Games.combinedRating(model, g);
     if (c === null) return '';
     var h = model.current[C.teamKey(g.home)], a = model.current[C.teamKey(g.away)];
-    return ' title="' + esc('Combined rating: ' + c.toFixed(2) + ' (' + g.home + ' ' + h.toFixed(2) + ' + ' + g.away + ' ' + a.toFixed(2) + ')') + '"';
+    function r(v) { return C.fmtRating(C.roundHalf(v)); }   // same half-point rounding as the Ratings page
+    return ' title="' + esc('Combined rating: ' + r(c) + ' (' + g.home + ' ' + r(h) + ' + ' + g.away + ' ' + r(a) + ')') + '"';
   }
 
   function matchupHTML(g) {
