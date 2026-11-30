@@ -26,10 +26,10 @@
   }
 
   // 16-team bracket (Big 12): seeds 1-4 double bye, seeds 5-8 first-round bye, seeds 9-16 play round 1. Projected from current ratings.
-  function big12Bracket(s, sp) {
+  function big12Bracket(s, sp, finalLabel) {
     var sfx = {};
     (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
-    var short = { 'Oklahoma St': 'Okla. St', 'West Virginia': 'W. Virginia' };
+    var short = { 'Oklahoma St': 'Okla. St', 'West Virginia': 'W. Virginia', 'Mississippi St': 'Miss. St', 'South Carolina': 'S. Carolina' };
     var n = function (k) { var t = short[s[k - 1]] || s[k - 1]; return k + ' ' + t + (sfx[s[k - 1]] || ''); };
     return '<svg width="100%" viewBox="0 0 680 360" role="img"><title>Big 12 2027 men\'s tournament bracket, projected from current ratings</title><desc>16-team single-elimination bracket with teams projected from current ratings. Matchups not yet published for 2027.</desc>' +
       '<text class="ts" x="76" y="22" text-anchor="middle">Round 1</text><text class="ts" x="208" y="22" text-anchor="middle">Round 2</text><text class="ts" x="340" y="22" text-anchor="middle">Quarterfinals</text><text class="ts" x="472" y="22" text-anchor="middle">Semifinals</text><text class="ts" x="604" y="22" text-anchor="middle">Final</text>' +
@@ -37,7 +37,7 @@
       box('c-blue', 150, 40, n(5), 'vs R1 winner') + box('c-blue', 150, 120, n(6), 'vs R1 winner') + box('c-blue', 150, 200, n(7), 'vs R1 winner') + box('c-blue', 150, 280, n(8), 'vs R1 winner') +
       box('c-teal', 282, 40, n(1), 'vs R2 winner') + box('c-teal', 282, 120, n(2), 'vs R2 winner') + box('c-teal', 282, 200, n(3), 'vs R2 winner') + box('c-teal', 282, 280, n(4), 'vs R2 winner') +
       box('c-purple', 414, 100, 'Semifinal', 'Winners meet') + box('c-purple', 414, 260, 'Semifinal', 'Winners meet') +
-      box('c-amber', 546, 190, 'Championship', 'Sat, March 13') +
+      box('c-amber', 546, 190, 'Championship', finalLabel || 'Sat, March 13') +
       '<g fill="none" style="stroke:var(--border-strong)" stroke-width="1">' +
       '<path d="M134 60 H150"/><path d="M134 140 H150"/><path d="M134 220 H150"/><path d="M134 300 H150"/>' +
       '<path d="M266 60 H282"/><path d="M266 140 H282"/><path d="M266 220 H282"/><path d="M266 300 H282"/>' +
@@ -84,7 +84,7 @@
   function card(name, c) {
     var ps = c.projected_seeds;
     var sp = c.projected_spreads && c.projected_spreads.lines;
-    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
+    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : name === 'SEC' ? big12Bracket(ps.seeds, sp, 'Sun, March 14') : big12Bracket(ps.seeds, sp)) + '</div>';
     return '<section class="ct-card"><h2>' + esc(name) + '</h2>' + bracket +
       '<p class="ct-meta"><strong>Dates:</strong> ' + esc(c.dates || 'TBD') + '<br><strong>Venue:</strong> ' + esc(c.venue || 'TBD') + '</p></section>';
   }

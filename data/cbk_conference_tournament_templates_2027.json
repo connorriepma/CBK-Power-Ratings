@@ -4,7 +4,8 @@
     "verified": [
       "ACC",
       "Big 12 (2025-26 format; 2027 not yet published)",
-      "Big Ten"
+      "Big Ten",
+      "SEC (2025-26 format; 2027 not yet published)"
     ],
     "verified_but_partial": [],
     "pending": [
@@ -230,6 +231,76 @@
           }
         ]
       }
+    },
+    "SEC": {
+      "site_name": "SEC",
+      "status": "verified_from_2025_2026_formats",
+      "members": 16,
+      "team_count": 16,
+      "qualifiers": "All 16 members (16-team event).",
+      "seeding_method": "Regular-season conference standings. Tiebreaker procedures per the SEC (two-team and three-team procedures on secsports.com). Not yet entered here.",
+      "byes": {
+        "seeds_1_4": "double bye to quarterfinals",
+        "seeds_5_8": "bye into second round"
+      },
+      "first_round_pairings": {
+        "seeds": "9-16",
+        "status": "9 v 16, 10 v 15, 11 v 14, 12 v 13 projected high-low. The 2026 first round used this 9-16 pattern. 2027 pairings not yet published."
+      },
+      "dates": "March 10–14, 2027",
+      "venue": "Bridgestone Arena, Nashville, Tenn.",
+      "sources": [
+        "https://olemisssports.com/news/2026/7/27/mens-basketball-receives-2027-sec-schedule (tournament dates and venue)",
+        "https://www.directv.com/insider/sec-bball-conference-tournament/ (2026 bracket: top four double bye, seeds 5-8 bye into second round)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating. Pairings follow the 9-16 first-round format; later pairings projected.",
+        "seeds": [
+          "Florida",
+          "Texas",
+          "Vanderbilt",
+          "Tennessee",
+          "Ole Miss",
+          "Alabama",
+          "Texas A&M",
+          "Arkansas",
+          "LSU",
+          "Auburn",
+          "Missouri",
+          "Georgia",
+          "Kentucky",
+          "Oklahoma",
+          "South Carolina",
+          "Mississippi St"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for the first-round pairings only.",
+        "lines": [
+          {
+            "favorite": "LSU",
+            "underdog": "Mississippi St",
+            "spread": -4.5
+          },
+          {
+            "favorite": "Auburn",
+            "underdog": "South Carolina",
+            "spread": -4.0
+          },
+          {
+            "favorite": "Missouri",
+            "underdog": "Oklahoma",
+            "spread": -3.5
+          },
+          {
+            "favorite": "Georgia",
+            "underdog": "Kentucky",
+            "spread": -1.0
+          }
+        ]
+      }
     }
   },
   "pending_conferences": [
@@ -254,7 +325,6 @@
     "OVC",
     "Pac-12",
     "Patriot",
-    "SEC",
     "SWAC",
     "Southern",
     "Southland",
