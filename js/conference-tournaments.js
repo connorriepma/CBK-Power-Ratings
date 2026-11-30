@@ -45,6 +45,36 @@
       '<path d="M530 120 H538 V210 H546"/><path d="M530 280 H538 V210"/></g></svg>';
   }
 
+  // 18-team bracket (Big Ten): seeds 1-4 start in the quarterfinals, 5-8 enter round 3, 9-14 enter round 2, 15-18 play round 1.
+  function big10Bracket(s, sp) {
+    var sfx = {};
+    (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
+    var short = { 'Washington': 'Wash.', 'Northwestern': 'NW', 'Minnesota': 'Minn.', 'Wisconsin': 'Wisc.', 'Michigan St': 'Mich. St' };
+    var n = function (k) { var t = short[s[k - 1]] || s[k - 1]; return k + ' ' + t + (sfx[s[k - 1]] || ''); };
+    var b = function (cls, x, y, a, c) {
+      return '<g class="' + cls + '"><rect x="' + x + '" y="' + y + '" width="100" height="40" rx="8" stroke-width="0.5"/>' +
+        '<text class="ts" x="' + (x + 50) + '" y="' + (y + 17) + '" text-anchor="middle">' + a + '</text>' +
+        '<text class="ts" x="' + (x + 50) + '" y="' + (y + 32) + '" text-anchor="middle">' + c + '</text></g>';
+    };
+    var hdr = ['Round 1', 'Round 2', 'Round 3', 'Quarterfinals', 'Semifinals', 'Final'];
+    var xs = [10, 122, 234, 346, 458, 570];
+    return '<svg width="100%" viewBox="0 0 680 360" role="img"><title>Big Ten 2027 men\'s tournament bracket, projected from current ratings</title><desc>18-team single-elimination bracket with teams projected from current ratings. Matchups not yet published for 2027.</desc>' +
+      hdr.map(function (h, i) { return '<text class="ts" x="' + (xs[i] + 50) + '" y="22" text-anchor="middle">' + h + '</text>'; }).join('') +
+      b('c-gray', xs[0], 40, n(15), n(18)) + b('c-gray', xs[0], 120, n(16), n(17)) +
+      b('c-blue', xs[1], 40, n(9), 'vs R1 winner') + b('c-blue', xs[1], 120, n(10), 'vs R1 winner') +
+      b('c-blue', xs[1], 200, n(11), n(14)) + b('c-blue', xs[1], 280, n(12), n(13)) +
+      b('c-teal', xs[2], 40, n(5), 'vs R2 winner') + b('c-teal', xs[2], 120, n(6), 'vs R2 winner') + b('c-teal', xs[2], 200, n(7), 'vs R2 winner') + b('c-teal', xs[2], 280, n(8), 'vs R2 winner') +
+      b('c-purple', xs[3], 40, n(1), 'vs R3 winner') + b('c-purple', xs[3], 120, n(2), 'vs R3 winner') + b('c-purple', xs[3], 200, n(3), 'vs R3 winner') + b('c-purple', xs[3], 280, n(4), 'vs R3 winner') +
+      b('c-gray', xs[4], 100, 'Semifinal', 'Winners meet') + b('c-gray', xs[4], 260, 'Semifinal', 'Winners meet') +
+      b('c-amber', xs[5], 190, 'Championship', 'Sun, March 14') +
+      '<g fill="none" style="stroke:var(--border-strong)" stroke-width="1">' +
+      '<path d="M110 60 H122"/><path d="M110 140 H122"/>' +
+      '<path d="M222 60 H234"/><path d="M222 140 H234"/><path d="M222 220 H234"/><path d="M222 300 H234"/>' +
+      '<path d="M334 60 H346"/><path d="M334 140 H346"/><path d="M334 220 H346"/><path d="M334 300 H346"/>' +
+      '<path d="M446 60 H452 V120 H458"/><path d="M446 140 H452 V120"/><path d="M446 220 H452 V280 H458"/><path d="M446 300 H452 V280"/>' +
+      '<path d="M558 120 H564 V210 H570"/><path d="M558 280 H564 V210"/></g></svg>';
+  }
+
   function box(cls, x, y, a, b) {
     return '<g class="' + cls + '"><rect x="' + x + '" y="' + y + '" width="116" height="40" rx="8" stroke-width="0.5"/>' +
       '<text class="ts" x="' + (x + 58) + '" y="' + (y + 17) + '" text-anchor="middle">' + a + '</text>' +
@@ -54,7 +84,7 @@
   function card(name, c) {
     var ps = c.projected_seeds;
     var sp = c.projected_spreads && c.projected_spreads.lines;
-    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
+    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
     return '<section class="ct-card"><h2>' + esc(name) + '</h2>' + bracket +
       '<p class="ct-meta"><strong>Dates:</strong> ' + esc(c.dates || 'TBD') + '<br><strong>Venue:</strong> ' + esc(c.venue || 'TBD') + '</p></section>';
   }

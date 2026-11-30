@@ -3,7 +3,8 @@
   "_status": {
     "verified": [
       "ACC",
-      "Big 12 (2025-26 format; 2027 format not yet published)"
+      "Big 12 (2025-26 format; 2027 not yet published)",
+      "Big Ten"
     ],
     "verified_but_partial": [],
     "pending": [
@@ -156,6 +157,79 @@
           }
         ]
       }
+    },
+    "Big Ten": {
+      "site_name": "Big Ten",
+      "status": "verified",
+      "members": 18,
+      "team_count": 18,
+      "qualifiers": "All 18 members qualify (single elimination).",
+      "seeding_method": "Conference standing at end of regular season. Tiebreaker rules per the Big Ten, not yet entered here.",
+      "byes": {
+        "seeds_1_4": "start in the quarterfinals (Friday)",
+        "seeds_5_8": "double bye, enter Thursday (third round)",
+        "seeds_9_14": "single bye, enter Wednesday (second round)"
+      },
+      "first_round_pairings": {
+        "seeds": "15-18",
+        "status": "Seeds 15-18 play Tuesday, March 9. Pairings not published; projected high-low (15 v 18, 16 v 17)."
+      },
+      "dates": "March 9–14, 2027",
+      "venue": "Gainbridge Fieldhouse, Indianapolis, Ind.",
+      "sources": [
+        "https://bigten.org/news/2026/8/7/2027-tiaa-big-ten-mens-basketball-tournament-information.aspx (format, byes, venue, dates)",
+        "https://bigten.org/news/2026/9/17/big-ten-announces-2026-27-mens-basketball-conference-schedule.aspx (March 9-14, 2027, Gainbridge Fieldhouse)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating. Round 2 and later pairings are projected.",
+        "seeds": [
+          "Illinois",
+          "Michigan St",
+          "Nebraska",
+          "Indiana",
+          "Iowa",
+          "UCLA",
+          "USC",
+          "Michigan",
+          "Ohio St",
+          "Minnesota",
+          "Purdue",
+          "Oregon",
+          "Wisconsin",
+          "Maryland",
+          "Rutgers",
+          "Washington",
+          "Northwestern",
+          "Penn St"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for the first-round and seed-vs-seed pairings only.",
+        "lines": [
+          {
+            "favorite": "Rutgers",
+            "underdog": "Penn St",
+            "spread": -4.0
+          },
+          {
+            "favorite": "Washington",
+            "underdog": "Northwestern",
+            "spread": -1.5
+          },
+          {
+            "favorite": "Purdue",
+            "underdog": "Maryland",
+            "spread": -3.0
+          },
+          {
+            "favorite": "Oregon",
+            "underdog": "Wisconsin",
+            "spread": -0.5
+          }
+        ]
+      }
     }
   },
   "pending_conferences": [
@@ -166,7 +240,6 @@
     "Big East",
     "Big Sky",
     "Big South",
-    "Big Ten",
     "Big West",
     "CAA",
     "C-USA",
