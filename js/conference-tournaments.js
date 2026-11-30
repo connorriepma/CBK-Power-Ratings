@@ -59,15 +59,27 @@
       '<p class="ct-meta"><strong>Dates:</strong> ' + esc(c.dates || 'TBD') + '<br><strong>Venue:</strong> ' + esc(c.venue || 'TBD') + '</p></section>';
   }
 
+  function show(d, name) {
+    var body = document.getElementById('ct-body');
+    if (d.conferences[name]) {
+      body.innerHTML = card(name, d.conferences[name]);
+    } else {
+      body.innerHTML = '<section class="ct-card"><h2>' + esc(name) + '</h2><p class="page-note">Bracket pending.</p></section>';
+    }
+  }
+
   fetch('data/cbk_conference_tournament_templates_2027.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
-      var names = Object.keys(d.conferences);
-      document.getElementById('ct-count').textContent = names.length + ' verified, ' +
-        (d.pending_conferences || []).length + ' pending';
-      document.getElementById('ct-body').innerHTML =
-        names.map(function (n) { return card(n, d.conferences[n]); }).join('') +
-        '<p class="page-note">Pending: ' + esc((d.pending_conferences || []).join(', ')) + '.</p>';
+      var verified = Object.keys(d.conferences);
+      var pending = (d.pending_conferences || []).filter(function (n) { return !d.conferences[n]; });
+      var sel = document.getElementById('ct-select');
+      sel.innerHTML =
+        verified.map(function (n) { return '<option value="' + esc(n) + '">' + esc(n) + '</option>'; }).join('') +
+        pending.map(function (n) { return '<option value="' + esc(n) + '">' + esc(n) + ' (pending)</option>'; }).join('');
+      sel.onchange = function () { show(d, sel.value); };
+      document.getElementById('ct-count').textContent = verified.length + ' verified, ' + pending.length + ' pending';
+      show(d, sel.value);
     })
     .catch(function () {
       document.getElementById('load-error').hidden = false;

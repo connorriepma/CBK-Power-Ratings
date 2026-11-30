@@ -797,3 +797,5 @@ body.has-ticker .sidebar { top: 52px; }
 .ct-bracket .c-purple rect { fill: #2a2550; stroke: #7F77DD; }
 .ct-bracket .c-amber rect { fill: #3d2e10; stroke: #BA7517; }
 .ct-bracket path { stroke: #5a5f6b; }
+.ct-picker { margin: 0 0 16px; display: flex; align-items: center; gap: 10px; }
+.ct-picker select { font: inherit; padding: 6px 10px; background: var(--surface, #14161c); color: inherit; border: 1px solid #3a3f4b; border-radius: 6px; min-width: 240px; }
