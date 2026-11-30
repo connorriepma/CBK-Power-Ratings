@@ -82,7 +82,11 @@
     .then(function (d) {
       var verified = Object.keys(d.conferences);
       var pending = (d.pending_conferences || []).filter(function (n) { return !d.conferences[n]; });
-      var all = verified.concat(pending);
+      var powerSix = ['ACC', 'Big 12', 'Big East', 'Big Ten', 'Pac-12', 'SEC'];
+      var everyone = verified.concat(pending);
+      var rest = everyone.filter(function (n) { return powerSix.indexOf(n) < 0; })
+        .sort(function (a, b) { return a.localeCompare(b); });
+      var all = powerSix.filter(function (n) { return everyone.indexOf(n) >= 0; }).concat(rest);
       var bar = document.getElementById('ct-tabs');
       bar.innerHTML = all.map(function (n, i) {
         return '<button type="button" class="ct-tab' + (i === 0 ? ' active' : '') + (d.conferences[n] ? '' : ' pending') +
