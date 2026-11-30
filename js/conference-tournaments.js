@@ -92,6 +92,24 @@
       '<path d="M486 120 H494 V210 H540"/><path d="M486 280 H494 V210"/></g></svg>';
   }
 
+  // 9-team bracket (Pac-12): play-in 8v9 on day one; seeds 1-2 double bye to the semis; seeds 3-4 bye to the quarterfinals.
+  function pac12Bracket(s, sp) {
+    var sfx = {};
+    (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (-' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
+    var short = { 'Washington St': 'Wash. St', 'Colorado St': 'Colo. St' };
+    var n = function (k) { var t = s[k - 1]; return k + ' ' + (short[t] || t) + (sfx[t] || ''); };
+    return '<svg width="100%" viewBox="0 0 680 320" role="img"><title>Pac-12 2027 men\'s tournament bracket, projected from current ratings</title><desc>9-team single-elimination bracket. Play-in between seeds 8 and 9. Seeds 1-2 double bye to the semifinals; seeds 3-4 single bye to the quarterfinals.</desc>' +
+      '<text class="ts" x="88" y="22" text-anchor="middle">First round</text><text class="ts" x="258" y="22" text-anchor="middle">Quarterfinals</text><text class="ts" x="428" y="22" text-anchor="middle">Semifinals</text><text class="ts" x="598" y="22" text-anchor="middle">Final</text>' +
+      box('c-gray', 30, 40, n(8), n(9)) + box('c-gray', 30, 120, n(5), 'vs 8/9 winner') + box('c-gray', 30, 240, n(6), n(7)) +
+      box('c-teal', 200, 120, n(4), 'vs 5/8-9 winner') + box('c-teal', 200, 240, n(3), 'vs 6/7 winner') +
+      box('c-purple', 370, 100, n(1), 'vs QF winner') + box('c-purple', 370, 220, n(2), 'vs QF winner') +
+      box('c-amber', 540, 160, 'Championship', 'Sat, March 13') +
+      '<g fill="none" style="stroke:var(--border-strong)" stroke-width="1">' +
+      '<path d="M76 80 V120"/><path d="M146 140 H200"/><path d="M146 260 H200"/>' +
+      '<path d="M316 140 H340 V120 H370"/><path d="M316 260 H340 V220 H370"/>' +
+      '<path d="M486 120 H508 V180 H540"/><path d="M486 240 H508 V180"/></g></svg>';
+  }
+
   function box(cls, x, y, a, b) {
     return '<g class="' + cls + '"><rect x="' + x + '" y="' + y + '" width="116" height="40" rx="8" stroke-width="0.5"/>' +
       '<text class="ts" x="' + (x + 58) + '" y="' + (y + 17) + '" text-anchor="middle">' + a + '</text>' +
@@ -101,7 +119,7 @@
   function card(name, c) {
     var ps = c.projected_seeds;
     var sp = c.projected_spreads && c.projected_spreads.lines;
-    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : name === 'SEC' ? big12Bracket(ps.seeds, sp, 'Sun, March 14') : name === 'Big East' ? bigEastBracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
+    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : name === 'SEC' ? big12Bracket(ps.seeds, sp, 'Sun, March 14') : name === 'Big East' ? bigEastBracket(ps.seeds, sp) : name === 'Pac-12' ? pac12Bracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
     return '<section class="ct-card"><h2>' + esc(name) + '</h2>' + bracket +
       '<p class="ct-meta"><strong>Dates:</strong> ' + esc(c.dates || 'TBD') + '<br><strong>Venue:</strong> ' + esc(c.venue || 'TBD') + '</p></section>';
   }

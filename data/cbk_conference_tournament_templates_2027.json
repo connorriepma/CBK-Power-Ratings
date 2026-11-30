@@ -6,7 +6,8 @@
       "Big 12 (2025-26 format; 2027 not yet published)",
       "Big Ten",
       "SEC (2025-26 format; 2027 not yet published)",
-      "Big East"
+      "Big East",
+      "Pac-12"
     ],
     "verified_but_partial": [],
     "pending": [
@@ -366,6 +367,58 @@
           }
         ]
       }
+    },
+    "Pac-12": {
+      "site_name": "Pac-12",
+      "status": "verified",
+      "members": 9,
+      "team_count": 9,
+      "qualifiers": "All nine members.",
+      "seeding_method": "Regular-season conference finish.",
+      "byes": {
+        "seeds_1_2": "double bye into the semifinals (Friday)",
+        "seeds_3_4": "single bye into the quarterfinals (Thursday)"
+      },
+      "first_round_pairings": {
+        "seeds": "5-9",
+        "status": "Official: play-in between seeds 8 and 9 on day one (Tuesday, March 9). Seeds 5-7 play first round Wednesday, March 10: 5 v play-in winner and 6 v 7 (inferred from the standard pattern). Quarterfinal pairings 4 v 5/8-9 winner and 3 v 6/7 winner are inferred; semifinal pairings are not in the official release."
+      },
+      "dates": "March 9–13, 2027",
+      "venue": "MGM Grand Garden Arena, Las Vegas",
+      "sources": [
+        "https://pac-12.com/news/2026/6/30/general-the-new-pac-12-conference-officially-launches-with-the-addition-of-seven-full-time-members.aspx (format overview: nine teams, play-in 8 v 9, seeds 1-2 double bye to semifinals, seeds 3-4 bye to quarterfinals, March 9-13, MGM Grand Garden Arena)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating.",
+        "seeds": [
+          "Gonzaga",
+          "Utah St",
+          "San Diego St",
+          "Oregon St",
+          "Boise St",
+          "Texas St",
+          "Colorado St",
+          "Washington St",
+          "Fresno St"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for play-in and seed-vs-seed pairings only.",
+        "lines": [
+          {
+            "favorite": "Washington St",
+            "underdog": "Fresno St",
+            "spread": 2.0
+          },
+          {
+            "favorite": "Texas St",
+            "underdog": "Colorado St",
+            "spread": 1.5
+          }
+        ]
+      }
     }
   },
   "pending_conferences": [
@@ -387,7 +440,6 @@
     "Mountain West",
     "NEC",
     "OVC",
-    "Pac-12",
     "Patriot",
     "SWAC",
     "Southern",
