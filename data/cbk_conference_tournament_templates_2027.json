@@ -7,7 +7,10 @@
       "Big Ten",
       "SEC (2025-26 format; 2027 not yet published)",
       "Big East",
-      "Pac-12"
+      "Pac-12",
+      "Big West",
+      "MAC",
+      "Mountain West"
     ],
     "verified_but_partial": [],
     "pending": [
@@ -419,6 +422,162 @@
           }
         ]
       }
+    },
+    "Big West": {
+      "site_name": "Big West",
+      "status": "verified",
+      "members": 8,
+      "team_count": 8,
+      "qualifiers": "Top eight teams.",
+      "seeding_method": "Regular-season conference standing (official release does not state seeding method).",
+      "byes": {
+        "seeds_1_2": "double bye into the semifinals (Friday)",
+        "seeds_3_4": "bye into the quarterfinals (Thursday)"
+      },
+      "first_round_pairings": {
+        "seeds": "5-8",
+        "status": "Official: 5 v 8 and 6 v 7 on Wednesday, March 10. Quarterfinals official: 3 v 5/8 winner and 4 v 6/7 winner (Thursday, March 11)."
+      },
+      "dates": "March 10–13, 2027",
+      "venue": "Lee's Family Forum, Henderson, Nevada",
+      "sources": [
+        "https://bigwest.org/news/2026/7/29/2026-27-big-west-championships-sites-dates-and-formats-revealed-for-upcoming-season.aspx (dates March 10-13; top eight teams; seeds 1-2 double bye to semis; seeds 3-4 bye to quarterfinals; full game schedule)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating.",
+        "seeds": [
+          "UC Santa Barbara",
+          "UC Irvine",
+          "Cal St Fullerton",
+          "Utah Valley",
+          "UC San Diego",
+          "Cal St Northridge",
+          "Cal Poly",
+          "Sacramento St"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for first-round seed-vs-seed pairings only.",
+        "lines": [
+          {
+            "favorite": "UC San Diego",
+            "underdog": "Sacramento St",
+            "spread": 3.5
+          },
+          {
+            "favorite": "Cal St Northridge",
+            "underdog": "Cal Poly",
+            "spread": 1.5
+          }
+        ]
+      }
+    },
+    "MAC": {
+      "site_name": "MAC",
+      "status": "verified",
+      "members": 8,
+      "team_count": 8,
+      "qualifiers": "Top eight teams in the conference.",
+      "seeding_method": "Regular-season conference standing.",
+      "byes": {
+        "seeds_1_2": "bye into the semifinals (Friday)",
+        "seeds_3_4": "bye into the quarterfinals (Thursday)"
+      },
+      "first_round_pairings": {
+        "seeds": "5-8",
+        "status": "Official release confirms the byes and dates but not first-round pairings. 5 v 8 and 6 v 7 on Wednesday, March 10, and quarterfinal pairings (4 v 5/8 winner, 3 v 6/7 winner) are inferred from the standard pattern."
+      },
+      "dates": "March 10–13, 2027",
+      "venue": "Rocket Arena, Cleveland, Ohio",
+      "sources": [
+        "https://getsomemaction.com/news/2026/8/12/mac-announces-2026-27-mens-basketball-conference-schedule.aspx (top eight teams; tournament March 10-13 at Rocket Arena)",
+        "https://wmubroncos.com/news/2026/8/12/mens-basketball-mid-american-conference-announces-revised-format-for-2027-mens-and-womens-basketball-tournaments.aspx (MAC release: seeds 1-2 byes to semifinals, seeds 3-4 byes to quarterfinals, dates by day)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating.",
+        "seeds": [
+          "Miami OH",
+          "Akron",
+          "Toledo",
+          "Western Michigan",
+          "Eastern Michigan",
+          "Bowling Green",
+          "Ohio",
+          "UMass"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for first-round seed-vs-seed pairings only.",
+        "lines": [
+          {
+            "favorite": "Eastern Michigan",
+            "underdog": "UMass",
+            "spread": 1.0
+          },
+          {
+            "favorite": "Bowling Green",
+            "underdog": "Ohio",
+            "spread": 0.5
+          }
+        ]
+      }
+    },
+    "Mountain West": {
+      "site_name": "Mountain West",
+      "status": "verified",
+      "members": 10,
+      "team_count": 10,
+      "qualifiers": "All 10 members.",
+      "seeding_method": "Regular-season conference standing.",
+      "byes": {
+        "seeds_1_6": "bye into the quarterfinals (Thursday, March 11)"
+      },
+      "first_round_pairings": {
+        "seeds": "7-10",
+        "status": "Official: seeds 1-6 receive quarterfinal byes; 7-10 play first round. Pairings 7 v 10 and 8 v 9 follow the standard pattern; quarterfinal pairings (1 v 8/9 winner, 4 v 5, 2 v 7/10 winner, 3 v 6) are inferred."
+      },
+      "dates": "March 10–13, 2027",
+      "venue": "Thomas & Mack Center, Las Vegas",
+      "sources": [
+        "https://hawaiiathletics.com/news/2026/7/23/mens-basketball-mountain-west-announces-basketball-championship-brackets.aspx (Mountain West release: top six seeds bye into quarterfinals; men's tournament March 10-13; Thomas & Mack Center)",
+        "https://gculopes.com/news/2026/7/23/general-mountain-west-basketball-championship-bracket-format-unveiled (ten teams; top six byes into quarterfinals)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating.",
+        "seeds": [
+          "Grand Canyon",
+          "Nevada",
+          "Wyoming",
+          "New Mexico",
+          "UNLV",
+          "UTEP",
+          "San Jose St",
+          "Hawaii",
+          "UC Davis",
+          "Air Force"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown for first-round seed-vs-seed pairings only.",
+        "lines": [
+          {
+            "favorite": "San Jose St",
+            "underdog": "Air Force",
+            "spread": 12.0
+          },
+          {
+            "favorite": "Hawaii",
+            "underdog": "UC Davis",
+            "spread": 1.0
+          }
+        ]
+      }
     }
   },
   "pending_conferences": [
@@ -428,16 +587,13 @@
     "ASUN",
     "Big Sky",
     "Big South",
-    "Big West",
     "CAA",
     "C-USA",
     "Horizon",
     "Ivy",
     "MAAC",
-    "MAC",
     "MEAC",
     "Missouri Valley",
-    "Mountain West",
     "NEC",
     "OVC",
     "Patriot",

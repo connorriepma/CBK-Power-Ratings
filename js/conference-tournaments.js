@@ -110,6 +110,38 @@
       '<path d="M486 120 H508 V180 H540"/><path d="M486 240 H508 V180"/></g></svg>';
   }
 
+  // 8-team bracket (Big West, MAC): seeds 1-2 double bye to the semis; seeds 3-4 bye to the quarterfinals; 5-8 first round.
+  function eightBracket(s, sp, topSeed, botSeed, finalLabel) {
+    var sfx = {};
+    (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (-' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
+    var short = { 'Cal St Northridge': 'CSUN', 'UC Santa Barbara': 'UCSB', 'UC San Diego': 'UCSD', 'Sacramento St': 'Sac. St', 'Eastern Michigan': 'E. Michigan', 'Bowling Green': 'Bowling Gr.', 'Western Michigan': 'W. Michigan', 'Cal St Fullerton': 'Cal St Full.', 'San Jose St': 'San Jose St' };
+    var n = function (k) { var t = s[k - 1]; return k + ' ' + (short[t] || t) + (sfx[t] || ''); };
+    return '<svg width="100%" viewBox="0 0 680 220" role="img"><title>8-team conference tournament bracket, projected from current ratings</title><desc>Single-elimination bracket. Seeds 1-2 double bye to the semifinals; seeds 3-4 bye to the quarterfinals; seeds 5-8 play first round.</desc>' +
+      '<text class="ts" x="88" y="22" text-anchor="middle">First round</text><text class="ts" x="258" y="22" text-anchor="middle">Quarterfinals</text><text class="ts" x="428" y="22" text-anchor="middle">Semifinals</text><text class="ts" x="598" y="22" text-anchor="middle">Final</text>' +
+      box('c-gray', 30, 40, n(5), n(8)) + box('c-gray', 30, 120, n(6), n(7)) +
+      box('c-teal', 200, 40, n(topSeed), 'vs 5/8 winner') + box('c-teal', 200, 120, n(botSeed), 'vs 6/7 winner') +
+      box('c-purple', 370, 40, n(1), 'vs QF winner') + box('c-purple', 370, 120, n(2), 'vs QF winner') +
+      box('c-amber', 540, 80, 'Championship', finalLabel) +
+      '<g fill="none" style="stroke:var(--border-strong)" stroke-width="1">' +
+      '<path d="M146 60 H200"/><path d="M146 140 H200"/><path d="M316 60 H370"/><path d="M316 140 H370"/><path d="M486 60 H508 V120 H540"/><path d="M486 140 H508 V120"/></g></svg>';
+  }
+
+  // 10-team bracket (Mountain West): seeds 1-6 bye into the quarterfinals; 7-10 first round.
+  function mwBracket(s, sp) {
+    var sfx = {};
+    (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (-' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
+    var short = { 'Cal St Northridge': 'CSUN', 'UC Santa Barbara': 'UCSB', 'UC San Diego': 'UCSD', 'Sacramento St': 'Sac. St', 'Eastern Michigan': 'E. Michigan', 'Bowling Green': 'Bowling Gr.', 'Western Michigan': 'W. Michigan', 'Cal St Fullerton': 'Cal St Full.', 'San Jose St': 'San Jose St' };
+    var n = function (k) { var t = s[k - 1]; return k + ' ' + (short[t] || t) + (sfx[t] || ''); };
+    return '<svg width="100%" viewBox="0 0 680 360" role="img"><title>Mountain West 2027 men\'s tournament bracket, projected from current ratings</title><desc>10-team single-elimination bracket. Seeds 1-6 bye into the quarterfinals; seeds 7-10 play first round.</desc>' +
+      '<text class="ts" x="88" y="22" text-anchor="middle">First round</text><text class="ts" x="258" y="22" text-anchor="middle">Quarterfinals</text><text class="ts" x="428" y="22" text-anchor="middle">Semifinals</text><text class="ts" x="598" y="22" text-anchor="middle">Final</text>' +
+      box('c-gray', 30, 40, n(8), n(9)) + box('c-gray', 30, 200, n(7), n(10)) +
+      box('c-teal', 200, 40, n(1), 'vs 8/9 winner') + box('c-teal', 200, 120, n(4), n(5)) + box('c-teal', 200, 200, n(2), 'vs 7/10 winner') + box('c-teal', 200, 280, n(3), n(6)) +
+      box('c-purple', 370, 100, 'Semifinal', 'Winners meet') + box('c-purple', 370, 260, 'Semifinal', 'Winners meet') +
+      box('c-amber', 540, 180, 'Championship', 'Sat, March 13') +
+      '<g fill="none" style="stroke:var(--border-strong)" stroke-width="1">' +
+      '<path d="M146 60 H200"/><path d="M146 220 H200"/><path d="M316 60 H340 V120 H370"/><path d="M316 140 H340 V120"/><path d="M316 220 H340 V280 H370"/><path d="M316 300 H340 V280"/><path d="M486 120 H508 V200 H540"/><path d="M486 280 H508 V200"/></g></svg>';
+  }
+
   function box(cls, x, y, a, b) {
     return '<g class="' + cls + '"><rect x="' + x + '" y="' + y + '" width="116" height="40" rx="8" stroke-width="0.5"/>' +
       '<text class="ts" x="' + (x + 58) + '" y="' + (y + 17) + '" text-anchor="middle">' + a + '</text>' +
@@ -119,7 +151,7 @@
   function card(name, c) {
     var ps = c.projected_seeds;
     var sp = c.projected_spreads && c.projected_spreads.lines;
-    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : name === 'SEC' ? big12Bracket(ps.seeds, sp, 'Sun, March 14') : name === 'Big East' ? bigEastBracket(ps.seeds, sp) : name === 'Pac-12' ? pac12Bracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
+    var bracket = !ps ? '<p class="page-note">Bracket pending.</p>' : '<div class="ct-bracket">' + (name === 'ACC' ? accBracket(ps.seeds, sp) : name === 'Big Ten' ? big10Bracket(ps.seeds, sp) : name === 'SEC' ? big12Bracket(ps.seeds, sp, 'Sun, March 14') : name === 'Big East' ? bigEastBracket(ps.seeds, sp) : name === 'Pac-12' ? pac12Bracket(ps.seeds, sp) : name === 'Big West' ? eightBracket(ps.seeds, sp, 3, 4, 'Sat, March 13') : name === 'MAC' ? eightBracket(ps.seeds, sp, 4, 3, 'Sat, March 13') : name === 'Mountain West' ? mwBracket(ps.seeds, sp) : big12Bracket(ps.seeds, sp)) + '</div>';
     return '<section class="ct-card"><h2>' + esc(name) + '</h2>' + bracket +
       '<p class="ct-meta"><strong>Dates:</strong> ' + esc(c.dates || 'TBD') + '<br><strong>Venue:</strong> ' + esc(c.venue || 'TBD') + '</p></section>';
   }
