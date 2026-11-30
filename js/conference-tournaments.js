@@ -68,18 +68,34 @@
     }
   }
 
+  function show(d, name) {
+    var body = document.getElementById('ct-body');
+    if (d.conferences[name]) {
+      body.innerHTML = card(name, d.conferences[name]);
+    } else {
+      body.innerHTML = '<section class="ct-card"><h2>' + esc(name) + '</h2><p class="page-note">Bracket pending.</p></section>';
+    }
+  }
+
   fetch('data/cbk_conference_tournament_templates_2027.json', { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
       var verified = Object.keys(d.conferences);
       var pending = (d.pending_conferences || []).filter(function (n) { return !d.conferences[n]; });
-      var sel = document.getElementById('ct-select');
-      sel.innerHTML =
-        verified.map(function (n) { return '<option value="' + esc(n) + '">' + esc(n) + '</option>'; }).join('') +
-        pending.map(function (n) { return '<option value="' + esc(n) + '">' + esc(n) + ' (pending)</option>'; }).join('');
-      sel.onchange = function () { show(d, sel.value); };
+      var all = verified.concat(pending);
+      var bar = document.getElementById('ct-tabs');
+      bar.innerHTML = all.map(function (n, i) {
+        return '<button type="button" class="ct-tab' + (i === 0 ? ' active' : '') + (d.conferences[n] ? '' : ' pending') +
+          '" data-conf="' + esc(n) + '">' + esc(n) + '</button>';
+      }).join('');
+      bar.addEventListener('click', function (e) {
+        var b = e.target.closest('.ct-tab');
+        if (!b) return;
+        bar.querySelectorAll('.ct-tab').forEach(function (t) { t.classList.toggle('active', t === b); });
+        show(d, b.getAttribute('data-conf'));
+      });
       document.getElementById('ct-count').textContent = verified.length + ' verified, ' + pending.length + ' pending';
-      show(d, sel.value);
+      show(d, all[0]);
     })
     .catch(function () {
       document.getElementById('load-error').hidden = false;
