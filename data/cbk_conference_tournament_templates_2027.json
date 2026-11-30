@@ -2,7 +2,8 @@
   "_about": "2027 conference tournament bracket templates. Step 1 of the plan. Only formats checked against the conference's official site are marked verified. Nothing here is guessed. Season: 2026-27. Seeding fallback (decided 2026-11-30): rating-based until conference records exist, preseason rating as tiebreaker.",
   "_status": {
     "verified": [
-      "ACC"
+      "ACC",
+      "Big 12 (2025-26 format; 2027 format not yet published)"
     ],
     "verified_but_partial": [],
     "pending": [
@@ -84,6 +85,77 @@
           }
         ]
       }
+    },
+    "Big 12": {
+      "site_name": "Big 12",
+      "status": "verified_from_2025_2026_formats",
+      "members": 16,
+      "team_count": 16,
+      "qualifiers": "All 16 members (16-team event).",
+      "seeding_method": "Regular-season conference record over 18 conference games. Tiebreaker procedures per the Big 12. Not yet entered here.",
+      "byes": {
+        "seeds_1_4": "double bye to quarterfinals",
+        "seeds_5_8": "first-round bye (second round)"
+      },
+      "first_round_pairings": {
+        "seeds": "9-16",
+        "status": "9 v 16, 10 v 15, 11 v 14, 12 v 13 (per the 2026 official bracket). 2027 pairings not yet published."
+      },
+      "dates": "March 9–13, 2027",
+      "venue": "T-Mobile Center, Kansas City, Mo.",
+      "sources": [
+        "https://big12sports.com/news/2026/9/17/2026-27-big-12-monster-energy-mens-basketball-schedule-unveiled.aspx (tournament dates and site)",
+        "https://big12sports.com/news/2025/3/9/bracket-set-for-phillips-66-big-12-mens-basketball-championship.aspx (top four double byes, 16 schools)",
+        "https://big12sports.com/feature/2026-mens-basketball-tournament (2026 first-round pairings 9 v 16 through 12 v 13)"
+      ],
+      "projected_seeds": {
+        "as_of": "2026-11-30",
+        "basis": "Current ratings (src/cbk_ratings.py), seeded by rating. Pairings follow the official 9-16 first-round format; round 2 and later pairings are projected.",
+        "seeds": [
+          "Houston",
+          "Arizona",
+          "Kansas",
+          "West Virginia",
+          "Texas Tech",
+          "Iowa St",
+          "Cincinnati",
+          "TCU",
+          "BYU",
+          "Baylor",
+          "Oklahoma St",
+          "Arizona St",
+          "UCF",
+          "Colorado",
+          "Utah",
+          "Kansas St"
+        ]
+      },
+      "projected_spreads": {
+        "as_of": "2026-11-30",
+        "basis": "Neutral-site spread from current ratings, rounded to 0.5. Shown only for the four first-round pairings.",
+        "lines": [
+          {
+            "favorite": "BYU",
+            "underdog": "Kansas St",
+            "spread": -11.0
+          },
+          {
+            "favorite": "Baylor",
+            "underdog": "Utah",
+            "spread": -10.5
+          },
+          {
+            "favorite": "Oklahoma St",
+            "underdog": "Colorado",
+            "spread": -6.5
+          },
+          {
+            "favorite": "Arizona St",
+            "underdog": "UCF",
+            "spread": -2.0
+          }
+        ]
+      }
     }
   },
   "pending_conferences": [
@@ -91,7 +163,6 @@
     "AAC",
     "America East",
     "ASUN",
-    "Big 12",
     "Big East",
     "Big Sky",
     "Big South",
