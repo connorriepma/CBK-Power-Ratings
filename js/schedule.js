@@ -76,8 +76,16 @@
   function gameRowHTML(g) {
     return '<div class="g-row no-date has-prob' + (tot ? ' has-total' : '') + '">' +
       '<div class="g-tag ' + (g.conf ? '' : 'nc') + '">' + esc(model.confTag(g)) + '</div>' +
-      '<div class="g-opp">' + matchupHTML(g) + '</div>' +
+      '<div class="g-opp"' + combinedTip(g) + '>' + matchupHTML(g) + '</div>' +
       lineHTML(g) + (tot ? totalHTML(g) : '') + probHTML(g) + '</div>';
+  }
+
+  // Hover tip on the matchup: the two teams' current ratings added together (the number the day's games are sorted by).
+  function combinedTip(g) {
+    var c = Games.combinedRating(model, g);
+    if (c === null) return '';
+    var h = model.current[C.teamKey(g.home)], a = model.current[C.teamKey(g.away)];
+    return ' title="' + esc('Combined rating: ' + c.toFixed(2) + ' (' + g.home + ' ' + h.toFixed(2) + ' + ' + g.away + ' ' + a.toFixed(2) + ')') + '"';
   }
 
   function matchupHTML(g) {
