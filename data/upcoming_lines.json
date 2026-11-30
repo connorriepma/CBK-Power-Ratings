@@ -1,68 +1,5 @@
 {
  "games": {
-  "2026-11-29_drake_north-texas": {
-   "away": "drake",
-   "date": "2026-11-29",
-   "home": "north-texas",
-   "lines": {
-    "Draft Kings": {
-     "open": -1.5,
-     "spread": -1.5,
-     "total": 141.5
-    }
-   }
-  },
-  "2026-11-29_fresno-st_south-dakota-st": {
-   "away": "south-dakota-st",
-   "date": "2026-11-29",
-   "home": "fresno-st",
-   "lines": {
-    "Bovada": {
-     "open": -2.0,
-     "spread": -2.0,
-     "total": 150.0
-    },
-    "Draft Kings": {
-     "open": -2.5,
-     "spread": -1.5,
-     "total": 150.5
-    }
-   }
-  },
-  "2026-11-29_grand-canyon_incarnate-word": {
-   "away": "incarnate-word",
-   "date": "2026-11-29",
-   "home": "grand-canyon",
-   "lines": {
-    "Bovada": {
-     "open": -32.5,
-     "spread": -32.5,
-     "total": 154.5
-    },
-    "Draft Kings": {
-     "open": -33.5,
-     "spread": -30.5,
-     "total": 152.5
-    }
-   }
-  },
-  "2026-11-29_norfolk-st_washington": {
-   "away": "norfolk-st",
-   "date": "2026-11-29",
-   "home": "washington",
-   "lines": {
-    "Bovada": {
-     "open": -23.5,
-     "spread": -23.5,
-     "total": 144.5
-    },
-    "Draft Kings": {
-     "open": -22.5,
-     "spread": -21.5,
-     "total": 143.5
-    }
-   }
-  },
   "2026-11-30_arizona-st_montana": {
    "away": "montana",
    "date": "2026-11-30",
@@ -70,7 +7,7 @@
    "lines": {
     "Draft Kings": {
      "open": -23.5,
-     "spread": -22.5,
+     "spread": -23.5,
      "total": 142.5
     }
    }
@@ -82,7 +19,7 @@
    "lines": {
     "Draft Kings": {
      "open": -2.5,
-     "spread": -2.5,
+     "spread": -3.5,
      "total": 137.5
     }
    }
@@ -106,8 +43,8 @@
    "lines": {
     "Draft Kings": {
      "open": -24.5,
-     "spread": -24.5,
-     "total": 151.5
+     "spread": -25.5,
+     "total": 156.5
     }
    }
   },
@@ -118,8 +55,8 @@
    "lines": {
     "Draft Kings": {
      "open": -14.5,
-     "spread": -14.5,
-     "total": 134.5
+     "spread": -13.5,
+     "total": 135.5
     }
    }
   },
@@ -143,7 +80,7 @@
     "Draft Kings": {
      "open": 4.5,
      "spread": 4.5,
-     "total": 145.5
+     "total": 146.5
     }
    }
   },
@@ -155,7 +92,7 @@
     "Draft Kings": {
      "open": -9.5,
      "spread": -10.5,
-     "total": 155.5
+     "total": 156.5
     }
    }
   },
@@ -166,8 +103,8 @@
    "lines": {
     "Draft Kings": {
      "open": -43.5,
-     "spread": -43.5,
-     "total": 137.5
+     "spread": -44.5,
+     "total": 138.5
     }
    }
   },
@@ -179,7 +116,7 @@
     "Draft Kings": {
      "open": -19.5,
      "spread": -19.5,
-     "total": 149.5
+     "total": 150.5
     }
    }
   },
@@ -196,5 +133,5 @@
    }
   }
  },
- "updated": "2026-11-29T22:39:07Z"
+ "updated": "2026-11-30T08:00:34Z"
 }
