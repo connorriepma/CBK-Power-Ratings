@@ -787,3 +787,13 @@ body.has-ticker .sidebar { top: 52px; }
 .ct-table { width: 100%; border-collapse: collapse; }
 .ct-table th { text-align: left; width: 120px; padding: 6px 8px; font-weight: 500; color: var(--muted); }
 .ct-table td { padding: 6px 8px; }
+.ct-bracket { max-width: 680px; margin: 0 0 12px; }
+.ct-meta { margin: 0 0 12px; line-height: 1.6; }
+.ct-bracket text { fill: #e6e6e6; font-size: 12px; font-family: inherit; }
+.ct-bracket svg > text { fill: #9aa3b2; }
+.ct-bracket rect { fill: #26262a; stroke: #5a5f6b; }
+.ct-bracket .c-blue rect { fill: #16324d; stroke: #378ADD; }
+.ct-bracket .c-teal rect { fill: #123c33; stroke: #1D9E75; }
+.ct-bracket .c-purple rect { fill: #2a2550; stroke: #7F77DD; }
+.ct-bracket .c-amber rect { fill: #3d2e10; stroke: #BA7517; }
+.ct-bracket path { stroke: #5a5f6b; }
