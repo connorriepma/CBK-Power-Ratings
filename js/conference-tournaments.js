@@ -9,7 +9,8 @@
   function accBracket(s, sp) {
     var sfx = {};
     (sp || []).forEach(function (l) { sfx[l.favorite] = l.spread === 0 ? ' (PK)' : ' (' + l.spread.toFixed(1).replace(/\.0$/, '') + ')'; });
-    var n = function (k) { return k + ' ' + s[k - 1] + (sfx[s[k - 1]] || ''); };
+    var short = { 'North Carolina': 'UNC' };
+    var n = function (k) { var t = short[s[k - 1]] || s[k - 1]; return k + ' ' + t + (sfx[s[k - 1]] || ''); };
     return '<svg width="100%" viewBox="0 0 680 360" role="img"><title>ACC 2027 men\'s tournament bracket, projected from current ratings</title><desc>15-team single-elimination bracket with teams projected from current ratings. Matchups not yet published.</desc>' +
       '<text class="ts" x="76" y="22" text-anchor="middle">Round 1</text><text class="ts" x="208" y="22" text-anchor="middle">Round 2</text><text class="ts" x="340" y="22" text-anchor="middle">Quarterfinals</text><text class="ts" x="472" y="22" text-anchor="middle">Semifinals</text><text class="ts" x="604" y="22" text-anchor="middle">Final</text>' +
       box('c-gray', 18, 60, n(10), n(15)) + box('c-gray', 18, 160, n(11), n(14)) + box('c-gray', 18, 260, n(12), n(13)) +
