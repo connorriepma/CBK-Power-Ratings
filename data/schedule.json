@@ -43402,5 +43402,13 @@
   "away": "Non D1 Opponent",
   "neutral": false,
   "conf": false
+ },
+ {
+  "date": "2026-12-05",
+  "home": "Non D1 Opponent",
+  "away": "La Salle",
+  "neutral": true,
+  "conf": false,
+  "site": "Philadelphia"
  }
 ]
