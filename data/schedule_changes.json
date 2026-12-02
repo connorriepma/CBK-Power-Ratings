@@ -438,5 +438,20 @@
   "at": "2026-12-01T11:47:08Z",
   "change": "ADD 2026-12-05 La Salle @ Non D1 Opponent (neutral)",
   "type": "add"
+ },
+ {
+  "at": "2026-12-02T10:50:13Z",
+  "change": "ADD 2026-12-05 Temple @ Non D1 Opponent (neutral)",
+  "type": "add"
+ },
+ {
+  "at": "2026-12-02T10:50:13Z",
+  "change": "ADD 2026-12-05 Villanova @ Non D1 Opponent (neutral)",
+  "type": "add"
+ },
+ {
+  "at": "2026-12-02T10:50:13Z",
+  "change": "ADD 2026-12-09 Non D1 Opponent @ Cornell",
+  "type": "add"
  }
 ]

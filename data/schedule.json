@@ -43410,5 +43410,28 @@
   "neutral": true,
   "conf": false,
   "site": "Philadelphia"
+ },
+ {
+  "date": "2026-12-05",
+  "home": "Non D1 Opponent",
+  "away": "Temple",
+  "neutral": true,
+  "conf": false,
+  "site": "Philadelphia"
+ },
+ {
+  "date": "2026-12-05",
+  "home": "Non D1 Opponent",
+  "away": "Villanova",
+  "neutral": true,
+  "conf": false,
+  "site": "Philadelphia"
+ },
+ {
+  "date": "2026-12-09",
+  "home": "Cornell",
+  "away": "Non D1 Opponent",
+  "neutral": false,
+  "conf": false
  }
 ]
