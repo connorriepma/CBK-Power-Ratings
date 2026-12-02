@@ -1701,6 +1701,7 @@
 {"date":"2026-12-01","home":"troy","away":"furman","neutral":false,"homeScore":76,"awayScore":70,"line":2.0,"ts":"2026-12-02T03:08:01.000Z"},
 {"date":"2026-12-01","home":"uc-davis","away":"portland","neutral":false,"homeScore":60,"awayScore":66,"line":-2.5,"ts":"2026-12-02T04:38:15.000Z"},
 {"date":"2026-12-01","home":"ucf","away":"jacksonville","neutral":false,"homeScore":97,"awayScore":72,"line":-21.0,"buy":2.81,"ts":"2026-12-02T03:08:01.000Z"},
+{"date":"2026-12-01","home":"ucla","away":"oregon","neutral":false,"homeScore":88,"awayScore":73,"line":-8.0,"ts":"2026-12-02T05:23:22.000Z"},
 {"date":"2026-12-01","home":"virginia-tech","away":"ole-miss","neutral":false,"homeScore":66,"awayScore":72,"line":1.0,"ts":"2026-12-02T04:23:13.000Z"},
 {"date":"2026-12-01","home":"vmi","away":"unc-greensboro","neutral":false,"homeScore":83,"awayScore":80,"line":-2.0,"ts":"2026-12-02T03:08:01.000Z"},
 {"date":"2026-12-01","home":"west-georgia","away":"southern-indiana","neutral":false,"homeScore":84,"awayScore":68,"line":-2.0,"ts":"2026-12-01T18:03:27.000Z"},
