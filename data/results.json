@@ -1692,6 +1692,7 @@
 {"date":"2026-12-01","home":"rhode-island","away":"brown","neutral":false,"homeScore":78,"awayScore":63,"line":-14.5,"buy":0.2,"ts":"2026-12-02T03:08:01.000Z"},
 {"date":"2026-12-01","home":"saint-mary-s","away":"hofstra","neutral":false,"homeScore":81,"awayScore":71,"line":-23.0,"buy":3.58,"ts":"2026-12-02T04:38:15.000Z"},
 {"date":"2026-12-01","home":"san-diego","away":"hawaii","neutral":false,"homeScore":69,"awayScore":68,"line":-6.5,"ts":"2026-12-02T04:53:18.000Z"},
+{"date":"2026-12-01","home":"seattle","away":"norfolk-st","neutral":false,"homeScore":89,"awayScore":38,"line":-24.5,"buy":4.0,"ts":"2026-12-02T05:08:20.000Z"},
 {"date":"2026-12-01","home":"smu","away":"stephen-f-austin","neutral":false,"homeScore":98,"awayScore":92,"line":-10.0,"ts":"2026-12-02T03:38:05.000Z"},
 {"date":"2026-12-01","home":"southern","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":57,"line":null,"ts":"2026-12-01T19:07:12.000Z"},
 {"date":"2026-12-01","home":"st-johns","away":"columbia","neutral":false,"homeScore":92,"awayScore":57,"line":-21.5,"buy":3.08,"ts":"2026-12-02T03:08:01.000Z"},
