@@ -9,11 +9,11 @@
       "Big East",
       "Pac-12",
       "Big West",
-      "MAC",
-      "Mountain West"
+      "MAC"
     ],
     "verified_but_partial": [],
     "pending": [
+      "Mountain West bracket held as a draft in _drafts until its official 2027 format is confirmed",
       "30 conferences not yet researched (incl. WCC)",
       "MAC first-round pairings"
     ]
@@ -525,7 +525,39 @@
           }
         ]
       }
-    },
+    }
+  },
+  "pending_conferences": [
+    "A10",
+    "AAC",
+    "America East",
+    "ASUN",
+    "Big Sky",
+    "Big South",
+    "CAA",
+    "C-USA",
+    "Horizon",
+    "Ivy",
+    "MAAC",
+    "MEAC",
+    "Missouri Valley",
+    "NEC",
+    "OVC",
+    "Patriot",
+    "SWAC",
+    "Southern",
+    "Southland",
+    "Summit League",
+    "Sun Belt",
+    "UAC",
+    "WCC",
+    "Mountain West"
+  ],
+  "_notes": {
+    "SWAC": "Verified in an earlier session (10 qualifiers, new format). Details not yet entered here.",
+    "MAC": "Verified in an earlier session (8 qualifiers). Seeds 5-8 first-round pairings unknown. Details not yet entered here."
+  },
+  "_drafts": {
     "Mountain West": {
       "site_name": "Mountain West",
       "status": "verified",
@@ -589,34 +621,5 @@
         ]
       }
     }
-  },
-  "pending_conferences": [
-    "A10",
-    "AAC",
-    "America East",
-    "ASUN",
-    "Big Sky",
-    "Big South",
-    "CAA",
-    "C-USA",
-    "Horizon",
-    "Ivy",
-    "MAAC",
-    "MEAC",
-    "Missouri Valley",
-    "NEC",
-    "OVC",
-    "Patriot",
-    "SWAC",
-    "Southern",
-    "Southland",
-    "Summit League",
-    "Sun Belt",
-    "UAC",
-    "WCC"
-  ],
-  "_notes": {
-    "SWAC": "Verified in an earlier session (10 qualifiers, new format). Details not yet entered here.",
-    "MAC": "Verified in an earlier session (8 qualifiers). Seeds 5-8 first-round pairings unknown. Details not yet entered here."
   }
 }
