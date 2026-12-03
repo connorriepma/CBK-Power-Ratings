@@ -43406,22 +43406,6 @@
  {
   "date": "2026-12-05",
   "home": "Non D1 Opponent",
-  "away": "La Salle",
-  "neutral": true,
-  "conf": false,
-  "site": "Philadelphia"
- },
- {
-  "date": "2026-12-05",
-  "home": "Non D1 Opponent",
-  "away": "Temple",
-  "neutral": true,
-  "conf": false,
-  "site": "Philadelphia"
- },
- {
-  "date": "2026-12-05",
-  "home": "Non D1 Opponent",
   "away": "Villanova",
   "neutral": true,
   "conf": false,
@@ -43430,6 +43414,29 @@
  {
   "date": "2026-12-09",
   "home": "Cornell",
+  "away": "Non D1 Opponent",
+  "neutral": false,
+  "conf": false
+ },
+ {
+  "date": "2026-12-05",
+  "home": "Drexel",
+  "away": "La Salle",
+  "neutral": true,
+  "conf": false,
+  "site": "Philadelphia"
+ },
+ {
+  "date": "2026-12-05",
+  "home": "Penn",
+  "away": "Temple",
+  "neutral": true,
+  "conf": false,
+  "site": "Philadelphia"
+ },
+ {
+  "date": "2026-12-09",
+  "home": "Oregon",
   "away": "Non D1 Opponent",
   "neutral": false,
   "conf": false

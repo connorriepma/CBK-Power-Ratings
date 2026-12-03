@@ -453,5 +453,20 @@
   "at": "2026-12-02T10:50:13Z",
   "change": "ADD 2026-12-09 Non D1 Opponent @ Cornell",
   "type": "add"
+ },
+ {
+  "at": "2026-12-03T08:19:48Z",
+  "change": "REPLACE La Salle @ Non D1 Opponent -> 2026-12-05 La Salle @ Drexel",
+  "type": "replace"
+ },
+ {
+  "at": "2026-12-03T08:19:48Z",
+  "change": "REPLACE Temple @ Non D1 Opponent -> 2026-12-05 Temple @ Penn",
+  "type": "replace"
+ },
+ {
+  "at": "2026-12-03T08:19:48Z",
+  "change": "ADD 2026-12-09 Non D1 Opponent @ Oregon",
+  "type": "add"
  }
 ]
