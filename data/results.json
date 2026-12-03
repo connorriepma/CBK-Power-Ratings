@@ -1740,6 +1740,7 @@
 {"date":"2026-12-02","home":"maryland","away":"american","neutral":false,"homeScore":89,"awayScore":81,"line":-14.0,"ts":"2026-12-03T02:16:08.000Z"},
 {"date":"2026-12-02","home":"memphis","away":"jackson-st","neutral":false,"homeScore":83,"awayScore":57,"line":-24.5,"buy":4.0,"ts":"2026-12-03T02:01:05.000Z"},
 {"date":"2026-12-02","home":"miami-oh","away":"central-michigan","neutral":false,"homeScore":93,"awayScore":83,"line":-10.5,"ts":"2026-12-03T02:01:05.000Z"},
+{"date":"2026-12-02","home":"miami","away":"alabama","neutral":false,"homeScore":101,"awayScore":68,"line":-5.5,"ts":"2026-12-03T04:31:30.000Z"},
 {"date":"2026-12-02","home":"michigan-st","away":"minnesota","neutral":false,"homeScore":81,"awayScore":67,"line":-8.5,"ts":"2026-12-03T02:01:05.000Z"},
 {"date":"2026-12-02","home":"mississippi-st","away":"georgia-tech","neutral":false,"homeScore":90,"awayScore":80,"line":-9.5,"ts":"2026-12-03T04:16:26.000Z"},
 {"date":"2026-12-02","home":"morehead-st","away":"bellarmine","neutral":false,"homeScore":51,"awayScore":58,"line":2.0,"ts":"2026-12-03T02:46:13.000Z"},
@@ -1770,5 +1771,6 @@
 {"date":"2026-12-02","home":"virginia","away":"kentucky","neutral":false,"homeScore":73,"awayScore":76,"line":-12.0,"ts":"2026-12-03T02:31:10.000Z"},
 {"date":"2026-12-02","home":"western-carolina","away":"non-d1-opponent","neutral":false,"homeScore":117,"awayScore":49,"line":null,"ts":"2026-12-03T02:01:05.000Z"},
 {"date":"2026-12-02","home":"western-michigan","away":"buffalo","neutral":false,"homeScore":75,"awayScore":64,"line":-7.0,"ts":"2026-12-03T02:16:08.000Z"},
+{"date":"2026-12-02","home":"wyoming","away":"austin-peay","neutral":false,"homeScore":93,"awayScore":67,"line":-16.5,"buy":1.08,"ts":"2026-12-03T04:31:30.000Z"},
 {"date":"2026-12-02","home":"xavier","away":"texas-southern","neutral":false,"homeScore":96,"awayScore":68,"line":-29.5,"buy":4.0,"ts":"2026-12-03T02:01:05.000Z"}
 ]
