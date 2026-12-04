@@ -76,6 +76,7 @@
   function renderPeriod() {
     var by = $('ac-by').value, d, label, head;
     $('ac-bigwrap').hidden = by !== 'day';
+    if (by === 'conf') { renderConf(); return; }
     if (by === 'day') { d = A.byDay(rows, $('ac-big').checked ? 50 : 1); label = function (x) { return fmtDate(x.key); }; head = 'Date'; }
     else if (by === 'week') { d = A.byWeek(rows, M.weekStart); label = function (x) { return fmtDate(x.key); }; head = 'Week of'; }
     else { d = A.byMonth(rows); label = function (x) { return MONTHS[+x.key.slice(5) - 1] + ' ' + x.key.slice(0, 4); }; head = 'Month'; }
@@ -91,7 +92,7 @@
   function renderPower() {
     var p = A.powerSplit(rows, conf);
     var line = function (label, o) { return '<tr><td data-l="Group" class="ms-date">' + label + '</td><td data-l="Games" class="ms-num">' + o.n + '</td><td data-l="MAE" class="ms-num">' + (o.mae === null ? DASH : o.mae.toFixed(2)) + '</td></tr>'; };
-    $('ac-conf').innerHTML = $('ac-power').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Group</th><th>Games</th><th>MAE</th></tr></thead><tbody>' +
+    $('ac-power').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Group</th><th>Games</th><th>MAE</th></tr></thead><tbody>' +
       line('All rated games', p.all) + line('Any power-conference team', p.any) + line('Power vs power', p.both) + line('No power-conference team', p.neither) +
       '</tbody></table></div><div class="ms-foot">Power conferences: ' + A.POWER.join(', ') + '.</div>';
   }
@@ -117,11 +118,11 @@
       return (x < y ? -1 : x > y ? 1 : 0) * confSort.dir;
     });
     var th = function (col, label) { return '<th class="ac-sort" data-col="' + col + '">' + label + (confSort.col === col ? (confSort.dir < 0 ? ' \u25BE' : ' \u25B4') : '') + '</th>'; };
-    $('ac-conf').innerHTML = '<div class="ms-scroll"><table><thead><tr>' + th('conf', 'Conference') + th('n', 'Games') + th('mae', 'MAE') + '</tr></thead><tbody>' +
+    $('ac-period').innerHTML = '<div class="ms-scroll"><table><thead><tr>' + th('conf', 'Conference') + th('n', 'Games') + th('mae', 'MAE') + '</tr></thead><tbody>' +
       d.map(function (x) {
         return '<tr><td data-l="Conference" class="ms-date">' + x.conf + '</td><td data-l="Games" class="ms-num">' + x.n + '</td><td data-l="MAE" class="ms-num">' + x.mae.toFixed(2) + '</td></tr>';
       }).join('') + '</tbody></table></div><div class="ms-foot">Every rated game a conference\u2019s teams played, including games against other conferences; a game counts once for each conference involved. Click a column to sort. Small conferences have few games, so one bad day moves their number a lot.</div>';
-    Array.prototype.forEach.call($('ac-conf').querySelectorAll('.ac-sort'), function (h) {
+    Array.prototype.forEach.call($('ac-period').querySelectorAll('.ac-sort'), function (h) {
       h.addEventListener('click', function () {
         var c = h.getAttribute('data-col');
         confSort = { col: c, dir: confSort.col === c ? -confSort.dir : (c === 'conf' ? 1 : c === 'mae' ? -1 : -1) };
