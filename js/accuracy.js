@@ -6,6 +6,7 @@
   var C = window.CBK;
   var M = window.CBKMissesMath;
   var A = window.CBKAccuracyMath;
+  var GOAL = 9.65;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
   var model, rows = [], conf = {};
@@ -20,7 +21,7 @@
   // Line chart (season-to-date and daily MAE) over a bar panel (daily change in the season figure). Days with 10+ games only.
   function renderChart() {
     var d = A.byDay(rows, 10);
-    if (d.length < 2) { $('ac-chart').innerHTML = '<div class="ms-empty"><b>Not enough days yet</b>The chart starts once two days have 10 or more games.</div>'; return; }
+    if (d.length < 2) { $('ac-goal').innerHTML = $('ac-chart').innerHTML = '<div class="ms-empty"><b>Not enough days yet</b>The chart starts once two days have 10 or more games.</div>'; return; }
     var W = 860, L = 44, R = 118, T = 12, H1 = 250, GAP = 34, H2 = 110, B = 24;
     var H = T + H1 + GAP + H2 + B, pw = W - L - R;
     var lo = 7, hi = 13, i;
@@ -95,6 +96,19 @@
       '</tbody></table></div><div class="ms-foot">Power conferences: ' + A.POWER.join(', ') + '.</div>';
   }
 
+  function renderGoal() {
+    var g = A.goal(rows, GOAL, [500, 1000, 2000, 4000]);
+    var ok = g.gap <= 0;
+    $('ac-goal').innerHTML =
+      '<div class="ms-sum"><div><b>' + GOAL.toFixed(2) + '</b><span>Season goal (MAE)</span></div>' +
+      '<div><b>' + g.mae.toFixed(2) + '</b><span>Season to date</span></div>' +
+      '<div><b>' + (ok ? 'On goal' : sgn(g.gap, 2)) + '</b><span>' + (ok ? 'At or under the goal' : 'Points above the goal') + '</span></div></div>' +
+      '<div class="ms-scroll"><table><thead><tr><th>If the next games are</th><th>They need to average</th></tr></thead><tbody>' +
+      g.needs.map(function (x) {
+        return '<tr><td data-l="Next games" class="ms-date">' + x.next.toLocaleString() + '</td><td data-l="Needed MAE" class="ms-num">' + x.need.toFixed(2) + '</td></tr>';
+      }).join('') + '</tbody></table></div>';
+  }
+
   function render() {
     var st = M.summary(rows);
     $('ac-count').textContent = rows.length + (rows.length === 1 ? ' rated game' : ' rated games');
@@ -109,6 +123,7 @@
       '<div><b>' + st.n + '</b><span>Games</span></div>';
 
 
+    renderGoal();
     renderChart();
     renderPeriod();
     renderPower();
