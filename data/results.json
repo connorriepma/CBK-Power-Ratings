@@ -1778,5 +1778,7 @@
 {"date":"2026-12-02","home":"western-carolina","away":"non-d1-opponent","neutral":false,"homeScore":117,"awayScore":49,"line":null,"ts":"2026-12-03T02:01:05.000Z"},
 {"date":"2026-12-02","home":"western-michigan","away":"buffalo","neutral":false,"homeScore":75,"awayScore":64,"line":-7.0,"ts":"2026-12-03T02:16:08.000Z"},
 {"date":"2026-12-02","home":"wyoming","away":"austin-peay","neutral":false,"homeScore":93,"awayScore":67,"line":-16.5,"buy":1.08,"ts":"2026-12-03T04:31:30.000Z"},
-{"date":"2026-12-02","home":"xavier","away":"texas-southern","neutral":false,"homeScore":96,"awayScore":68,"line":-29.5,"buy":4.0,"ts":"2026-12-03T02:01:05.000Z"}
+{"date":"2026-12-02","home":"xavier","away":"texas-southern","neutral":false,"homeScore":96,"awayScore":68,"line":-29.5,"buy":4.0,"ts":"2026-12-03T02:01:05.000Z"},
+{"date":"2026-12-03","home":"indiana","away":"western-illinois","neutral":false,"homeScore":88,"awayScore":57,"line":-36.0,"buy":4.0,"ts":"2026-12-04T00:58:28.000Z"},
+{"date":"2026-12-03","home":"vermont","away":"princeton","neutral":false,"homeScore":73,"awayScore":78,"line":3.5,"ts":"2026-12-04T00:58:28.000Z"}
 ]
