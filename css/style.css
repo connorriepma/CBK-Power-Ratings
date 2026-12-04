@@ -801,3 +801,23 @@ body.has-ticker .sidebar { top: 52px; }
 .ct-tab { font: inherit; font-size: 12px; padding: 5px 9px; border-radius: 6px; border: 0.5px solid #3a3f4b; background: transparent; color: #9aa3b2; cursor: pointer; }
 .ct-tab.pending { opacity: 0.6; }
 .ct-tab.active { background: rgba(124, 130, 255, 0.15); color: #c9ccff; border-color: #7c82ff; opacity: 1; }
+
+/* Model Accuracy: trend chart, key and day filter */
+#view-misses .ac-svg { width: 100%; height: auto; display: block; }
+#view-misses .ac-grid { stroke: var(--wood-line); stroke-width: 1; }
+#view-misses .ac-zero { stroke: var(--muted); stroke-width: 1.5; }
+#view-misses .ac-ax { font-size: 11px; fill: var(--muted); }
+#view-misses .ac-cap { font-size: 11px; fill: var(--muted); }
+#view-misses .ac-cum { fill: none; stroke: #257de0; stroke-width: 3; stroke-linejoin: round; }
+#view-misses .ac-day { fill: none; stroke: #f47230; stroke-width: 2; stroke-linejoin: round; }
+#view-misses .ac-dot { fill: #f47230; stroke: var(--panel); stroke-width: 1.5; }
+#view-misses .ac-bar { fill: #257de0; }
+#view-misses .ac-goal { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 5 4; }
+#view-misses .ac-lab { font-size: 12px; fill: var(--ink, currentColor); }
+#view-misses .ac-key { display: flex; gap: 16px; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+#view-misses .ac-key span::before { content: ''; display: inline-block; width: 18px; height: 3px; margin-right: 6px; vertical-align: middle; background: #257de0; }
+#view-misses .ac-key .ac-k-day::before { background: #f47230; height: 2px; }
+#view-misses .ac-key .ac-k-goal::before { background: none; border-top: 2px dashed var(--muted); height: 0; }
+#view-misses .ac-min { display: inline-block; margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+#view-misses .ac-def { max-width: 760px; margin: 0 0 16px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+#view-misses .ac-def b { color: var(--ink); }

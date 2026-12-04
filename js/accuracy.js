@@ -5,6 +5,7 @@
 
   var C = window.CBK;
   var M = window.CBKMissesMath;
+  var A = window.CBKAccuracyMath;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
   var model, rows = [];
@@ -14,18 +15,71 @@
   function sgn(x, d) { var t = Math.abs(x).toFixed(d == null ? 1 : d); return (+t === 0 ? '' : x > 0 ? '+' : '\u2212') + t; }
   var DASH = '<span class="muted">&mdash;</span>';
 
+
+
+  // Line chart (season-to-date and daily MAE) over a bar panel (daily change in the season figure). Days with 10+ games only.
+  function renderChart() {
+    var d = A.byDay(rows, 10);
+    if (d.length < 2) { $('ac-chart').innerHTML = '<div class="ms-empty"><b>Not enough days yet</b>The chart starts once two days have 10 or more games.</div>'; return; }
+    var W = 860, L = 44, R = 118, T = 12, H1 = 250, GAP = 34, H2 = 110, B = 24;
+    var H = T + H1 + GAP + H2 + B, pw = W - L - R;
+    var lo = 7, hi = 13, i;
+    d.forEach(function (x) { if (x.mae < lo) lo = Math.floor(x.mae); if (x.mae > hi) hi = Math.ceil(x.mae); });
+    var chgs = d.map(function (x) { return x.chg || 0; });
+    var cmin = Math.min(-0.1, Math.min.apply(null, chgs)), cmax = Math.max(0.1, Math.max.apply(null, chgs));
+    cmin = Math.floor(cmin * 10) / 10; cmax = Math.ceil(cmax * 10) / 10;
+    var xs = function (k) { return L + (d.length === 1 ? 0 : k * pw / (d.length - 1)); };
+    var y1 = function (v) { return T + (hi - v) / (hi - lo) * H1; };
+    var top2 = T + H1 + GAP;
+    var y2 = function (v) { return top2 + (cmax - v) / (cmax - cmin) * H2; };
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Season-to-date and daily MAE by day, with the daily change in season MAE below" class="ac-svg">';
+    for (i = lo; i <= hi; i++) s += '<line x1="' + L + '" x2="' + (L + pw) + '" y1="' + y1(i) + '" y2="' + y1(i) + '" class="ac-grid"/><text x="' + (L - 6) + '" y="' + (y1(i) + 4) + '" text-anchor="end" class="ac-ax">' + i + '</text>';
+    for (i = Math.round(cmin * 10); i <= Math.round(cmax * 10); i += 2) s += '<line x1="' + L + '" x2="' + (L + pw) + '" y1="' + y2(i / 10) + '" y2="' + y2(i / 10) + '" class="' + (i === 0 ? 'ac-zero' : 'ac-grid') + '"/><text x="' + (L - 6) + '" y="' + (y2(i / 10) + 4) + '" text-anchor="end" class="ac-ax">' + (i > 0 ? '+' : i < 0 ? '−' : '') + Math.abs(i / 10).toFixed(1) + '</text>';
+    s += '<text x="' + L + '" y="' + (top2 - 8) + '" class="ac-cap">Daily change in season MAE (up = got worse)</text>';
+    var pts = function (f, y) { return d.map(function (x, k) { return xs(k).toFixed(1) + ',' + y(f(x)).toFixed(1); }).join(' '); };
+    s += '<polyline points="' + pts(function (x) { return x.mae; }, y1) + '" class="ac-day"/>';
+    s += '<polyline points="' + pts(function (x) { return x.cum; }, y1) + '" class="ac-cum"/>';
+    var bw = Math.max(3, Math.min(18, pw / d.length * 0.6));
+    d.forEach(function (x, k) {
+      var tip = fmtDate(x.date) + ': ' + x.n + ' games, daily MAE ' + x.mae.toFixed(2) + ', season ' + x.cum.toFixed(2) + (x.chg === null ? '' : ', change ' + sgn(x.chg, 2));
+      s += '<circle cx="' + xs(k).toFixed(1) + '" cy="' + y1(x.mae).toFixed(1) + '" r="3" class="ac-dot"><title>' + tip + '</title></circle>';
+      if (x.chg !== null) {
+        var yy = y2(Math.max(x.chg, 0)), hh = Math.abs(y2(x.chg) - y2(0));
+        s += '<rect x="' + (xs(k) - bw / 2).toFixed(1) + '" y="' + yy.toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + Math.max(hh, 1).toFixed(1) + '" class="ac-bar"><title>' + tip + '</title></rect>';
+      }
+    });
+    var last = d[d.length - 1];
+    // End labels: sorted top to bottom and pushed apart so they never overlap.
+    var labs = [
+      { y: y1(last.cum), t: 'Season ' + last.cum.toFixed(2), c: 'ac-lab-cum' },
+      { y: y1(last.mae), t: fmtDate(last.date) + ' ' + last.mae.toFixed(2), c: 'ac-lab-day' }
+    ].sort(function (p, q) { return p.y - q.y; });
+    for (i = 1; i < labs.length; i++) if (labs[i].y < labs[i - 1].y + 16) labs[i].y = labs[i - 1].y + 16;
+    labs.forEach(function (l) { s += '<text x="' + (L + pw + 8) + '" y="' + (l.y + 4).toFixed(1) + '" class="ac-lab ' + l.c + '">' + l.t + '</text>'; });
+    var every = Math.max(1, Math.ceil(d.length / 8));
+    d.forEach(function (x, k) { if (k % every === 0) s += '<text x="' + xs(k).toFixed(1) + '" y="' + (H - 6) + '" text-anchor="middle" class="ac-ax">' + fmtDate(x.date) + '</text>'; });
+    s += '</svg>';
+    $('ac-chart').innerHTML = '<div class="ac-key"><span class="ac-k-cum">Season to date</span><span class="ac-k-day">Daily</span></div>' + s +
+      '<div class="ms-foot">Days with 10 or more games (' + d.length + ' days). Smaller days still count toward the season line. Hover a point or bar for the numbers; the By week table below gives the weekly picture.</div>';
+  }
+
+
+
   function render() {
     var st = M.summary(rows);
     $('ac-count').textContent = rows.length + (rows.length === 1 ? ' rated game' : ' rated games');
     if (!st) {
       $('ac-sum').innerHTML = '';
-      $('ac-line').innerHTML = $('ac-week').innerHTML = '<div class="ms-empty"><b>No results yet</b>Games show up here once final scores are saved on the Schedule page.</div>';
+      $('ac-chart').innerHTML = $('ac-line').innerHTML = $('ac-week').innerHTML = '<div class="ms-empty"><b>No results yet</b>Games show up here once final scores are saved on the Schedule page.</div>';
       return;
     }
     $('ac-sum').innerHTML =
       '<div><b>' + st.mae.toFixed(2) + '</b><span>MAE (pts)</span></div>' +
       '<div><b>' + sgn(st.bias) + '</b><span>Favorite vs line (avg pts)</span></div>' +
       '<div><b>' + st.n + '</b><span>Games</span></div>';
+
+
+    renderChart();
 
     var lines = M.byLine(rows).filter(function (b) { return b.n; });
     $('ac-line').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Spread</th><th>Games</th><th>MAE</th><th>Avg line</th><th>Avg favorite margin</th><th>Favorite vs line</th><th>Favorite vs line (W-L)</th></tr></thead><tbody>' +

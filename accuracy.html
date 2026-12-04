@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=cr1">
+  <link rel="stylesheet" href="css/style.css?v=cr3">
 </head>
 <body class="has-ticker">
   <div class="ticker" id="ticker" role="region" aria-label="Top 25 teams"></div>
@@ -39,7 +39,10 @@
         <h1>Model Accuracy</h1>
         <div class="season">2026&ndash;27 &middot; <span id="ac-count"></span></div>
       </header>
+      <p class="ac-def"><b>MAE</b> most commonly stands for <b>Mean Absolute Error</b>, a metric that measures the average size of a prediction model&rsquo;s misses regardless of direction.</p>
       <div class="ms-sum" id="ac-sum"></div>
+      <h2>MAE through the season</h2>
+      <div id="ac-chart"></div>
       <h2>By spread</h2>
       <div id="ac-line"></div>
       <h2>By week</h2>
@@ -58,7 +61,8 @@
   <script src="js/ticker.js?v=20261025g"></script>
   <script src="js/game-view.js?v=20261107c"></script>
   <script src="js/misses-math.js?v=20261119a"></script>
-  <script src="js/accuracy.js?v=20261119a"></script>
+  <script src="js/accuracy-math.js?v=20261203a"></script>
+  <script src="js/accuracy.js?v=20261203a"></script>
   <script src="js/rail.js?v=20261101a"></script>
 </body>
 </html>
