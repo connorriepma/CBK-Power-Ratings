@@ -8,7 +8,7 @@
   var A = window.CBKAccuracyMath;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-  var model, rows = [];
+  var model, rows = [], conf = {};
   function lookup(e) { return model.buyGame({ date: e.date, home: e.home, away: e.away }); }
   function $(id) { return document.getElementById(id); }
   function fmtDate(iso) { var p = iso.split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]); }
@@ -87,12 +87,20 @@
       }).join('') + '</tbody></table></div><div class="ms-foot">' + NOTE[by] + '</div>';
   }
 
+  function renderPower() {
+    var p = A.powerSplit(rows, conf);
+    var line = function (label, o) { return '<tr><td data-l="Group" class="ms-date">' + label + '</td><td data-l="Games" class="ms-num">' + o.n + '</td><td data-l="MAE" class="ms-num">' + (o.mae === null ? DASH : o.mae.toFixed(2)) + '</td></tr>'; };
+    $('ac-power').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Group</th><th>Games</th><th>MAE</th></tr></thead><tbody>' +
+      line('All rated games', p.all) + line('Any power-conference team', p.any) + line('Power vs power', p.both) + line('No power-conference team', p.neither) +
+      '</tbody></table></div><div class="ms-foot">Power conferences: ' + A.POWER.join(', ') + '.</div>';
+  }
+
   function render() {
     var st = M.summary(rows);
     $('ac-count').textContent = rows.length + (rows.length === 1 ? ' rated game' : ' rated games');
     if (!st) {
       $('ac-sum').innerHTML = '';
-      $('ac-chart').innerHTML = $('ac-line').innerHTML = $('ac-period').innerHTML = '<div class="ms-empty"><b>No results yet</b>Games show up here once final scores are saved on the Schedule page.</div>';
+      $('ac-chart').innerHTML = $('ac-power').innerHTML = $('ac-line').innerHTML = $('ac-period').innerHTML = '<div class="ms-empty"><b>No results yet</b>Games show up here once final scores are saved on the Schedule page.</div>';
       return;
     }
     $('ac-sum').innerHTML =
@@ -103,6 +111,7 @@
 
     renderChart();
     renderPeriod();
+    renderPower();
 
     var lines = M.byLine(rows).filter(function (b) { return b.n; });
     $('ac-line').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Spread</th><th>Games</th><th>MAE</th><th>Avg line</th><th>Avg favorite margin</th><th>Favorite vs line</th><th>Favorite vs line (W-L)</th></tr></thead><tbody>' +
@@ -124,6 +133,7 @@
 
   C.load().then(function (m) {
     model = m;
+    m.teams.forEach(function (t) { conf[t.key] = t.conference; });
     $('ac-big').addEventListener('change', renderPeriod);
     $('ac-by').addEventListener('change', renderPeriod);
     rows = M.fromLog(m.log, lookup);
