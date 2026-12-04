@@ -65,3 +65,14 @@ test('byWeek folds a thin first week into the next one', () => {
   const w = A.byWeek(rows, wk);
   assert.equal(w.length, 1); assert.equal(w[0].key, '2026-11-02'); assert.equal(w[0].n, 13);
 });
+
+test('byConference: a game counts once for each conference involved, conference games once', () => {
+  const conf = { duke: 'ACC', unc: 'ACC', vermont: 'America East', maine: 'America East' };
+  const rows = [row('d', 'duke', 'unc', 8), row('d', 'duke', 'vermont', 12), row('d', 'vermont', 'maine', 4), row('d', 'duke', 'unknown', 20)];
+  const c = A.byConference(rows, conf);
+  const acc = c.find(x => x.conf === 'ACC'), ae = c.find(x => x.conf === 'America East');
+  assert.equal(acc.n, 3); near(acc.mae, (8 + 12 + 20) / 3);
+  assert.equal(ae.n, 2); near(ae.mae, 8);
+  assert.equal(c.length, 2);
+  assert.equal(c[0].conf, 'ACC');
+});

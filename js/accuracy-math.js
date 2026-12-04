@@ -47,6 +47,23 @@
     return byPeriod(rows, function (r) { var k = weekStart(r.date); return fold && k === fold.from ? fold.to : k; }, 1);
   }
 
+  // MAE for every game a conference's teams played. A game counts once for each conference involved (a conference game
+  // counts once). conf: team key -> conference name. Rows whose teams have no conference are left out.
+  // Returns [{ conf, n, mae }] sorted by games, most first.
+  function byConference(rows, conf) {
+    var map = {};
+    rows.forEach(function (r) {
+      var seen = {};
+      [conf[r.home], conf[r.away]].forEach(function (c) {
+        if (!c || seen[c]) return;
+        seen[c] = true;
+        (map[c] = map[c] || []).push(r);
+      });
+    });
+    return Object.keys(map).map(function (c) { return { conf: c, n: map[c].length, mae: mean(map[c]) }; })
+      .sort(function (a, b) { return b.n - a.n || (a.conf < b.conf ? -1 : 1); });
+  }
+
   // Power-conference split. conf: team key -> conference name. power: array of conference names (default the six).
   // Returns { all, any, both, anyN... } each { n, mae } (mae null when empty).
   function powerSplit(rows, conf, power) {
@@ -71,5 +88,5 @@
     };
   }
 
-  return { POWER: POWER, byPeriod: byPeriod, byDay: byDay, byWeek: byWeek, byMonth: byMonth, powerSplit: powerSplit, goal: goal };
+  return { POWER: POWER, byPeriod: byPeriod, byDay: byDay, byWeek: byWeek, byMonth: byMonth, byConference: byConference, powerSplit: powerSplit, goal: goal };
 });

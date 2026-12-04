@@ -91,7 +91,7 @@
   function renderPower() {
     var p = A.powerSplit(rows, conf);
     var line = function (label, o) { return '<tr><td data-l="Group" class="ms-date">' + label + '</td><td data-l="Games" class="ms-num">' + o.n + '</td><td data-l="MAE" class="ms-num">' + (o.mae === null ? DASH : o.mae.toFixed(2)) + '</td></tr>'; };
-    $('ac-power').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Group</th><th>Games</th><th>MAE</th></tr></thead><tbody>' +
+    $('ac-conf').innerHTML = $('ac-power').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Group</th><th>Games</th><th>MAE</th></tr></thead><tbody>' +
       line('All rated games', p.all) + line('Any power-conference team', p.any) + line('Power vs power', p.both) + line('No power-conference team', p.neither) +
       '</tbody></table></div><div class="ms-foot">Power conferences: ' + A.POWER.join(', ') + '.</div>';
   }
@@ -107,6 +107,27 @@
       g.needs.map(function (x) {
         return '<tr><td data-l="Next games" class="ms-date">' + x.next.toLocaleString() + '</td><td data-l="Needed MAE" class="ms-num">' + x.need.toFixed(2) + '</td></tr>';
       }).join('') + '</tbody></table></div>';
+  }
+
+  var confSort = { col: 'n', dir: -1 };
+  function renderConf() {
+    var d = A.byConference(rows, conf);
+    d.sort(function (a, b) {
+      var x = confSort.col === 'conf' ? a.conf : a[confSort.col], y = confSort.col === 'conf' ? b.conf : b[confSort.col];
+      return (x < y ? -1 : x > y ? 1 : 0) * confSort.dir;
+    });
+    var th = function (col, label) { return '<th class="ac-sort" data-col="' + col + '">' + label + (confSort.col === col ? (confSort.dir < 0 ? ' \u25BE' : ' \u25B4') : '') + '</th>'; };
+    $('ac-conf').innerHTML = '<div class="ms-scroll"><table><thead><tr>' + th('conf', 'Conference') + th('n', 'Games') + th('mae', 'MAE') + '</tr></thead><tbody>' +
+      d.map(function (x) {
+        return '<tr><td data-l="Conference" class="ms-date">' + x.conf + '</td><td data-l="Games" class="ms-num">' + x.n + '</td><td data-l="MAE" class="ms-num">' + x.mae.toFixed(2) + '</td></tr>';
+      }).join('') + '</tbody></table></div><div class="ms-foot">Every rated game a conference\u2019s teams played, including games against other conferences; a game counts once for each conference involved. Click a column to sort. Small conferences have few games, so one bad day moves their number a lot.</div>';
+    Array.prototype.forEach.call($('ac-conf').querySelectorAll('.ac-sort'), function (h) {
+      h.addEventListener('click', function () {
+        var c = h.getAttribute('data-col');
+        confSort = { col: c, dir: confSort.col === c ? -confSort.dir : (c === 'conf' ? 1 : c === 'mae' ? -1 : -1) };
+        renderConf();
+      });
+    });
   }
 
   function render() {
@@ -127,6 +148,7 @@
     renderChart();
     renderPeriod();
     renderPower();
+    renderConf();
 
     var lines = M.byLine(rows).filter(function (b) { return b.n; });
     $('ac-line').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Spread</th><th>Games</th><th>MAE</th><th>Avg line</th><th>Avg favorite margin</th><th>Favorite vs line</th><th>Favorite vs line (W-L)</th></tr></thead><tbody>' +

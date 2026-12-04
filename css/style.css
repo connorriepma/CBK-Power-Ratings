@@ -833,3 +833,4 @@ body.has-ticker .sidebar { top: 52px; }
 #view-misses .ac-fold summary::before { content: '\25B8'; color: var(--muted); font-size: 16px; transition: transform .15s; }
 #view-misses .ac-fold[open] summary::before { transform: rotate(90deg); }
 #view-misses .ac-fold > div { margin-top: 10px; }
+#view-misses .ac-sort { cursor: pointer; user-select: none; }
