@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=cr3">
+  <link rel="stylesheet" href="css/style.css?v=cr4">
 </head>
 <body class="has-ticker">
   <div class="ticker" id="ticker" role="region" aria-label="Top 25 teams"></div>
@@ -45,8 +45,12 @@
       <div id="ac-chart"></div>
       <h2>By spread</h2>
       <div id="ac-line"></div>
-      <h2>By week</h2>
-      <div id="ac-week"></div>
+      <div class="ac-viewbar">
+        <h2>Results by</h2>
+        <select id="ac-by" aria-label="Group results by"><option value="day">Day</option><option value="week" selected>Week</option><option value="month">Month</option></select>
+        <label class="ac-min" id="ac-bigwrap" hidden><input type="checkbox" id="ac-big" checked> Only days with 50+ games</label>
+      </div>
+      <div id="ac-period"></div>
       <div class="ms-foot" id="ac-foot"></div>
       <p class="load-error" id="load-error" hidden>The data could not be loaded.</p>
 
@@ -61,8 +65,8 @@
   <script src="js/ticker.js?v=20261025g"></script>
   <script src="js/game-view.js?v=20261107c"></script>
   <script src="js/misses-math.js?v=20261119a"></script>
-  <script src="js/accuracy-math.js?v=20261203a"></script>
-  <script src="js/accuracy.js?v=20261203a"></script>
+  <script src="js/accuracy-math.js?v=20261203d"></script>
+  <script src="js/accuracy.js?v=20261203d"></script>
   <script src="js/rail.js?v=20261101a"></script>
 </body>
 </html>

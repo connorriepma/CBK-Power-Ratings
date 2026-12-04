@@ -14,22 +14,37 @@
     return rows.reduce(function (s, r) { return s + r.abs; }, 0) / rows.length;
   }
 
-  // One entry per date, oldest first: { date, n, mae, cum (season-to-date MAE after that day), chg (change in cum vs the
-  // previous listed day, null on the first), cumN }. Every day feeds the running season number; days with fewer than
-  // minGames games are left out of the list (a 2-game day is noise) but still count toward the season-to-date figure.
-  function byDay(rows, minGames) {
+  // One entry per period (a date, a week or a month), oldest first:
+  // { key, date, n, mae, bias, cum (season-to-date MAE after that period), chg (change in cum vs the previous listed
+  // period, null on the first), cumN }. keyFn maps a row to its period key (sortable text). Every game feeds the running
+  // season number; periods with fewer than minGames games are left out of the list but still count toward it.
+  // bias is the favorite's margin minus the line (positive: favorites beat the line); null when rows lack pred/miss.
+  function byPeriod(rows, keyFn, minGames) {
     var min = minGames == null ? 1 : minGames, map = {};
-    rows.forEach(function (r) { (map[r.date] = map[r.date] || []).push(r); });
+    rows.forEach(function (r) { var k = keyFn(r); (map[k] = map[k] || []).push(r); });
     var out = [], n = 0, sum = 0, prev = null;
-    Object.keys(map).sort().forEach(function (d) {
-      var a = map[d], s = a.reduce(function (t, r) { return t + r.abs; }, 0);
+    Object.keys(map).sort().forEach(function (k) {
+      var a = map[k], s = a.reduce(function (t, r) { return t + r.abs; }, 0);
       n += a.length; sum += s;
       if (a.length < min) return;
       var cum = sum / n;
-      out.push({ date: d, n: a.length, mae: s / a.length, cum: cum, cumN: n, chg: prev === null ? null : cum - prev });
+      var bias = a.every(function (r) { return typeof r.pred === 'number' && typeof r.miss === 'number'; })
+        ? a.reduce(function (t, r) { return t + (r.pred >= 0 ? 1 : -1) * r.miss; }, 0) / a.length : null;
+      out.push({ key: k, date: k, n: a.length, mae: s / a.length, bias: bias, cum: cum, cumN: n, chg: prev === null ? null : cum - prev });
       prev = cum;
     });
     return out;
+  }
+
+  function byDay(rows, minGames) { return byPeriod(rows, function (r) { return r.date; }, minGames); }
+  function byMonth(rows) { return byPeriod(rows, function (r) { return r.date.slice(0, 7); }, 1); }
+  // Monday-start weeks, keyed by the Monday's date.
+  // A thin first week (a stray early game) is folded into the next week instead of standing alone.
+  function byWeek(rows, weekStart) {
+    var cnt = {};
+    rows.forEach(function (r) { var k = weekStart(r.date); cnt[k] = (cnt[k] || 0) + 1; });
+    var keys = Object.keys(cnt).sort(), fold = keys.length > 1 && cnt[keys[0]] < 10 ? { from: keys[0], to: keys[1] } : null;
+    return byPeriod(rows, function (r) { var k = weekStart(r.date); return fold && k === fold.from ? fold.to : k; }, 1);
   }
 
   // Power-conference split. conf: team key -> conference name. power: array of conference names (default the six).
@@ -56,5 +71,5 @@
     };
   }
 
-  return { POWER: POWER, byDay: byDay, powerSplit: powerSplit, goal: goal };
+  return { POWER: POWER, byPeriod: byPeriod, byDay: byDay, byWeek: byWeek, byMonth: byMonth, powerSplit: powerSplit, goal: goal };
 });

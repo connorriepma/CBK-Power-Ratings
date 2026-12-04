@@ -42,3 +42,26 @@ test('goal: season MAE, gap and the average the next games must run', () => {
   near(g.needs[1].need, (9 * 10 - 19) / 8);  // 8.875
   assert.equal(A.goal([], 9, [10]), null);
 });
+
+test('byMonth and byWeek group by period and keep the running season MAE', () => {
+  const rows = [row('2026-11-30', 'a', 'b', 10), row('2026-12-01', 'a', 'c', 6), row('2026-12-02', 'b', 'c', 8)];
+  const m = A.byMonth(rows);
+  assert.deepEqual(m.map(x => x.key), ['2026-11', '2026-12']);
+  near(m[0].mae, 10); near(m[1].mae, 7); near(m[1].cum, 8); near(m[1].chg, -2);
+  const wk = A.byWeek(rows, d => (d <= '2026-11-30' ? '2026-11-30' : '2026-11-30')); // same Monday for all three
+  assert.equal(wk.length, 1); near(wk[0].mae, 8);
+});
+
+test('byPeriod bias: favorite margin minus the line, null when rows lack pred/miss', () => {
+  const r = [{ date: 'd', home: 'a', away: 'b', abs: 3, pred: 5, miss: 3 }, { date: 'd', home: 'a', away: 'b', abs: 2, pred: -4, miss: 2 }];
+  near(A.byDay(r)[0].bias, (3 + -2) / 2);
+  assert.equal(A.byDay([row('d', 'a', 'b', 1)])[0].bias, null);
+});
+
+test('byWeek folds a thin first week into the next one', () => {
+  const wk = d => (d < '2026-11-02' ? '2026-10-26' : '2026-11-02');
+  const rows = [row('2026-10-30', 'a', 'b', 8)];
+  for (let i = 0; i < 12; i++) rows.push(row('2026-11-03', 'a', 'c' + i, 10));
+  const w = A.byWeek(rows, wk);
+  assert.equal(w.length, 1); assert.equal(w[0].key, '2026-11-02'); assert.equal(w[0].n, 13);
+});

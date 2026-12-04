@@ -65,12 +65,34 @@
 
 
 
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var NOTE = {
+    day: 'Season MAE is the running average through that day, counting every game. Change is against the previous day in the table, so with the 50+ filter on it spans any skipped days.',
+    week: 'Weeks run Monday to Sunday and are labeled by their Monday. Season MAE is the running average through that week; change is against the previous week.',
+    month: 'Season MAE is the running average through the end of that month; change is against the previous month.'
+  };
+
+  function renderPeriod() {
+    var by = $('ac-by').value, d, label, head;
+    $('ac-bigwrap').hidden = by !== 'day';
+    if (by === 'day') { d = A.byDay(rows, $('ac-big').checked ? 50 : 1); label = function (x) { return fmtDate(x.key); }; head = 'Date'; }
+    else if (by === 'week') { d = A.byWeek(rows, M.weekStart); label = function (x) { return fmtDate(x.key); }; head = 'Week of'; }
+    else { d = A.byMonth(rows); label = function (x) { return MONTHS[+x.key.slice(5) - 1] + ' ' + x.key.slice(0, 4); }; head = 'Month'; }
+    d = d.slice().reverse();
+    $('ac-period').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>' + head + '</th><th>Games</th><th>MAE</th><th>Season MAE</th><th>Change</th><th>Favorite vs line</th></tr></thead><tbody>' +
+      d.map(function (x) {
+        return '<tr><td data-l="' + head + '" class="ms-date">' + label(x) + '</td><td data-l="Games" class="ms-num">' + x.n + '</td><td data-l="MAE" class="ms-num">' + x.mae.toFixed(2) +
+          '</td><td data-l="Season MAE" class="ms-num">' + x.cum.toFixed(2) + '</td><td data-l="Change" class="ms-num">' + (x.chg === null ? DASH : sgn(x.chg, 2)) +
+          '</td><td data-l="Favorite vs line" class="ms-num">' + sgn(x.bias) + '</td></tr>';
+      }).join('') + '</tbody></table></div><div class="ms-foot">' + NOTE[by] + '</div>';
+  }
+
   function render() {
     var st = M.summary(rows);
     $('ac-count').textContent = rows.length + (rows.length === 1 ? ' rated game' : ' rated games');
     if (!st) {
       $('ac-sum').innerHTML = '';
-      $('ac-chart').innerHTML = $('ac-line').innerHTML = $('ac-week').innerHTML = '<div class="ms-empty"><b>No results yet</b>Games show up here once final scores are saved on the Schedule page.</div>';
+      $('ac-chart').innerHTML = $('ac-line').innerHTML = $('ac-period').innerHTML = '<div class="ms-empty"><b>No results yet</b>Games show up here once final scores are saved on the Schedule page.</div>';
       return;
     }
     $('ac-sum').innerHTML =
@@ -80,6 +102,7 @@
 
 
     renderChart();
+    renderPeriod();
 
     var lines = M.byLine(rows).filter(function (b) { return b.n; });
     $('ac-line').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Spread</th><th>Games</th><th>MAE</th><th>Avg line</th><th>Avg favorite margin</th><th>Favorite vs line</th><th>Favorite vs line (W-L)</th></tr></thead><tbody>' +
@@ -94,12 +117,6 @@
           '<td data-l="Favorite vs line (W-L)" class="ms-num">' + b.covered + '-' + b.lost + (b.pushed ? '-' + b.pushed : '') + '</td></tr>';
       }).join('') + '</tbody></table></div>';
 
-    $('ac-week').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Week of</th><th>Games</th><th>MAE</th><th>Favorite vs line</th></tr></thead><tbody>' +
-      M.byWeek(rows).slice().reverse().map(function (w) {
-        return '<tr><td data-l="Week of" class="ms-date">' + fmtDate(w.week) + '</td><td data-l="Games" class="ms-num">' + w.n +
-          '</td><td data-l="MAE" class="ms-num">' + w.mae.toFixed(2) + '</td><td data-l="Favorite vs line" class="ms-num">' + sgn(w.bias) + '</td></tr>';
-      }).join('') + '</tbody></table></div>';
-
     $('ac-foot').textContent = 'MAE (mean absolute error) is the average number of points the final margin landed from the line, ignoring direction. ' +
       '“Favorite vs line” is the favorite’s margin minus the line: positive means favorites did better than the line said on average, and zero means no bias. ' +
       'Spread is the size of the published line going into the game. Games against unrated opponents are left out.';
@@ -107,6 +124,8 @@
 
   C.load().then(function (m) {
     model = m;
+    $('ac-big').addEventListener('change', renderPeriod);
+    $('ac-by').addEventListener('change', renderPeriod);
     rows = M.fromLog(m.log, lookup);
     document.addEventListener('cbk-results', function () { rows = M.fromLog(model.log, lookup); render(); });
     render();

@@ -821,3 +821,8 @@ body.has-ticker .sidebar { top: 52px; }
 #view-misses .ac-min { display: inline-block; margin: 0 0 8px; font-size: 13px; color: var(--muted); }
 #view-misses .ac-def { max-width: 760px; margin: 0 0 16px; font-size: 14px; line-height: 1.55; color: var(--muted); }
 #view-misses .ac-def b { color: var(--ink); }
+#view-misses .ac-viewbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 26px 0 10px; }
+#view-misses .ac-viewbar h2 { margin: 0; }
+#view-misses .ac-viewbar select { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel); border: 1px solid var(--wood-line); border-radius: 3px; padding: 5px 10px; }
+#view-misses .ac-viewbar .ac-min { margin: 0 0 0 6px; }
+#view-misses .ac-min[hidden] { display: none; }
