@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=cr4">
+  <link rel="stylesheet" href="css/style.css?v=cr5">
 </head>
 <body class="has-ticker">
   <div class="ticker" id="ticker" role="region" aria-label="Top 25 teams"></div>
@@ -45,8 +45,10 @@
       <div id="ac-chart"></div>
       <h2>Power conferences</h2>
       <div id="ac-power"></div>
-      <h2>By spread</h2>
-      <div id="ac-line"></div>
+      <details class="ac-fold">
+        <summary><h2>By spread</h2></summary>
+        <div id="ac-line"></div>
+      </details>
       <div class="ac-viewbar">
         <h2>Results by</h2>
         <select id="ac-by" aria-label="Group results by"><option value="day">Day</option><option value="week" selected>Week</option><option value="month">Month</option></select>

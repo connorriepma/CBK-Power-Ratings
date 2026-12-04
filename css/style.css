@@ -826,3 +826,10 @@ body.has-ticker .sidebar { top: 52px; }
 #view-misses .ac-viewbar select { font: inherit; font-size: 14px; color: var(--ink); background: var(--panel); border: 1px solid var(--wood-line); border-radius: 3px; padding: 5px 10px; }
 #view-misses .ac-viewbar .ac-min { margin: 0 0 0 6px; }
 #view-misses .ac-min[hidden] { display: none; }
+#view-misses .ac-fold { margin: 26px 0 10px; }
+#view-misses .ac-fold summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 10px; }
+#view-misses .ac-fold summary::-webkit-details-marker { display: none; }
+#view-misses .ac-fold summary h2 { margin: 0; }
+#view-misses .ac-fold summary::before { content: '\25B8'; color: var(--muted); font-size: 16px; transition: transform .15s; }
+#view-misses .ac-fold[open] summary::before { transform: rotate(90deg); }
+#view-misses .ac-fold > div { margin-top: 10px; }
