@@ -1788,6 +1788,7 @@
 {"date":"2026-12-03","home":"indiana","away":"western-illinois","neutral":false,"homeScore":88,"awayScore":57,"line":-36.0,"buy":4.0,"ts":"2026-12-04T00:58:28.000Z"},
 {"date":"2026-12-03","home":"le-moyne","away":"binghamton","neutral":false,"homeScore":59,"awayScore":60,"line":-1.5,"ts":"2026-12-04T02:13:38.000Z"},
 {"date":"2026-12-03","home":"milwaukee","away":"wright-st","neutral":false,"homeScore":67,"awayScore":86,"line":5.0,"ts":"2026-12-04T02:58:44.000Z"},
+{"date":"2026-12-03","home":"nicholls","away":"ut-rio-grande-valley","neutral":false,"homeScore":72,"awayScore":77,"line":2.0,"ts":"2026-12-04T03:43:51.000Z"},
 {"date":"2026-12-03","home":"north-dakota-st","away":"uc-davis","neutral":false,"homeScore":95,"awayScore":98,"line":0,"ts":"2026-12-04T03:13:46.000Z"},
 {"date":"2026-12-03","home":"north-florida","away":"south-dakota","neutral":false,"homeScore":67,"awayScore":78,"line":-1.5,"ts":"2026-12-04T02:13:38.000Z"},
 {"date":"2026-12-03","home":"northern-arizona","away":"montana","neutral":false,"homeScore":62,"awayScore":80,"line":-3.0,"ts":"2026-12-04T03:28:48.000Z"},
@@ -1795,6 +1796,7 @@
 {"date":"2026-12-03","home":"radford","away":"non-d1-opponent","neutral":false,"homeScore":147,"awayScore":59,"line":null,"ts":"2026-12-04T01:43:34.000Z"},
 {"date":"2026-12-03","home":"se-missouri-st","away":"non-d1-opponent","neutral":false,"homeScore":97,"awayScore":70,"line":null,"ts":"2026-12-04T02:43:42.000Z"},
 {"date":"2026-12-03","home":"southern-illinois","away":"washington-st","neutral":false,"homeScore":84,"awayScore":69,"line":1.0,"ts":"2026-12-04T03:13:46.000Z"},
+{"date":"2026-12-03","home":"southern-utah","away":"idaho-st","neutral":false,"homeScore":70,"awayScore":86,"line":-1.0,"ts":"2026-12-04T03:43:51.000Z"},
 {"date":"2026-12-03","home":"st-thomas","away":"non-d1-opponent","neutral":false,"homeScore":106,"awayScore":44,"line":null,"ts":"2026-12-04T02:43:42.000Z"},
 {"date":"2026-12-03","home":"vcu","away":"coppin-st","neutral":false,"homeScore":93,"awayScore":55,"line":-30.5,"buy":4.0,"ts":"2026-12-04T02:13:38.000Z"},
 {"date":"2026-12-03","home":"vermont","away":"princeton","neutral":false,"homeScore":73,"awayScore":78,"line":3.5,"ts":"2026-12-04T00:58:28.000Z"}
