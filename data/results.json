@@ -1830,6 +1830,7 @@
 {"date":"2026-12-04","home":"seton-hall","away":"kansas-st","neutral":false,"homeScore":72,"awayScore":57,"line":-9,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"siena","away":"merrimack","neutral":false,"homeScore":78,"awayScore":75,"line":-4.5,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-05","home":"baylor","away":"memphis","neutral":false,"homeScore":90,"awayScore":76,"line":-9.5,"ts":"2026-12-05T19:29:29.819Z"},
+{"date":"2026-12-05","home":"florida-st","away":"dayton","neutral":false,"homeScore":95,"awayScore":81,"line":-9.5,"ts":"2026-12-05T19:29:50.869Z"},
 {"date":"2026-12-05","home":"louisville","away":"michigan","neutral":true,"homeScore":74,"awayScore":91,"line":-3,"ts":"2026-12-05T19:29:23.251Z"},
 {"date":"2026-12-05","home":"st-johns","away":"arizona","neutral":false,"homeScore":64,"awayScore":62,"line":2,"ts":"2026-12-05T19:29:40.402Z"}
 ]
