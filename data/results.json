@@ -1819,6 +1819,7 @@
 {"date":"2026-12-04","home":"illinois","away":"uconn","neutral":true,"homeScore":90,"awayScore":68,"line":-5,"ts":"2026-12-05T02:43:52.561Z"},
 {"date":"2026-12-04","home":"iona","away":"quinnipiac","neutral":false,"homeScore":86,"awayScore":82,"line":-3.0,"ts":"2026-12-05T02:49:12.000Z"},
 {"date":"2026-12-04","home":"loyola-chicago","away":"non-d1-opponent","neutral":false,"homeScore":86,"awayScore":46,"line":null,"ts":"2026-12-05T02:56:32.000Z"},
+{"date":"2026-12-04","home":"loyola-marymount","away":"hawaii","neutral":false,"homeScore":56,"awayScore":61,"line":-3.5,"ts":"2026-12-05T05:11:43.000Z"},
 {"date":"2026-12-04","home":"marist","away":"sacred-heart","neutral":false,"homeScore":54,"awayScore":63,"line":-5.0,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"new-haven","away":"columbia","neutral":false,"homeScore":64,"awayScore":79,"line":8.5,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"niagara","away":"mount-st-mary-s","neutral":false,"homeScore":71,"awayScore":64,"line":0,"ts":"2026-12-05T02:46:23.000Z"},
