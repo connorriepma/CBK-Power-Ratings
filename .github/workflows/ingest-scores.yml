@@ -10,6 +10,8 @@ name: Ingest scores
 # a job that stays running and checks every 15 minutes. src/ingest_window.py decides how long, in Pacific time:
 #   Mon-Fri and Sun: 5 pm to 10 pm.   Saturday: 9 am to midnight (several back-to-back jobs).
 # Extra starts are listed for both standard and daylight time; a start outside a window just checks once.
+# Relay: from 9 am to midnight Pacific every run, when it ends, starts the next one (src/ingest_window.py --relay-seconds,
+# --relay-active), so a skipped GitHub start cannot leave a gap. A run in the relay keeps checking at least 30 minutes.
 on:
   workflow_dispatch:
     inputs:
@@ -25,6 +27,9 @@ on:
       interval:
         description: "Test only: seconds between checks when looping"
         default: "900"
+      relay:
+        description: "Chain: when this run ends, start the next one (9 am to midnight Pacific)"
+        default: "false"
   schedule:
     # Times are UTC.
     - cron: "7 0,1 * * *"         # evening window starts (5:07 pm Pacific, daylight or standard time)
@@ -44,6 +49,7 @@ on:
 
 permissions:
   contents: write
+  actions: write      # lets a finished run start the next one (the relay)
 
 concurrency:
   group: ingest-scores
@@ -60,6 +66,8 @@ jobs:
       EVENT: ${{ github.event_name }}
       LOOP_MINUTES: ${{ github.event.inputs.loop_minutes || '0' }}
       INTERVAL: ${{ github.event.inputs.interval || '900' }}
+      RELAY: ${{ github.event.inputs.relay == 'true' }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -94,8 +102,9 @@ jobs:
           # How long to keep checking: set by src/ingest_window.py for scheduled starts, or the test minutes.
           NOW=$(date -u +%s)
           END=$NOW
-          if [ "$EVENT" = "schedule" ]; then
-            END=$((NOW + $(python3 src/ingest_window.py)))
+          if [ "$RELAY" = "true" ] || [ "$EVENT" = "schedule" ]; then
+            END=$((NOW + $(python3 src/ingest_window.py --relay-seconds)))
+            if [ "$LOOP_MINUTES" -gt 0 ]; then END=$((NOW + LOOP_MINUTES * 60)); fi    # test override
           elif [ "$LOOP_MINUTES" -gt 0 ]; then
             END=$((NOW + LOOP_MINUTES * 60))
           fi
@@ -107,4 +116,10 @@ jobs:
             if [ "$EVENT" != "push" ] && [ "$SAVE" = "true" ]; then git fetch -q origin main && git reset -q --hard origin/main; fi
             once && FAILED=0 || FAILED=1
           done
+
+          # The relay: GitHub sometimes skips scheduled starts for hours. A run that ends inside the game hours starts the
+          # next one itself, so one skipped start cannot leave a gap. (The next run waits its turn in the same queue.)
+          if { [ "$RELAY" = "true" ] || [ "$EVENT" = "schedule" ]; } && [ "$(python3 src/ingest_window.py --relay-active)" = "yes" ]; then
+            gh workflow run ingest-scores.yml --ref "$GITHUB_REF_NAME" -f save=true -f relay=true -f days="$DAYS" -f loop_minutes="$LOOP_MINUTES" -f interval="$INTERVAL" || echo "Could not start the next run (a scheduled start will pick it up)."
+          fi
           exit $FAILED

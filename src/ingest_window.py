@@ -23,5 +23,21 @@ def seconds_to_loop(now=None) -> int:
     return int(min((end - now).total_seconds(), CAP_MINUTES * 60))
 
 
+RELAY_HOURS = (9, 24)       # Pacific: the chain of back-to-back jobs runs from 9 am to midnight, every day
+RELAY_MINUTES = 30          # each job in the chain keeps checking this long, then starts the next one
+
+
+def relay_active(now=None) -> bool:
+    """True while a finished job should start the next one (so a skipped GitHub start cannot leave a gap)."""
+    now = (now or datetime.now(timezone.utc)).astimezone(PACIFIC)
+    return RELAY_HOURS[0] <= now.hour < RELAY_HOURS[1]
+
+
 if __name__ == "__main__":
-    print(seconds_to_loop())
+    import sys
+    if "--relay-active" in sys.argv:
+        print("yes" if relay_active() else "no")
+    elif "--relay-seconds" in sys.argv:       # how long a job in the chain should keep checking
+        print(max(seconds_to_loop(), RELAY_MINUTES * 60) if relay_active() else seconds_to_loop())
+    else:
+        print(seconds_to_loop())
