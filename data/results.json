@@ -1833,5 +1833,6 @@
 {"date":"2026-12-05","home":"florida-st","away":"dayton","neutral":false,"homeScore":95,"awayScore":81,"line":-9.5,"ts":"2026-12-05T19:29:50.869Z"},
 {"date":"2026-12-05","home":"louisville","away":"michigan","neutral":true,"homeScore":74,"awayScore":91,"line":-3,"ts":"2026-12-05T19:29:23.251Z"},
 {"date":"2026-12-05","home":"oklahoma","away":"arizona-st","neutral":true,"homeScore":54,"awayScore":59,"line":2,"ts":"2026-12-05T19:30:07.483Z"},
+{"date":"2026-12-05","home":"rhode-island","away":"providence","neutral":false,"homeScore":75,"awayScore":71,"line":2.5,"ts":"2026-12-05T19:30:11.801Z"},
 {"date":"2026-12-05","home":"st-johns","away":"arizona","neutral":false,"homeScore":64,"awayScore":62,"line":2,"ts":"2026-12-05T19:29:40.402Z"}
 ]
