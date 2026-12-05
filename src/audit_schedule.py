@@ -116,6 +116,10 @@ def plan(games, names, schedule, results, brackets, tbd=None):
         h, a = names.resolve(g["homeTeam"]), names.resolve(g["awayTeam"])
         if h is None and a is None:
             continue
+        if str(g.get("status")).lower() in ("cancelled", "canceled"):
+            # Never played and not coming back: leave our schedule alone (a row you removed must stay removed).
+            notes.append(f'ignored, API says cancelled: {game_date(g["startDate"])} {g["awayTeam"]} @ {g["homeTeam"]}')
+            continue
         if g.get("status") == "final" and g.get("homePoints") == g.get("awayPoints"):
             # "final" with a tied score (0-0): the API's placeholder for a pairing that was never played.
             notes.append(f'ignored, API lists it final with a tied score: {game_date(g["startDate"])} {g["awayTeam"]} @ {g["homeTeam"]}')

@@ -160,3 +160,13 @@ class TipTimeTests(unittest.TestCase):
     def test_merge_prunes_old(self):
         merged = aud.merge_times({"2026-11-01|A|B": "x", "2026-12-04|A|B": "y"}, {"2026-12-06|C|D": "z"}, date(2026, 12, 5))
         self.assertEqual(sorted(merged), ["2026-12-04|A|B", "2026-12-06|C|D"])
+
+
+class CancelledTests(unittest.TestCase):
+    def test_cancelled_game_is_not_added(self):
+        g = {"season": ing.SEASON, "seasonLabel": ing.SEASON_LABEL, "status": "cancelled", "homeTeam": "Creighton",
+             "awayTeam": "Oral Roberts", "startDate": "2026-12-02T01:00:00.000Z", "neutralSite": False,
+             "homePoints": None, "awayPoints": None}
+        changes, notes = aud.plan([g], NAMES, [], [], BRACKETS)
+        self.assertEqual(changes, [])
+        self.assertTrue(any("cancelled" in n for n in notes))
