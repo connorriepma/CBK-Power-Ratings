@@ -1813,6 +1813,7 @@
 {"date":"2026-12-04","home":"duke","away":"harvard","neutral":false,"homeScore":78,"awayScore":46,"line":-31.5,"buy":4.0,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"fairfield","away":"manhattan","neutral":false,"homeScore":81,"awayScore":70,"line":-8.0,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"fairleigh-dickinson","away":"lafayette","neutral":false,"homeScore":78,"awayScore":74,"line":0.5,"ts":"2026-12-05T02:46:23.000Z"},
+{"date":"2026-12-04","home":"florida-a-m","away":"norfolk-st","neutral":true,"homeScore":59,"awayScore":70,"line":3.0,"ts":"2026-12-05T03:41:37.000Z"},
 {"date":"2026-12-04","home":"grambling-st","away":"tennessee-st","neutral":true,"homeScore":56,"awayScore":64,"line":3.0,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"high-point","away":"wagner","neutral":false,"homeScore":79,"awayScore":46,"line":-25.5,"buy":4.0,"ts":"2026-12-05T02:46:23.000Z"},
 {"date":"2026-12-04","home":"illinois","away":"uconn","neutral":true,"homeScore":90,"awayScore":68,"line":-5,"ts":"2026-12-05T02:43:52.561Z"},
