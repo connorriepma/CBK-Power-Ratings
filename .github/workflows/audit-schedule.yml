@@ -57,8 +57,10 @@ jobs:
           for attempt in 1 2 3; do
             python3 src/audit_schedule.py $FLAG $EXTRA | tee out.txt || exit 1
             if [ -z "$FLAG" ] || git diff --quiet data/; then exit 0; fi
-            git add data/schedule.json data/postponed.json data/schedule_changes.json data/tbd_games.json
-            git commit -m "Schedule updated from the API ($(grep -c '^- ADD\|^- DATE\|^- NEUTRAL\|^- POSTPONED' out.txt) changes)"
+            git add data/schedule.json data/postponed.json data/schedule_changes.json data/tbd_games.json data/game_times.json
+            N=$(grep -c '^- ADD\|^- DATE\|^- NEUTRAL\|^- POSTPONED' out.txt || true)
+            if [ "$N" = "0" ]; then MSG="Tip times updated from the API"; else MSG="Schedule updated from the API ($N changes)"; fi
+            git commit -m "$MSG"
             if git push origin HEAD:${{ github.event_name == 'schedule' && 'main' || github.ref_name }}; then exit 0; fi
             echo "Push was rejected (someone saved at the same time). Starting over from the latest."
             git fetch origin ${{ github.event_name == 'schedule' && 'main' || github.ref_name }}
