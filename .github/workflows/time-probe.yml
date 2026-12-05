@@ -15,16 +15,20 @@ jobs:
       - run: |
           python3 - <<'PY'
           import json, os, urllib.request, urllib.parse, collections
-          q = {"season": 2027, "startDateRange": "2026-12-04T00:00:00Z", "endDateRange": "2026-12-07T00:00:00Z"}
-          req = urllib.request.Request("https://api.collegebasketballdata.com/games?" + urllib.parse.urlencode(q), headers={"Authorization": "Bearer " + os.environ["CBBD_API_KEY"]})
-          g = json.load(urllib.request.urlopen(req, timeout=120))
+          def pull(a, b):
+              q = {"season": 2027, "startDateRange": a, "endDateRange": b}
+              req = urllib.request.Request("https://api.collegebasketballdata.com/games?" + urllib.parse.urlencode(q), headers={"Authorization": "Bearer " + os.environ["CBBD_API_KEY"]})
+              return json.load(urllib.request.urlopen(req, timeout=120))
+          g = pull("2026-11-20T00:00:00Z", "2026-12-12T00:00:00Z") + pull("2027-01-05T00:00:00Z", "2027-01-20T00:00:00Z")
           print("games", len(g))
-          print("KEYS", sorted(g[0].keys()))
-          print("SAMPLE", json.dumps(g[0]))
-          tb = [k for k in g[0] if "tbd" in k.lower() or "time" in k.lower()]
-          print("TIME-ish keys", tb)
-          for k in tb:
-              print(k, collections.Counter(str(x.get(k)) for x in g).most_common(5))
-          c = collections.Counter(x["startDate"][11:19] for x in g)
-          print("start-time histogram", c.most_common(15))
+          print("tbd flag", collections.Counter(x["startTimeTbd"] for x in g))
+          sus = [x for x in g if x["startDate"][11:19] in ("04:00:00", "05:00:00", "04:59:00", "05:59:00", "06:00:00", "03:59:00")]
+          print("suspect stamps", collections.Counter((x["startDate"][11:19], x["startTimeTbd"], x["status"]) for x in sus).most_common(20))
+          for x in sus[:14]:
+              print("S", x["startDate"], x["startTimeTbd"], x["status"], x["awayTeam"], "@", x["homeTeam"], x["venue"], x["city"], x["state"])
+          tb = [x for x in g if x["startTimeTbd"]]
+          for x in tb[:10]:
+              print("T", x["startDate"], x["status"], x["awayTeam"], "@", x["homeTeam"])
+          mn = collections.Counter(x["startDate"][14:16] for x in g)
+          print("minutes", mn.most_common())
           PY
