@@ -1875,12 +1875,14 @@
 {"date":"2026-12-05","home":"new-mexico","away":"new-mexico-st","neutral":false,"homeScore":72,"awayScore":64,"line":-13.5,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"north-carolina-central","away":"usc-upstate","neutral":false,"homeScore":53,"awayScore":56,"line":-1,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"north-florida","away":"non-d1-opponent","neutral":false,"homeScore":85,"awayScore":75,"line":null,"ts":"2026-12-05T22:22:33.000Z"},
+{"date":"2026-12-05","home":"northern-colorado","away":"eastern-washington","neutral":false,"homeScore":82,"awayScore":73,"line":-4.0,"ts":"2026-12-05T23:22:42.000Z"},
 {"date":"2026-12-05","home":"northern-illinois","away":"milwaukee","neutral":false,"homeScore":84,"awayScore":66,"line":-5,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"northwestern","away":"byu","neutral":true,"homeScore":57,"awayScore":91,"line":10.0,"ts":"2026-12-05T23:07:40.000Z"},
 {"date":"2026-12-05","home":"notre-dame","away":"tcu","neutral":false,"homeScore":73,"awayScore":76,"line":1.5,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"oklahoma-st","away":"saint-mary-s","neutral":false,"homeScore":87,"awayScore":65,"line":-4,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"oklahoma","away":"arizona-st","neutral":true,"homeScore":54,"awayScore":59,"line":2,"ts":"2026-12-05T19:30:07.483Z"},
 {"date":"2026-12-05","home":"old-dominion","away":"richmond","neutral":false,"homeScore":66,"awayScore":59,"line":-0.5,"ts":"2026-12-05T22:22:33.000Z"},
+{"date":"2026-12-05","home":"oregon","away":"usc","neutral":false,"homeScore":75,"awayScore":81,"line":1.5,"ts":"2026-12-05T23:22:42.000Z"},
 {"date":"2026-12-05","home":"pittsburgh","away":"tarleton-st","neutral":false,"homeScore":70,"awayScore":50,"line":-24,"buy":3.94,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"purdue-fort-wayne","away":"cleveland-st","neutral":false,"homeScore":67,"awayScore":68,"line":-5,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"rhode-island","away":"providence","neutral":false,"homeScore":75,"awayScore":71,"line":2.5,"ts":"2026-12-05T19:30:11.801Z"},
@@ -1892,8 +1894,11 @@
 {"date":"2026-12-05","home":"st-johns","away":"arizona","neutral":false,"homeScore":64,"awayScore":62,"line":2,"ts":"2026-12-05T19:29:40.402Z"},
 {"date":"2026-12-05","home":"stonehill","away":"holy-cross","neutral":false,"homeScore":70,"awayScore":68,"line":-5,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"unc-greensboro","away":"furman","neutral":false,"homeScore":73,"awayScore":78,"line":6,"ts":"2026-12-05T22:22:33.000Z"},
+{"date":"2026-12-05","home":"utah-valley","away":"sacramento-st","neutral":false,"homeScore":86,"awayScore":59,"line":-7.5,"ts":"2026-12-05T23:22:42.000Z"},
 {"date":"2026-12-05","home":"utah","away":"washington","neutral":false,"homeScore":76,"awayScore":67,"line":0.5,"ts":"2026-12-05T22:22:33.000Z"},
+{"date":"2026-12-05","home":"utep","away":"north-dakota","neutral":false,"homeScore":75,"awayScore":79,"line":-9.0,"ts":"2026-12-05T23:22:42.000Z"},
 {"date":"2026-12-05","home":"vmi","away":"east-tennessee-st","neutral":false,"homeScore":68,"awayScore":70,"line":4.5,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"west-florida","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":33,"line":null,"ts":"2026-12-05T22:22:33.000Z"},
-{"date":"2026-12-05","home":"western-carolina","away":"the-citadel","neutral":false,"homeScore":69,"awayScore":48,"line":-8,"ts":"2026-12-05T22:22:33.000Z"}
+{"date":"2026-12-05","home":"western-carolina","away":"the-citadel","neutral":false,"homeScore":69,"awayScore":48,"line":-8,"ts":"2026-12-05T22:22:33.000Z"},
+{"date":"2026-12-05","home":"wyoming","away":"san-diego","neutral":false,"homeScore":65,"awayScore":62,"line":-9.0,"ts":"2026-12-05T23:22:42.000Z"}
 ]
