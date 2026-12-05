@@ -1,0 +1,30 @@
+name: Time probe
+# Temporary: prints the raw fields the API returns for one day's games. 1 API call.
+on:
+  push:
+    branches: [time-probe]
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, collections
+          q = {"season": 2027, "startDateRange": "2026-12-04T00:00:00Z", "endDateRange": "2026-12-07T00:00:00Z"}
+          req = urllib.request.Request("https://api.collegebasketballdata.com/games?" + urllib.parse.urlencode(q), headers={"Authorization": "Bearer " + os.environ["CBBD_API_KEY"]})
+          g = json.load(urllib.request.urlopen(req, timeout=120))
+          print("games", len(g))
+          print("KEYS", sorted(g[0].keys()))
+          print("SAMPLE", json.dumps(g[0]))
+          tb = [k for k in g[0] if "tbd" in k.lower() or "time" in k.lower()]
+          print("TIME-ish keys", tb)
+          for k in tb:
+              print(k, collections.Counter(str(x.get(k)) for x in g).most_common(5))
+          c = collections.Counter(x["startDate"][11:19] for x in g)
+          print("start-time histogram", c.most_common(15))
+          PY
