@@ -1,6 +1,7 @@
 """Tests for src/audit_schedule.py plan()/apply() using fake API games."""
 import sys
 import unittest
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
@@ -129,3 +130,43 @@ class AuditTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TipTimeTests(unittest.TestCase):
+    def setUp(self):
+        self.names = ing.Names(cbk.load_json("teams.json"), cbk.load_json("ingest_aliases.json"))
+
+    def g(self, home, away, start, tbd=False):
+        return {"homeTeam": home, "awayTeam": away, "startDate": start, "startTimeTbd": tbd}
+
+    def test_real_time_kept_placeholders_dropped(self):
+        self.assertEqual(aud.real_start(self.g("A", "B", "2026-12-05T19:00:00.000Z")), "2026-12-05T19:00:00.000Z")
+        self.assertIsNone(aud.real_start(self.g("A", "B", "2026-12-05T05:00:00.000Z", tbd=True)))
+        self.assertIsNone(aud.real_start(self.g("A", "B", "2026-12-05T04:59:00.000Z")))
+
+    def test_collect_matches_schedule_row_and_flipped_home_away(self):
+        sched = [{"date": "2026-12-05", "home": "Drexel", "away": "La Salle", "neutral": True, "conf": False}]
+        out = aud.collect_times([self.g("La Salle", "Drexel", "2026-12-05T19:00:00.000Z")], self.names, sched)
+        self.assertEqual(out, {"2026-12-05|Drexel|La Salle": "2026-12-05T19:00:00.000Z"})
+
+    def test_evening_game_keeps_the_schedule_date(self):
+        sched = [{"date": "2026-12-05", "home": "Drexel", "away": "La Salle", "neutral": False, "conf": False}]
+        out = aud.collect_times([self.g("Drexel", "La Salle", "2026-12-06T00:30:00.000Z")], self.names, sched)
+        self.assertEqual(list(out), ["2026-12-05|Drexel|La Salle"])
+
+    def test_no_schedule_row_no_time(self):
+        self.assertEqual(aud.collect_times([self.g("Drexel", "La Salle", "2026-12-05T19:00:00.000Z")], self.names, []), {})
+
+    def test_merge_prunes_old(self):
+        merged = aud.merge_times({"2026-11-01|A|B": "x", "2026-12-04|A|B": "y"}, {"2026-12-06|C|D": "z"}, date(2026, 12, 5))
+        self.assertEqual(sorted(merged), ["2026-12-04|A|B", "2026-12-06|C|D"])
+
+
+class CancelledTests(unittest.TestCase):
+    def test_cancelled_game_is_not_added(self):
+        g = {"season": ing.SEASON, "seasonLabel": ing.SEASON_LABEL, "status": "cancelled", "homeTeam": "Creighton",
+             "awayTeam": "Oral Roberts", "startDate": "2026-12-02T01:00:00.000Z", "neutralSite": False,
+             "homePoints": None, "awayPoints": None}
+        changes, notes = aud.plan([g], NAMES, [], [], BRACKETS)
+        self.assertEqual(changes, [])
+        self.assertTrue(any("cancelled" in n for n in notes))

@@ -116,6 +116,10 @@ def plan(games, names, schedule, results, brackets, tbd=None):
         h, a = names.resolve(g["homeTeam"]), names.resolve(g["awayTeam"])
         if h is None and a is None:
             continue
+        if str(g.get("status")).lower() in ("cancelled", "canceled"):
+            # Never played and not coming back: leave our schedule alone (a row you removed must stay removed).
+            notes.append(f'ignored, API says cancelled: {game_date(g["startDate"])} {g["awayTeam"]} @ {g["homeTeam"]}')
+            continue
         if g.get("status") == "final" and g.get("homePoints") == g.get("awayPoints"):
             # "final" with a tied score (0-0): the API's placeholder for a pairing that was never played.
             notes.append(f'ignored, API lists it final with a tied score: {game_date(g["startDate"])} {g["awayTeam"]} @ {g["homeTeam"]}')
@@ -234,6 +238,49 @@ def plan(games, names, schedule, results, brackets, tbd=None):
     return changes, notes
 
 
+TIMES_KEEP_DAYS = 2     # tip times are only needed for games that have not been played yet; older ones are dropped
+
+
+def real_start(g):
+    """The game's tip time as a UTC ISO string, or None when the API only has a placeholder: its own "time TBD" flag,
+    or the 23:59-ET date-only stamp (minute 59)."""
+    st = g.get("startDate") or ""
+    if g.get("startTimeTbd") or len(st) < 16 or st[14:16] == "59":
+        return None
+    return st
+
+
+def times_key(date_: str, a: str, b: str) -> str:
+    return "|".join([date_] + sorted([a, b]))
+
+
+def collect_times(games, names, schedule):
+    """{"<schedule date>|<team>|<team>": "<UTC start>"} for API games that match exactly one schedule row."""
+    rows = defaultdict(list)
+    for s in schedule:
+        rows[(s["date"], frozenset((s["home"], s["away"])))].append(s)
+    out = {}
+    for g in games:
+        start = real_start(g)
+        if not start:
+            continue
+        h, a = names.resolve(g["homeTeam"]), names.resolve(g["awayTeam"])
+        if h is None and a is None:
+            continue
+        pair = frozenset(((h or ing.NON_D1), (a or ing.NON_D1)))
+        cands = {id(r): r for d in ing.local_dates(g["startDate"]) for r in rows.get((d, pair), [])}
+        if len(cands) == 1:
+            r = next(iter(cands.values()))
+            out[times_key(r["date"], r["home"], r["away"])] = start
+    return out
+
+
+def merge_times(old: dict, new: dict, today: date) -> dict:
+    cutoff = (today - timedelta(days=TIMES_KEEP_DAYS)).isoformat()
+    merged = {**old, **new}
+    return dict(sorted((k, v) for k, v in merged.items() if k[:10] >= cutoff))
+
+
 def describe(c) -> str:
     r = c["row"]
     base = f'{r["date"]} {r["away"]} @ {r["home"]}'
@@ -345,6 +392,13 @@ def main() -> int:
     if summary:
         Path(summary).write_text(text + "\n", encoding="utf-8")
 
+    if args.apply:
+        times_path = ing.DATA / "game_times.json"
+        old_times = json.loads(times_path.read_text(encoding="utf-8")) if times_path.exists() else {}
+        new_times = merge_times(old_times, collect_times(games, names, schedule), today)
+        if new_times != old_times:
+            times_path.write_text(json.dumps(new_times, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(f"Tip times: {len(new_times)} saved ({len(set(new_times.items()) - set(old_times.items()))} new or changed).")
     if args.apply and changes:
         new_sched, new_post = apply(changes, schedule, postponed)
         (ing.DATA / "schedule.json").write_text(json.dumps(new_sched, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

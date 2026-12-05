@@ -225,6 +225,7 @@ footer a { color: var(--paint); }
 }
 .g-row:last-child { border-bottom: none; }
 .g-site { color: var(--muted); font-size: 11px; font-style: italic; margin-left: 4px; }
+.g-time { color: var(--muted); font-size: 11px; margin-left: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .g-line { text-align: left; font-variant-numeric: tabular-nums; font-weight: 600; }
 .g-line.fav { color: var(--paint); }
 .g-line.pk { color: var(--muted); }

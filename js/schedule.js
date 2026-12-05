@@ -23,6 +23,8 @@
   var entryNote = document.getElementById('entry-note');
   var panel = document.getElementById('owner-panel');
   var gamesById = {};
+  var gameTimes = {}; // 'date|team|team' (teams sorted) -> UTC tip time, from data/game_times.json
+  var PT = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', hour: 'numeric', minute: '2-digit' });
   var tot = null; // { base, cfg, results, off } for the projected totals column; null if its data did not load
 
   function fmtDayHeader(iso) {
@@ -89,6 +91,19 @@
     return ' title="' + esc('Combined rating: ' + r(c) + ' (' + g.home + ' ' + r(h) + ' + ' + g.away + ' ' + r(a) + ')') + '"';
   }
 
+  // Tip time in Pacific Time, only for games not yet played and only when the API had a real time.
+  function timeHTML(g) {
+    var iso = gameTimes[[g.date].concat([g.home, g.away].sort()).join('|')];
+    if (!iso) return '';
+    var d = new Date(iso);
+    return isNaN(d) ? '' : ' <span class="g-time" title="Tip time, Pacific Time">' + esc(PT.format(d)) + ' PT</span>';
+  }
+
+  function timeNote(dayGames) {
+    return dayGames.some(function (g) { return !g.result && timeHTML(g); })
+      ? '<div class="g-footnote">Tip times are Pacific Time (PT), shown only when the API has a confirmed time.</div>' : '';
+  }
+
   function matchupHTML(g) {
     var site = g.neutral && g.site ? ' <span class="g-site">' + esc(g.site) + '</span>' : '';
     var A = model.apTag(g.away) + esc(g.away), H = model.apTag(g.home) + esc(g.home);
@@ -96,7 +111,8 @@
     var alt = model.altitude(g);
     if (alt) m += ' <span class="g-site" title="Plays at ' + alt.toLocaleString('en-US') + ' ft elevation">&#9968;&#xFE0F;</span>';
     if (g.travelMiles) m += ' <span class="g-site">&#9992;&#xFE0E; ' + g.travelMiles.toLocaleString('en-US') + ' mi</span>';
-    return g.dateTbd ? m + ' <span class="g-site">Date TBA</span>' : m;
+    var tip = g.result ? '' : timeHTML(g);
+    return g.dateTbd ? m + ' <span class="g-site">Date TBA</span>' : m + tip;
   }
 
   function entryRowHTML(g) {
@@ -161,7 +177,7 @@
       '<div class="schedule-list">' +
       '<div class="g-head day' + (tot ? ' has-total' : '') + '"><div></div><div>Matchup</div><div>Spread</div>' + (tot ? '<div class="r">Total</div>' : '') + '<div class="r">Win % / Final</div></div>' +
       dayGames.map(gameRowHTML).join('') + '</div>' +
-      '<div class="g-footnote">* designates neutral site &middot; line shown is the home team&rsquo;s</div>' + hcaNote(dayGames) + travelNote(dayGames) + altNote(dayGames) +
+      '<div class="g-footnote">* designates neutral site &middot; line shown is the home team&rsquo;s</div>' + timeNote(dayGames) + hcaNote(dayGames) + travelNote(dayGames) + altNote(dayGames) +
       '<div class="g-footnote">Win % comes from the predicted margin: a typical game lands about ' + C.SIGMA +
       ' points away from it. The spread is the exact predicted margin rounded to the nearest 0.5, so win % and spread agree. Hover a spread to see the exact line.</div>' +
       (tot ? '<div class="g-footnote">Total is the projected combined score, rounded to the nearest 0.5. Hover it to see the exact number. Once a game is final it shows the total going into the game (hover for the final total and the miss, actual minus total). Games against non-D1 opponents have no total.</div>' : '') +
@@ -371,9 +387,12 @@
     toggle.hidden = !(Store.getToken() || location.hash === '#owner');
 
     // The totals column is optional: if its files do not load, the page looks exactly as it did before.
+    // Tip times (data/game_times.json, written by the schedule sync) are optional too: no file, no times.
+    var timesReady = fetch('data/game_times.json', { cache: 'no-cache' }).then(function (res) { return res.ok ? res.json() : {}; })
+      .then(function (d) { gameTimes = d || {}; }, function () {});
     return Promise.all(['data/totals/base.json', 'data/rating_config.json'].map(function (p) {
       return fetch(p, { cache: 'no-cache' }).then(function (res) { if (!res.ok) throw new Error(p); return res.json(); });
-    })).then(function (d) { if (window.CBKTotals) tot = { base: d[0], cfg: d[1], results: null, off: null }; }, function () {}).then(function () {
+    })).then(function (d) { if (window.CBKTotals) tot = { base: d[0], cfg: d[1], results: null, off: null }; }, function () {}).then(function () { return timesReady; }).then(function () {
       rebuildDates(todayISO());
     });
   }).catch(function (err) {
