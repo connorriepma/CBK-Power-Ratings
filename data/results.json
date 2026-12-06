@@ -1936,6 +1936,7 @@
 {"date":"2026-12-05","home":"uc-irvine","away":"uc-san-diego","neutral":false,"homeScore":77,"awayScore":57,"line":-6.5,"ts":"2026-12-06T05:17:57.000Z"},
 {"date":"2026-12-05","home":"uc-riverside","away":"cal-baptist","neutral":false,"homeScore":62,"awayScore":73,"line":-3.0,"ts":"2026-12-06T04:17:54.000Z"},
 {"date":"2026-12-05","home":"uc-santa-barbara","away":"cal-poly","neutral":false,"homeScore":72,"awayScore":56,"line":-11.5,"ts":"2026-12-06T03:53:32.000Z"},
+{"date":"2026-12-05","home":"ucla","away":"gonzaga","neutral":true,"homeScore":89,"awayScore":81,"line":2.0,"ts":"2026-12-06T07:18:16.000Z"},
 {"date":"2026-12-05","home":"unc-greensboro","away":"furman","neutral":false,"homeScore":73,"awayScore":78,"line":6,"ts":"2026-12-05T22:22:33.000Z"},
 {"date":"2026-12-05","home":"unc-wilmington","away":"valparaiso","neutral":false,"homeScore":87,"awayScore":77,"line":-5.0,"ts":"2026-12-06T02:38:18.000Z"},
 {"date":"2026-12-05","home":"utah-st","away":"montana","neutral":false,"homeScore":97,"awayScore":47,"line":-25.0,"buy":4.0,"ts":"2026-12-06T01:38:07.000Z"},
