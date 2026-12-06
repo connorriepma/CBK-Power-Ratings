@@ -1977,8 +1977,10 @@
 {"date":"2026-12-06","home":"saint-peter-s","away":"sacred-heart","neutral":false,"homeScore":79,"awayScore":64,"line":-1.0,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"south-carolina","away":"ut-martin","neutral":false,"homeScore":64,"awayScore":57,"line":-13.5,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"stanford","away":"pacific","neutral":false,"homeScore":62,"awayScore":49,"line":-9.0,"ts":"2026-12-06T23:09:03.000Z"},
+{"date":"2026-12-06","home":"texas-a-m","away":"arkansas-pine-bluff","neutral":false,"homeScore":120,"awayScore":42,"line":-38.0,"buy":4.0,"ts":"2026-12-06T23:24:06.000Z"},
 {"date":"2026-12-06","home":"tulane","away":"louisiana","neutral":false,"homeScore":73,"awayScore":78,"line":-7.5,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"ucf","away":"american","neutral":false,"homeScore":86,"awayScore":58,"line":-14.0,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"unc-asheville","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":59,"line":null,"ts":"2026-12-06T22:23:51.000Z"},
-{"date":"2026-12-06","home":"wake-forest","away":"umass","neutral":true,"homeScore":88,"awayScore":59,"line":-7.0,"ts":"2026-12-06T22:23:51.000Z"}
+{"date":"2026-12-06","home":"wake-forest","away":"umass","neutral":true,"homeScore":88,"awayScore":59,"line":-7.0,"ts":"2026-12-06T22:23:51.000Z"},
+{"date":"2026-12-06","home":"washington-st","away":"north-dakota-st","neutral":false,"homeScore":86,"awayScore":95,"line":-11.0,"ts":"2026-12-06T23:24:06.000Z"}
 ]
