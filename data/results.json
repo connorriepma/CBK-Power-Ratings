@@ -1960,6 +1960,7 @@
 {"date":"2026-12-06","home":"dartmouth","away":"non-d1-opponent","neutral":false,"homeScore":98,"awayScore":61,"line":null,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"elon","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":68,"line":null,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"florida","away":"vermont","neutral":false,"homeScore":87,"awayScore":47,"line":-33.5,"buy":4.0,"ts":"2026-12-06T22:23:51.000Z"},
+{"date":"2026-12-06","home":"georgia-tech","away":"murray-st","neutral":true,"homeScore":77,"awayScore":88,"line":5.5,"ts":"2026-12-06T23:39:15.000Z"},
 {"date":"2026-12-06","home":"high-point","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":61,"line":null,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"illinois-chicago","away":"non-d1-opponent","neutral":false,"homeScore":131,"awayScore":47,"line":null,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"indiana-st","away":"southern-indiana","neutral":false,"homeScore":64,"awayScore":65,"line":-13.5,"ts":"2026-12-06T22:23:51.000Z"},
