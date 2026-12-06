@@ -8,8 +8,7 @@
   var Store = window.CBKStore;
   var esc = C.esc;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var CONFIDENCE = ['Low', 'Medium', 'High'];
-  // Bet types: the label in the entry form, and the value saved in plays.json. Plays saved before moneyline existed have no type: spread.
+    // Bet types: the label in the entry form, and the value saved in plays.json. Plays saved before moneyline existed have no type: spread.
   var TYPE_LABEL = { spread: 'Spread', ml: 'Moneyline' };
   var BADGE = {
     win: ['pl-b-win', '✓', 'Win'], loss: ['pl-b-loss', '✕', 'Loss'],
@@ -47,7 +46,6 @@
     return {
       id: String(d.id), gameId: String(d.gameId), date: String(d.date), home: String(d.home), away: String(d.away),
       neutral: !!d.neutral, pick: String(d.pick), type: type, line: type === 'ml' ? null : d.line,
-      confidence: d.confidence ? String(d.confidence) : '',
       modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : ''
     };
   }
@@ -72,10 +70,10 @@
   function edgeOf(p) { return p.modelLine === null || p.type === 'ml' ? null : p.line - p.modelLine; }
 
   function filtered() {
-    var st = $('pl-status').value, ty = $('pl-type').value, cf = $('pl-conf').value;
+    var st = $('pl-status').value, ty = $('pl-type').value;
     var from = $('pl-from').value, to = $('pl-to').value;
     return rows.map(evaluate).filter(function (e) {
-      return (!st || (e.result || 'pending') === st) && (!ty || e.p.type === ty) && (!cf || e.p.confidence === cf) &&
+      return (!st || (e.result || 'pending') === st) && (!ty || e.p.type === ty) &&
         (!from || e.p.date >= from) && (!to || e.p.date <= to);
     }).sort(function (a, b) {
       var ga = a.result ? 1 : 0, gb = b.result ? 1 : 0;
@@ -106,7 +104,6 @@
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
       '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.type === 'ml' ? 'ML' : M.fmtLine(p.line)) + '</span></span></td>' +
-      '<td data-l="Conf.">' + esc(p.confidence) + '</td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
       '<td data-l="Result" class="pl-res"><span>' + res + '</span></td></tr>';
@@ -131,7 +128,7 @@
       return;
     }
     $('pl-body').innerHTML = '<div class="pl-scroll"><table><thead><tr><th>Game date</th><th>Game</th><th>Lean</th>' +
-      '<th>Conf.</th><th>Model</th><th>Entered</th><th>Result</th></tr></thead><tbody>' +
+      '<th>Model</th><th>Entered</th><th>Result</th></tr></thead><tbody>' +
       list.map(rowHTML).join('') + '</tbody></table></div>';
   }
 
@@ -184,7 +181,7 @@
     if (!p) return;
     editingId = id;
     openForm({
-      date: p.date, game: p.gameId, pick: p.pick, type: TYPE_LABEL[p.type], line: p.type === 'ml' ? '' : M.fmtLine(p.line), confidence: p.confidence
+      date: p.date, game: p.gameId, pick: p.pick, type: TYPE_LABEL[p.type], line: p.type === 'ml' ? '' : M.fmtLine(p.line)
     }, true);
   }
 
@@ -202,14 +199,13 @@
         line = M.parseLine(v.line);
         if (isNaN(line)) throw new Error('Enter the line in half points, like -4.5 or +3 (PK for pick ’em).');
       }
-      if (CONFIDENCE.indexOf(v.confidence) < 0) throw new Error('Pick Low, Medium or High confidence.');
       var id = g.id + '_' + C.teamKey(v.pick);
       if (!editing && g.result) throw new Error('That game already has a final score. Leans have to be entered before the game.');
       if (!editing && find(id)) throw new Error('There is already a lean on ' + v.pick + ' in this game. Edit that one instead.');
       var snap = old ? old.modelLine : model.teamLine(g, v.pick);   // the model’s line is saved once, when the play is first entered
       var entry = {
         id: id, gameId: g.id, date: g.date, home: g.home, away: g.away, neutral: !!g.neutral, pick: v.pick, type: type,
-        line: line, confidence: v.confidence,
+        line: line,
         modelLine: typeof snap === 'number' ? snap : null,
         ts: old && old.ts ? old.ts : new Date().toISOString()
       };
@@ -243,8 +239,7 @@
         { k: 'game', label: 'Game', type: 'select', options: [''], lockOnEdit: true },
         { k: 'pick', label: 'Side you took', type: 'select', options: [''], lockOnEdit: true },
         { k: 'type', label: 'Bet type', type: 'select', options: [TYPE_LABEL.spread, TYPE_LABEL.ml] },
-        { k: 'line', label: 'Line you like (your side, e.g. -4.5 or +3)' },
-        { k: 'confidence', label: 'Confidence', type: 'select', options: [''].concat(CONFIDENCE) }
+        { k: 'line', label: 'Line you like (your side, e.g. -4.5 or +3)' }
       ]
     });
     $('ed-date').addEventListener('change', function () { fillGames(this.value); fillPicks(''); });
@@ -284,8 +279,7 @@
     $('pl-status').innerHTML = '<option value="">All results</option><option value="pending">Pending</option>' +
       '<option value="win">Win</option><option value="loss">Loss</option><option value="push">Push</option>';
     $('pl-type').innerHTML = '<option value="">All bet types</option><option value="spread">' + TYPE_LABEL.spread + '</option><option value="ml">' + TYPE_LABEL.ml + '</option>';
-    $('pl-conf').innerHTML = '<option value="">All confidence</option>' + CONFIDENCE.map(function (c) { return '<option>' + c + '</option>'; }).join('');
-    ['pl-status', 'pl-type', 'pl-conf', 'pl-from', 'pl-to'].forEach(function (id) { $(id).addEventListener('change', render); });
+    ['pl-status', 'pl-type', 'pl-from', 'pl-to'].forEach(function (id) { $(id).addEventListener('change', render); });
     document.addEventListener('cbk-results', render);
     $('pl-body').addEventListener('click', function (ev) {
       var t = ev.target.closest('a');

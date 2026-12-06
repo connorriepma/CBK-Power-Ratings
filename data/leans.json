@@ -9,7 +9,6 @@
   "pick": "Gonzaga",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -2,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -23,7 +22,6 @@
   "pick": "Cal Baptist",
   "type": "spread",
   "line": 7.5,
-  "confidence": "",
   "modelLine": 3,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -37,7 +35,6 @@
   "pick": "Kennesaw St",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -1,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -51,7 +48,6 @@
   "pick": "Denver",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -3.5,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -65,7 +61,6 @@
   "pick": "Northern Colorado",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -4,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -79,7 +74,6 @@
   "pick": "Northwestern",
   "type": "spread",
   "line": 15.5,
-  "confidence": "",
   "modelLine": 10,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -93,7 +87,6 @@
   "pick": "La Salle",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -1.5,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -107,7 +100,6 @@
   "pick": "Bowling Green",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -1,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -121,7 +113,6 @@
   "pick": "Evansville",
   "type": "spread",
   "line": 9.5,
-  "confidence": "",
   "modelLine": 5.5,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -135,7 +126,6 @@
   "pick": "TCU",
   "type": "spread",
   "line": 1.5,
-  "confidence": "",
   "modelLine": -1.5,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -149,7 +139,6 @@
   "pick": "Detroit Mercy",
   "type": "spread",
   "line": 4.5,
-  "confidence": "",
   "modelLine": 0,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -163,7 +152,6 @@
   "pick": "Rhode Island",
   "type": "spread",
   "line": 5.5,
-  "confidence": "",
   "modelLine": 2.5,
   "ts": "2026-12-04T23:59:00.000Z"
  },
@@ -177,7 +165,6 @@
   "pick": "Fairfield",
   "type": "spread",
   "line": 6.5,
-  "confidence": "",
   "modelLine": 2.5,
   "ts": "2026-12-06T01:36:00.000Z"
  },
@@ -191,7 +178,6 @@
   "pick": "Tulane",
   "type": "spread",
   "line": -4.5,
-  "confidence": "",
   "modelLine": -7.5,
   "ts": "2026-12-06T01:36:00.000Z"
  }
