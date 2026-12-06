@@ -1952,6 +1952,7 @@
 {"date":"2026-12-05","home":"wyoming","away":"san-diego","neutral":false,"homeScore":65,"awayScore":62,"line":-9.0,"ts":"2026-12-05T23:22:42.000Z"},
 {"date":"2026-12-06","home":"air-force","away":"navy","neutral":false,"homeScore":88,"awayScore":74,"line":-1.5,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"arkansas-st","away":"little-rock","neutral":false,"homeScore":88,"awayScore":77,"line":-10.5,"ts":"2026-12-06T22:23:51.000Z"},
+{"date":"2026-12-06","home":"brown","away":"central-connecticut","neutral":true,"homeScore":65,"awayScore":76,"line":-3.0,"ts":"2026-12-06T22:53:53.000Z"},
 {"date":"2026-12-06","home":"canisius","away":"mount-st-mary-s","neutral":false,"homeScore":65,"awayScore":68,"line":1.5,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"charleston","away":"davidson","neutral":false,"homeScore":79,"awayScore":98,"line":3.5,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"charlotte","away":"north-alabama","neutral":false,"homeScore":89,"awayScore":78,"line":-13.5,"ts":"2026-12-06T22:23:51.000Z"},
