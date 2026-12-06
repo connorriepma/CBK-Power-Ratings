@@ -76,13 +76,8 @@
       return (!st || (e.result || 'pending') === st) && (!ty || e.p.type === ty) &&
         (!from || e.p.date >= from) && (!to || e.p.date <= to);
     }).sort(function (a, b) {
-      var ga = a.result ? 1 : 0, gb = b.result ? 1 : 0;
-      if (ga !== gb) return ga - gb;                                      // ungraded plays first
-      if (a.p.date !== b.p.date) {
-        var older = a.p.date < b.p.date;
-        return ga === 0 ? (older ? -1 : 1) : (older ? 1 : -1);            // pending: soonest game first, graded: newest first
-      }
-      return (b.p.ts || '').localeCompare(a.p.ts || '');
+      if (a.p.date !== b.p.date) return a.p.date < b.p.date ? 1 : -1;       // newest game date first
+      return (b.p.ts || '').localeCompare(a.p.ts || '') || gameLabel(a.p).localeCompare(gameLabel(b.p));
     });
   }
 
