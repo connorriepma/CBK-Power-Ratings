@@ -43433,5 +43433,13 @@
   "neutral": true,
   "conf": false,
   "site": "Philadelphia"
+ },
+ {
+  "date": "2026-12-21",
+  "home": "FIU",
+  "away": "Non D1 Opponent",
+  "neutral": false,
+  "conf": false,
+  "site": "Miami, Fla."
  }
 ]
