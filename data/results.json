@@ -1990,5 +1990,6 @@
 {"date":"2026-12-06","home":"unc-asheville","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":59,"line":null,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"wake-forest","away":"umass","neutral":true,"homeScore":88,"awayScore":59,"line":-7,"ts":"2026-12-06T22:23:51.000Z"},
 {"date":"2026-12-06","home":"washington-st","away":"north-dakota-st","neutral":false,"homeScore":86,"awayScore":95,"line":-11,"ts":"2026-12-06T23:24:06.000Z"},
-{"date":"2026-12-06","home":"west-georgia","away":"non-d1-opponent","neutral":false,"homeScore":92,"awayScore":56,"line":null,"ts":"2026-12-07T00:54:46.000Z"}
+{"date":"2026-12-06","home":"west-georgia","away":"non-d1-opponent","neutral":false,"homeScore":92,"awayScore":56,"line":null,"ts":"2026-12-07T00:54:46.000Z"},
+{"date":"2026-12-07","home":"western-carolina","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":45,"line":null,"ts":"2026-12-07T19:56:39.000Z"}
 ]
