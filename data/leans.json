@@ -193,5 +193,44 @@
   "line": 9.5,
   "modelLine": 7.5,
   "ts": "2026-12-07T02:22:00.000Z"
+ },
+ {
+  "id": "2026-12-08_denver_kansas-city_denver",
+  "gameId": "2026-12-08_denver_kansas-city",
+  "date": "2026-12-08",
+  "home": "Kansas City",
+  "away": "Denver",
+  "neutral": false,
+  "pick": "Denver",
+  "type": "spread",
+  "line": 1.5,
+  "modelLine": -4,
+  "ts": "2026-12-07T21:50:00.000Z"
+ },
+ {
+  "id": "2026-12-08_montana_south-dakota_montana",
+  "gameId": "2026-12-08_montana_south-dakota",
+  "date": "2026-12-08",
+  "home": "Montana",
+  "away": "South Dakota",
+  "neutral": false,
+  "pick": "Montana",
+  "type": "spread",
+  "line": -4.5,
+  "modelLine": -8,
+  "ts": "2026-12-07T21:50:00.000Z"
+ },
+ {
+  "id": "2026-12-08_long-beach-st_san-jose-st_long-beach-st",
+  "gameId": "2026-12-08_long-beach-st_san-jose-st",
+  "date": "2026-12-08",
+  "home": "San Jose St",
+  "away": "Long Beach St",
+  "neutral": false,
+  "pick": "Long Beach St",
+  "type": "spread",
+  "line": 9.5,
+  "modelLine": 7,
+  "ts": "2026-12-07T21:50:00.000Z"
  }
 ]
