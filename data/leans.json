@@ -180,5 +180,18 @@
   "line": -4.5,
   "modelLine": -7.5,
   "ts": "2026-12-06T01:36:00.000Z"
+ },
+ {
+  "id": "2026-12-07_florida-gulf-coast_loyola-marymount_florida-gulf-coast",
+  "gameId": "2026-12-07_florida-gulf-coast_loyola-marymount",
+  "date": "2026-12-07",
+  "home": "Loyola Marymount",
+  "away": "Florida Gulf Coast",
+  "neutral": false,
+  "pick": "Florida Gulf Coast",
+  "type": "spread",
+  "line": 9.5,
+  "modelLine": 7.5,
+  "ts": "2026-12-07T02:22:00.000Z"
  }
 ]
