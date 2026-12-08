@@ -9,7 +9,6 @@
   var esc = C.esc;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
     // Bet types: the label in the entry form, and the value saved in plays.json. Plays saved before moneyline existed have no type: spread.
-  var TYPE_LABEL = { spread: 'Spread', ml: 'Moneyline' };
   var BADGE = {
     win: ['pl-b-win', '✓', 'Win'], loss: ['pl-b-loss', '✕', 'Loss'],
     push: ['pl-b-push', '=', 'Push'], pending: ['pl-b-pend', '○', 'Pending']
@@ -45,11 +44,10 @@
 
   function norm(d) {
     if (!d || !d.id || !d.gameId || !d.date || !d.home || !d.away || !d.pick) return null;
-    var type = d.type === 'ml' ? 'ml' : 'spread';
-    if (type === 'spread' && typeof d.line !== 'number') return null;
+    if (typeof d.line !== 'number') return null;
     return {
       id: String(d.id), gameId: String(d.gameId), date: String(d.date), home: String(d.home), away: String(d.away),
-      neutral: !!d.neutral, pick: String(d.pick), type: type, line: type === 'ml' ? null : d.line,
+      neutral: !!d.neutral, pick: String(d.pick), type: 'spread', line: d.line,
       modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : '', clv: d.clv === true
     };
   }
@@ -65,21 +63,21 @@
     e.pickScore = homePick ? r.home : r.away;
     e.oppScore = homePick ? r.away : r.home;
     e.opp = homePick ? g.away : g.home;
-    e.result = p.type === 'ml' ? M.gradeML(e.pickScore, e.oppScore) : M.grade(e.pickScore, e.oppScore, p.line);
-    // An underdog (taking points) that won the game outright. A pick'em or a moneyline lean has no underdog side, so it is not counted.
-    e.dogWin = p.type === 'spread' && p.line > 0 && e.pickScore > e.oppScore;
-    e.dog = p.type === 'spread' && p.line > 0;
+    e.result = M.grade(e.pickScore, e.oppScore, p.line);
+    // An underdog (taking points) that won the game outright. A pick'em has no underdog side, so it is not counted.
+    e.dogWin = p.line > 0 && e.pickScore > e.oppScore;
+    e.dog = p.line > 0;
     return e;
   }
 
   // Your line minus the model's line, both from the side you took. Positive: you got a better number than the model.
   // A moneyline play has no line to compare, so it has no edge.
-  function edgeOf(p) { return p.modelLine === null || p.type === 'ml' ? null : p.line - p.modelLine; }
+  function edgeOf(p) { return p.modelLine === null ? null : p.line - p.modelLine; }
 
-  // The closing spread for the pick's side, or null: moneyline plays, and games with no saved closing line yet (not finished).
+  // The closing spread for the pick's side, or null: games with no saved closing line yet (not finished).
   // Reference book is Draft Kings, else the first book listed. The file's convention is the site's: negative = home favored.
   function closeOf(p) {
-    var rec = p.type === 'ml' || (p.date < CLV_START && !p.clv) ? null : closes[p.gameId], lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
+    var rec = p.date < CLV_START && !p.clv ? null : closes[p.gameId], lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
     if (!ln || typeof ln.spread !== 'number') return null;
     var side = C.teamKey(p.pick) === C.teamKey(p.home) ? ln.spread : -ln.spread;
     return side === 0 ? 0 : side;
@@ -93,10 +91,10 @@
   }
 
   function filtered() {
-    var st = $('pl-status').value, ty = $('pl-type').value;
+    var st = $('pl-status').value;
     var from = $('pl-from').value, to = $('pl-to').value;
     return rows.map(evaluate).filter(function (e) {
-      return (!st || (st === 'dogwin' ? e.dogWin : (e.result || 'pending') === st)) && (!ty || e.p.type === ty) &&
+      return (!st || (st === 'dogwin' ? e.dogWin : (e.result || 'pending') === st)) &&
         (!from || e.p.date >= from) && (!to || e.p.date <= to);
     }).sort(function (a, b) {
       if (a.p.date !== b.p.date) return a.p.date < b.p.date ? 1 : -1;       // newest game date first
@@ -104,9 +102,9 @@
     });
   }
 
-  function summaryHTML(s, type) {
+  function summaryHTML(s) {
     function box(val, label, cls) { return '<div><b class="' + (cls || '') + '">' + val + '</b><span>' + label + '</span></div>'; }
-    return box(s.w + '-' + s.l + '-' + s.p, (type === 'spread' ? 'ATS record' : type === 'ml' ? 'Moneyline record' : 'Record') + ' (W-L-P)') +
+    return box(s.w + '-' + s.l + '-' + s.p, 'ATS record (W-L-P)') +
       box(s.winPct === null ? '&mdash;' : M.fmtPct(s.winPct, false), 'Win %');
   }
 
@@ -120,12 +118,12 @@
     var mdl = p.modelLine === null ? '&mdash;'
       : '<span class="pl-num">' + M.fmtLine(p.modelLine) + '</span>' +
         (edge === null ? '' : '<small class="' + tone(edge) + '">edge ' + signed(edge) + '</small>');
-    var res = '<span class="pl-badge ' + b[0] + '"><span aria-hidden="true">' + b[1] + '</span>' + b[2] + '</span>' + (e.dogWin ? ' <span class="pl-badge pl-b-dog">Dog won outright</span>' : '') +
+    var res = '<span class="pl-badge ' + b[0] + '"><span aria-hidden="true">' + b[1] + '</span>' + b[2] + '</span>' + (e.dogWin ? ' <span class="pl-badge pl-b-dog">Outright</span>' : '') +
       (e.result ? '<small>' + esc(p.pick) + ' ' + e.pickScore + ', ' + esc(e.opp) + ' ' + e.oppScore + '</small>' : '');
     return '<tr class="pl-row">' +
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
-      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.type === 'ml' ? 'ML' : M.fmtLine(p.line)) + '</span></span></td>' +
+      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + M.fmtLine(p.line) + '</span></span></td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
@@ -138,7 +136,7 @@
     $('pl-count').textContent = rows.length + ' lean' + (rows.length === 1 ? '' : 's');
     $('pl-sum').innerHTML = summaryHTML(M.summarize(list.map(function (e) {
       return { result: e.result, units: 1, odds: -110 };
-    })), $('pl-type').value) + clvBoxes(list);
+    }))) + clvBoxes(list);
     var dogs = list.filter(function (e) { return e.dog && e.result; }), dogWins = dogs.filter(function (e) { return e.dogWin; }).length;
     $('pl-foot').textContent = list.length
       ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
@@ -183,15 +181,8 @@
     var g = gamesById[gameId];
     fillSelect($('ed-pick'), g ? [{ v: g.away, t: g.away }, { v: g.home, t: g.home }] : [], selected);
   }
-  // A moneyline play has no line, so its field is hidden.
-  function syncType() {
-    var ml = $('ed-type').value === TYPE_LABEL.ml;
-    $('ed-line').closest('.ed-f').hidden = ml;
-    $('ed-line').closest('form').querySelector('.ed-err').textContent = '';   // a message about the line no longer applies
-  }
   function openForm(v, isEdit) {
     form.open(v, isEdit);
-    syncType();
     fillDates(v.date);
     fillGames($('ed-date').value, v.game);
     fillPicks($('ed-game').value, v.pick);
@@ -206,11 +197,11 @@
     if (!p) return;
     editingId = id;
     openForm({
-      date: p.date, game: p.gameId, pick: p.pick, type: TYPE_LABEL[p.type], line: p.type === 'ml' ? '' : M.fmtLine(p.line)
+      date: p.date, game: p.gameId, pick: p.pick, line: M.fmtLine(p.line)
     }, true);
   }
 
-  function label(p) { return p.pick + ' ' + (p.type === 'ml' ? 'ML' : M.fmtLine(p.line)) + ' (' + p.away + (p.neutral ? ' vs ' : ' @ ') + p.home + ', ' + p.date + ')'; }
+  function label(p) { return p.pick + ' ' + M.fmtLine(p.line) + ' (' + p.away + (p.neutral ? ' vs ' : ' @ ') + p.home + ', ' + p.date + ')'; }
 
   // Always returns a promise, so a validation message shows in the form instead of throwing out of the submit handler.
   function save(v, editing) {
@@ -219,17 +210,14 @@
       var g = gamesById[v.game];
       if (!g) throw new Error('Pick a day, then a game from the schedule.');
       if (v.pick !== g.home && v.pick !== g.away) throw new Error('Pick the side you took.');
-      var type = v.type === TYPE_LABEL.ml ? 'ml' : 'spread', line = null;
-      if (type === 'spread') {
-        line = M.parseLine(v.line);
-        if (isNaN(line)) throw new Error('Enter the line in half points, like -4.5 or +3 (PK for pick ’em).');
-      }
+      var line = M.parseLine(v.line);
+      if (isNaN(line)) throw new Error('Enter the line in half points, like -4.5 or +3 (PK for pick ’em).');
       var id = g.id + '_' + C.teamKey(v.pick);
       if (!editing && g.result) throw new Error('That game already has a final score. Leans have to be entered before the game.');
       if (!editing && find(id)) throw new Error('There is already a lean on ' + v.pick + ' in this game. Edit that one instead.');
       var snap = old ? old.modelLine : model.teamLine(g, v.pick);   // the model’s line is saved once, when the play is first entered
       var entry = {
-        id: id, gameId: g.id, date: g.date, home: g.home, away: g.away, neutral: !!g.neutral, pick: v.pick, type: type,
+        id: id, gameId: g.id, date: g.date, home: g.home, away: g.away, neutral: !!g.neutral, pick: v.pick, type: 'spread',
         line: line,
         modelLine: typeof snap === 'number' ? snap : null,
         ts: old && old.ts ? old.ts : new Date().toISOString()
@@ -264,13 +252,11 @@
         { k: 'date', label: 'Day', type: 'select', options: [''], lockOnEdit: true },
         { k: 'game', label: 'Game', type: 'select', options: [''], lockOnEdit: true },
         { k: 'pick', label: 'Side you took', type: 'select', options: [''], lockOnEdit: true },
-        { k: 'type', label: 'Bet type', type: 'select', options: [TYPE_LABEL.spread, TYPE_LABEL.ml] },
         { k: 'line', label: 'Line you like (your side, e.g. -4.5 or +3)' }
       ]
     });
     $('ed-date').addEventListener('change', function () { fillGames(this.value); fillPicks(''); });
     $('ed-game').addEventListener('change', function () { fillPicks(this.value); });
-    $('ed-type').addEventListener('change', syncType);
     owner = O.init({
       bar: bar, before: bar, coll: coll,
       onActive: function (list) {
@@ -303,9 +289,8 @@
     });
     dates = Object.keys(byDate).sort();
     $('pl-status').innerHTML = '<option value="">All results</option><option value="pending">Pending</option>' +
-      '<option value="win">Win</option><option value="dogwin">Dog won outright</option><option value="loss">Loss</option><option value="push">Push</option>';
-    $('pl-type').innerHTML = '<option value="">All bet types</option><option value="spread">' + TYPE_LABEL.spread + '</option><option value="ml">' + TYPE_LABEL.ml + '</option>';
-    ['pl-status', 'pl-type', 'pl-from', 'pl-to'].forEach(function (id) { $(id).addEventListener('change', render); });
+      '<option value="win">Win</option><option value="dogwin">Won outright</option><option value="loss">Loss</option><option value="push">Push</option>';
+    ['pl-status', 'pl-from', 'pl-to'].forEach(function (id) { $(id).addEventListener('change', render); });
     document.addEventListener('cbk-results', render);
     $('pl-body').addEventListener('click', function (ev) {
       var t = ev.target.closest('a');
