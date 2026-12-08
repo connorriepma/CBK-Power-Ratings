@@ -83,6 +83,13 @@
     return side === 0 ? 0 : side;
   }
   function clvOf(p) { var c = closeOf(p); return c === null ? null : M.clv(p.line, c); }
+  // Average of the vs-spread margin (the pick's margin plus the line you took) across graded leans.
+  function coverBox(list) {
+    var g = list.filter(function (e) { return e.result; });
+    if (!g.length) return '';
+    var avg = g.reduce(function (t, e) { return t + (e.pickScore - e.oppScore + e.p.line); }, 0) / g.length;
+    return '<div><b class="' + tone(avg) + '">' + (avg > 0.004 ? '+' : '') + avg.toFixed(1) + '</b><span>Avg vs spread (pts)</span></div>';
+  }
   function clvBoxes(list) {
     var vals = list.map(function (e) { return clvOf(e.p); }).filter(function (v) { return v !== null; }), s = M.summarizeClv(vals);
     if (!s.n) return '';
@@ -145,7 +152,7 @@
     $('pl-count').textContent = rows.length + ' lean' + (rows.length === 1 ? '' : 's');
     $('pl-sum').innerHTML = summaryHTML(M.summarize(list.map(function (e) {
       return { result: e.result, units: 1, odds: -110 };
-    }))) + clvBoxes(list);
+    }))) + coverBox(list) + clvBoxes(list);
     var dogs = list.filter(function (e) { return e.dog && e.result; }), dogWins = dogs.filter(function (e) { return e.dogWin; }).length;
     $('pl-foot').textContent = list.length
       ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
