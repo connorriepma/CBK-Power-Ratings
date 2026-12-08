@@ -16,6 +16,8 @@
   };
 
   var closes = {};   // data/market_lines.json: the saved closing line for each finished game
+  // CLV is tracked only for games on or after this date. Earlier plays were taken at BetMGM, the closing line is Draft Kings, so they are not compared.
+  var CLV_START = '2026-12-07';
   var model, raw = [], rows = [], gamesById = {}, byDate = {}, dates = [];
   var coll = Store.collection('leans.json'), editMode = false, owner, form, addBtn, editingId = null;
   function $(id) { return document.getElementById(id); }
@@ -73,7 +75,7 @@
   // The closing spread for the pick's side, or null: moneyline plays, and games with no saved closing line yet (not finished).
   // Reference book is Draft Kings, else the first book listed. The file's convention is the site's: negative = home favored.
   function closeOf(p) {
-    var rec = p.type === 'ml' ? null : closes[p.gameId], lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
+    var rec = p.type === 'ml' || p.date < CLV_START ? null : closes[p.gameId], lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
     if (!ln || typeof ln.spread !== 'number') return null;
     var side = C.teamKey(p.pick) === C.teamKey(p.home) ? ln.spread : -ln.spread;
     return side === 0 ? 0 : side;
@@ -138,7 +140,7 @@
       ? 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
         'Entered is when you first saved the lean, in your local time; editing a lean does not change it. ' +
         'Edge (spread leans only) is your line minus the model’s line from the same side, saved when the lean was entered: positive means you got a better number than the model. ' +
-        'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It fills in once the game is final and the closing line is saved.'
+        'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It fills in once the game is final and the closing line is saved, and is tracked for games from Dec 7 on.'
       : '';
     if (!list.length) {
       var filteredOut = rows.length > 0;
