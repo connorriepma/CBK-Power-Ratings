@@ -66,6 +66,9 @@
     e.oppScore = homePick ? r.away : r.home;
     e.opp = homePick ? g.away : g.home;
     e.result = p.type === 'ml' ? M.gradeML(e.pickScore, e.oppScore) : M.grade(e.pickScore, e.oppScore, p.line);
+    // An underdog (taking points) that won the game outright. A pick'em or a moneyline lean has no underdog side, so it is not counted.
+    e.dogWin = p.type === 'spread' && p.line > 0 && e.pickScore > e.oppScore;
+    e.dog = p.type === 'spread' && p.line > 0;
     return e;
   }
 
@@ -93,7 +96,7 @@
     var st = $('pl-status').value, ty = $('pl-type').value;
     var from = $('pl-from').value, to = $('pl-to').value;
     return rows.map(evaluate).filter(function (e) {
-      return (!st || (e.result || 'pending') === st) && (!ty || e.p.type === ty) &&
+      return (!st || (st === 'dogwin' ? e.dogWin : (e.result || 'pending') === st)) && (!ty || e.p.type === ty) &&
         (!from || e.p.date >= from) && (!to || e.p.date <= to);
     }).sort(function (a, b) {
       if (a.p.date !== b.p.date) return a.p.date < b.p.date ? 1 : -1;       // newest game date first
@@ -117,7 +120,7 @@
     var mdl = p.modelLine === null ? '&mdash;'
       : '<span class="pl-num">' + M.fmtLine(p.modelLine) + '</span>' +
         (edge === null ? '' : '<small class="' + tone(edge) + '">edge ' + signed(edge) + '</small>');
-    var res = '<span class="pl-badge ' + b[0] + '"><span aria-hidden="true">' + b[1] + '</span>' + b[2] + '</span>' +
+    var res = '<span class="pl-badge ' + b[0] + '"><span aria-hidden="true">' + b[1] + '</span>' + b[2] + '</span>' + (e.dogWin ? ' <span class="pl-badge pl-b-dog">Dog won outright</span>' : '') +
       (e.result ? '<small>' + esc(p.pick) + ' ' + e.pickScore + ', ' + esc(e.opp) + ' ' + e.oppScore + '</small>' : '');
     return '<tr class="pl-row">' +
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
@@ -136,8 +139,9 @@
     $('pl-sum').innerHTML = summaryHTML(M.summarize(list.map(function (e) {
       return { result: e.result, units: 1, odds: -110 };
     })), $('pl-type').value) + clvBoxes(list);
+    var dogs = list.filter(function (e) { return e.dog && e.result; }), dogWins = dogs.filter(function (e) { return e.dogWin; }).length;
     $('pl-foot').textContent = list.length
-      ? 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
+      ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
         'Entered is when you first saved the lean, in your local time; editing a lean does not change it. ' +
         'Edge (spread leans only) is your line minus the model’s line from the same side, saved when the lean was entered: positive means you got a better number than the model. ' +
         'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It fills in once the game is final and the closing line is saved, and is tracked for games from Dec 7 on and for earlier leans whose line matched the Draft Kings opener.'
@@ -299,7 +303,7 @@
     });
     dates = Object.keys(byDate).sort();
     $('pl-status').innerHTML = '<option value="">All results</option><option value="pending">Pending</option>' +
-      '<option value="win">Win</option><option value="loss">Loss</option><option value="push">Push</option>';
+      '<option value="win">Win</option><option value="dogwin">Dog won outright</option><option value="loss">Loss</option><option value="push">Push</option>';
     $('pl-type').innerHTML = '<option value="">All bet types</option><option value="spread">' + TYPE_LABEL.spread + '</option><option value="ml">' + TYPE_LABEL.ml + '</option>';
     ['pl-status', 'pl-type', 'pl-from', 'pl-to'].forEach(function (id) { $(id).addEventListener('change', render); });
     document.addEventListener('cbk-results', render);

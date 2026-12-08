@@ -658,6 +658,7 @@ footer { border-top: 1px solid var(--wood-line); color: var(--muted); }
 #view-plays .pl-b-win { background: #12301F; color: #8FE0B0; border-color: #2E7A4B; }
 #view-plays .pl-b-loss { background: var(--paint-2); color: var(--on-accent); border-color: var(--paint-2); }
 #view-plays .pl-b-push { background: transparent; color: var(--ink); border-color: var(--muted); }
+#view-plays .pl-b-dog { background: transparent; color: #E8C468; border-color: #8A7230; margin-left: 4px; }
 #view-plays .pl-b-pend { background: transparent; color: var(--muted); border-color: var(--muted); border-style: dashed; }
 #view-plays .pl-res small { margin-top: 3px; }
 #view-plays .pl-empty { background: var(--panel); border: 1px solid var(--wood-line); border-radius: 3px; padding: 36px 20px; text-align: center; color: var(--muted); }
