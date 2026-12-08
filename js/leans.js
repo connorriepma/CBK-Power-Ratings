@@ -15,9 +15,7 @@
   };
 
   var closes = {};   // data/market_lines.json: the saved closing line for each finished game
-  // CLV is tracked for games on or after this date, and for earlier leans flagged clv: true (their line matched the Draft Kings opening line).
-  // Other earlier leans were taken at BetMGM and the closing line is Draft Kings, so they are not compared.
-  var CLV_START = '2026-12-07';
+  var upcoming = {};   // data/upcoming_lines.json: Draft Kings opening line for games not played yet
   var model, raw = [], rows = [], gamesById = {}, byDate = {}, dates = [];
   var coll = Store.collection('leans.json'), editMode = false, owner, form, addBtn, editingId = null;
   function $(id) { return document.getElementById(id); }
@@ -48,7 +46,7 @@
     return {
       id: String(d.id), gameId: String(d.gameId), date: String(d.date), home: String(d.home), away: String(d.away),
       neutral: !!d.neutral, pick: String(d.pick), type: 'spread', line: d.line,
-      modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : '', clv: d.clv === true
+      modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : ''
     };
   }
 
@@ -74,14 +72,21 @@
   // A moneyline play has no line to compare, so it has no edge.
   function edgeOf(p) { return p.modelLine === null ? null : p.line - p.modelLine; }
 
-  // The closing spread for the pick's side, or null: games with no saved closing line yet (not finished).
-  // Reference book is Draft Kings, else the first book listed. The file's convention is the site's: negative = home favored.
-  function closeOf(p) {
-    var rec = p.date < CLV_START && !p.clv ? null : closes[p.gameId], lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
-    if (!ln || typeof ln.spread !== 'number') return null;
-    var side = C.teamKey(p.pick) === C.teamKey(p.home) ? ln.spread : -ln.spread;
-    return side === 0 ? 0 : side;
+  // Draft Kings spreads for the pick's side (negative = the pick is favored). Reference book is Draft Kings, else the first book listed.
+  // The file's convention is the site's: negative = home favored, so the away side flips the sign.
+  function dkLine(p, rec) {
+    var lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
+    return ln || null;
   }
+  function sideOf(p, v) {
+    if (typeof v !== 'number') return null;
+    var x = C.teamKey(p.pick) === C.teamKey(p.home) ? v : -v;
+    return x === 0 ? 0 : x;
+  }
+  // Closing line: only saved once the game is final. Opening line: also known before the game, from the upcoming lines file.
+  function closeOf(p) { var ln = dkLine(p, closes[p.gameId]); return ln ? sideOf(p, ln.spread) : null; }
+  function openOf(p) { var ln = dkLine(p, closes[p.gameId] || upcoming[p.gameId]); return ln ? sideOf(p, ln.open) : null; }
+  function vsOpenOf(p) { var o = openOf(p); return o === null ? null : M.clv(p.line, o); }
   function clvOf(p) { var c = closeOf(p); return c === null ? null : M.clv(p.line, c); }
   // Average of the vs-spread margin (the pick's margin plus the line you took) across graded leans.
   function coverBox(list) {
@@ -89,6 +94,23 @@
     if (!g.length) return '';
     var avg = g.reduce(function (t, e) { return t + (e.pickScore - e.oppScore + e.p.line); }, 0) / g.length;
     return '<div><b class="' + tone(avg) + '">' + (avg > 0.004 ? '+' : '') + avg.toFixed(1) + '</b><span>Avg vs spread (pts)</span></div>';
+  }
+  function openBox(list) {
+    var vals = list.map(function (e) { return vsOpenOf(e.p); }).filter(function (v) { return v !== null; });
+    if (!vals.length) return '';
+    var avg = vals.reduce(function (t, v) { return t + v; }, 0) / vals.length;
+    return '<div><b class="' + tone(avg) + '">' + (avg > 0.004 ? '+' : '') + avg.toFixed(1) + '</b><span>Avg vs open (pts)</span></div>';
+  }
+  // How the Draft Kings line moved from open to close compared with the line you took: nearer your number, further, or not at all.
+  function moveCounts(list) {
+    var r = { toward: 0, away: 0, flat: 0 };
+    list.forEach(function (e) {
+      var o = openOf(e.p), c = closeOf(e.p);
+      if (o === null || c === null) return;
+      var d = Math.abs(e.p.line - c) - Math.abs(e.p.line - o);
+      if (d < 0) r.toward++; else if (d > 0) r.away++; else r.flat++;
+    });
+    return r;
   }
   function clvBoxes(list) {
     var vals = list.map(function (e) { return clvOf(e.p); }).filter(function (v) { return v !== null; }), s = M.summarizeClv(vals);
@@ -113,6 +135,11 @@
     function box(val, label, cls) { return '<div><b class="' + (cls || '') + '">' + val + '</b><span>' + label + '</span></div>'; }
     return box(s.w + '-' + s.l + '-' + s.p, 'ATS record (W-L-P)') +
       box(s.winPct === null ? '&mdash;' : M.fmtPct(s.winPct, false), 'Win %');
+  }
+
+  function openCell(p) {
+    var v = vsOpenOf(p);
+    return v === null ? '<span class="pl-none">&mdash;</span>' : '<span class="pl-num ' + tone(v) + '">' + signed(v) + '</span><small>opened ' + M.fmtLine(openOf(p)) + '</small>';
   }
 
   function clvCell(p) {
@@ -140,6 +167,7 @@
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
       '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + M.fmtLine(p.line) + '</span></span></td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
+      '<td data-l="vs Open" class="pl-mdl"><span>' + openCell(p) + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
       '<td data-l="Result" class="pl-res"><span>' + res + '</span></td>' +
@@ -152,13 +180,14 @@
     $('pl-count').textContent = rows.length + ' lean' + (rows.length === 1 ? '' : 's');
     $('pl-sum').innerHTML = summaryHTML(M.summarize(list.map(function (e) {
       return { result: e.result, units: 1, odds: -110 };
-    }))) + coverBox(list) + clvBoxes(list);
+    }))) + coverBox(list) + openBox(list) + clvBoxes(list);
     var dogs = list.filter(function (e) { return e.dog && e.result; }), dogWins = dogs.filter(function (e) { return e.dogWin; }).length;
+    var mv = moveCounts(list), mvText = (mv.toward + mv.away + mv.flat) ? 'Draft Kings moved toward your number in ' + mv.toward + ' leans, away in ' + mv.away + ' and not at all in ' + mv.flat + '. ' : '';
     $('pl-foot').textContent = list.length
-      ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
+      ? mvText + (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
         'Entered is when you first saved the lean, in your local time; editing a lean does not change it. ' +
         'Edge (spread leans only) is your line minus the model’s line from the same side, saved when the lean was entered: positive means you got a better number than the model. ' +
-        'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It fills in once the game is final and the closing line is saved, and is tracked for games from Dec 7 on and for earlier leans whose line matched the Draft Kings opener.'
+        'vs Open and CLV compare your line with the Draft Kings opening and closing lines, from the same side, in points: positive means you got a better number. CLV fills in once the game is final and the closing line is saved.'
       : '';
     if (!list.length) {
       var filteredOut = rows.length > 0;
@@ -167,7 +196,7 @@
       return;
     }
     $('pl-body').innerHTML = '<div class="pl-scroll"><table><thead><tr><th>Game date</th><th>Game</th><th>Lean</th>' +
-      '<th>Model</th><th>CLV</th><th>Entered</th><th>Result</th><th>vs spread</th></tr></thead><tbody>' +
+      '<th>Model</th><th>vs Open</th><th>CLV</th><th>Entered</th><th>Result</th><th>vs spread</th></tr></thead><tbody>' +
       list.map(rowHTML).join('') + '</tbody></table></div>';
   }
 
@@ -238,7 +267,6 @@
         modelLine: typeof snap === 'number' ? snap : null,
         ts: old && old.ts ? old.ts : new Date().toISOString()
       };
-      if (old && old.clv) entry.clv = true;   // keep the flag that marks an earlier lean as tracked for CLV
       owner.setNote('Saving…', false);
       return coll.mutate(function (list) {
         var hit = false;
@@ -316,7 +344,7 @@
     setRaw(Array.isArray(data) ? data : []);
   }
 
-  Promise.all([C.load(), C.getJSON('data/leans.json'), C.getJSON('data/market_lines.json').catch(function () { return {}; })]).then(function (d) { closes = d[2] || {}; init(d[0], d[1]); }).catch(function (err) {
+  Promise.all([C.load(), C.getJSON('data/leans.json'), C.getJSON('data/market_lines.json').catch(function () { return {}; }), C.getJSON('data/upcoming_lines.json').catch(function () { return {}; })]).then(function (d) { closes = d[2] || {}; upcoming = (d[3] && d[3].games) || {}; init(d[0], d[1]); }).catch(function (err) {
     console.error(err);
     $('load-error').hidden = false;
   });
