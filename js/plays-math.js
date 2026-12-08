@@ -52,6 +52,18 @@
     return s;
   }
 
+  // Closing line value, in points: your line minus the closing line, both from the side you took. Positive means you
+  // got a better number than the market closed at (+7.5 taken, +6.5 close: +1).
+  function clv(yourLine, closeLine) { var d = yourLine - closeLine; return Math.abs(d) < EPS ? 0 : d; }
+
+  // vals: CLV numbers. Counts how many beat the close (above 0), matched it (0) or did worse (below 0).
+  function summarizeClv(vals) {
+    var s = { n: vals.length, avg: null, beat: 0, even: 0, worse: 0 }, sum = 0;
+    vals.forEach(function (v) { sum += v; if (v > 0) s.beat++; else if (v < 0) s.worse++; else s.even++; });
+    if (s.n) s.avg = sum / s.n;
+    return s;
+  }
+
   // ---- Input parsing: each returns a number, or NaN when the text is not valid ----
 
   // "-4.5", "+3", "3", "PK". Books quote half points, so anything else is almost certainly a typo.
@@ -97,7 +109,7 @@
   }
 
   return {
-    risk: risk, grade: grade, gradeML: gradeML, net: net, summarize: summarize,
+    risk: risk, grade: grade, gradeML: gradeML, net: net, summarize: summarize, clv: clv, summarizeClv: summarizeClv,
     parseLine: parseLine, parseOdds: parseOdds, parseUnits: parseUnits,
     fmtLine: fmtLine, fmtOdds: fmtOdds, fmtUnits: fmtUnits, fmtPct: fmtPct
   };

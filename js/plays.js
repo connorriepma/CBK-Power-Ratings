@@ -18,6 +18,7 @@
     push: ['pl-b-push', '=', 'Push'], pending: ['pl-b-pend', '○', 'Pending']
   };
 
+  var closes = {};   // data/market_lines.json: the saved closing line for each finished game
   var model, raw = [], rows = [], gamesById = {}, byDate = {}, dates = [];
   var coll = Store.collection('plays.json'), editMode = false, owner, form, addBtn, editingId = null;
   function $(id) { return document.getElementById(id); }
@@ -75,6 +76,22 @@
   // A moneyline play has no line to compare, so it has no edge.
   function edgeOf(p) { return p.modelLine === null || p.type === 'ml' ? null : p.line - p.modelLine; }
 
+  // The closing spread for the pick's side, or null: moneyline plays, and games with no saved closing line yet (not finished).
+  // Reference book is Draft Kings, else the first book listed. The file's convention is the site's: negative = home favored.
+  function closeOf(p) {
+    var rec = p.type === 'ml' ? null : closes[p.gameId], lines = rec && rec.lines, ln = lines && (lines['Draft Kings'] || lines[Object.keys(lines)[0]]);
+    if (!ln || typeof ln.spread !== 'number') return null;
+    var side = C.teamKey(p.pick) === C.teamKey(p.home) ? ln.spread : -ln.spread;
+    return side === 0 ? 0 : side;
+  }
+  function clvOf(p) { var c = closeOf(p); return c === null ? null : M.clv(p.line, c); }
+  function clvBoxes(list) {
+    var vals = list.map(function (e) { return clvOf(e.p); }).filter(function (v) { return v !== null; }), s = M.summarizeClv(vals);
+    if (!s.n) return '';
+    return '<div><b class="' + tone(s.avg) + '">' + (s.avg > 0.004 ? '+' : '') + s.avg.toFixed(1) + '</b><span>Avg CLV (pts)</span></div>' +
+      '<div><b>' + s.beat + '/' + s.n + '</b><span>Beat the close</span></div>';
+  }
+
   function filtered() {
     var st = $('pl-status').value, ty = $('pl-type').value, cf = $('pl-conf').value, bk = $('pl-book').value;
     var from = $('pl-from').value, to = $('pl-to').value;
@@ -101,6 +118,11 @@
       box(String(s.pending), 'Pending');
   }
 
+  function clvCell(p) {
+    var v = clvOf(p);
+    return v === null ? '<span class="pl-none">&mdash;</span>' : '<span class="pl-num ' + tone(v) + '">' + signed(v) + '</span><small>closed ' + M.fmtLine(closeOf(p)) + '</small>';
+  }
+
   function rowHTML(e) {
     var p = e.p, b = BADGE[e.result || 'pending'], edge = edgeOf(p);
     var mdl = p.modelLine === null ? '&mdash;'
@@ -118,6 +140,7 @@
       '<td data-l="Conf.">' + esc(p.confidence) + '</td>' +
       '<td data-l="Book">' + esc(p.book) + '</td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
+      '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
       '<td data-l="Result" class="pl-res"><span>' + res + '</span></td>' +
       '<td data-l="Net units" class="pl-net">' + netCell + '</td></tr>';
@@ -129,12 +152,13 @@
     $('pl-count').textContent = rows.length + ' play' + (rows.length === 1 ? '' : 's');
     $('pl-sum').innerHTML = summaryHTML(M.summarize(list.map(function (e) {
       return { result: e.result, units: e.p.units, odds: e.p.odds };
-    })), $('pl-type').value);
+    })), $('pl-type').value) + clvBoxes(list);
     $('pl-foot').textContent = list.length
       ? 'Units are units to win: a win pays that many units at any price, a loss costs the stake the odds imply (1u at -110 loses 1.10u), a push returns the stake (0u). A moneyline play wins if the team wins the game outright. ' +
         'Net units and ROI count graded plays only; ROI is net units over the units risked on wins and losses. ' +
         'Entered is when you first saved the play, in your local time; editing a play does not change it. ' +
-        'Edge (spread plays only) is your line minus the model’s line from the same side, saved when the play was entered: positive means you got a better number than the model.'
+        'Edge (spread plays only) is your line minus the model’s line from the same side, saved when the play was entered: positive means you got a better number than the model. ' +
+        'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It fills in once the game is final and the closing line is saved.'
       : '';
     if (!list.length) {
       var filteredOut = rows.length > 0;
@@ -143,7 +167,7 @@
       return;
     }
     $('pl-body').innerHTML = '<div class="pl-scroll"><table><thead><tr><th>Game date</th><th>Game</th><th>Play</th><th>Odds</th><th>Units</th>' +
-      '<th>Conf.</th><th>Book</th><th>Model</th><th>Entered</th><th>Result</th><th>Net units</th></tr></thead><tbody>' +
+      '<th>Conf.</th><th>Book</th><th>Model</th><th>CLV</th><th>Entered</th><th>Result</th><th>Net units</th></tr></thead><tbody>' +
       list.map(rowHTML).join('') + '</tbody></table></div>';
   }
 
@@ -333,7 +357,7 @@
     setRaw(Array.isArray(data) ? data : []);
   }
 
-  Promise.all([C.load(), C.getJSON('data/plays.json')]).then(function (d) { init(d[0], d[1]); }).catch(function (err) {
+  Promise.all([C.load(), C.getJSON('data/plays.json'), C.getJSON('data/market_lines.json').catch(function () { return {}; })]).then(function (d) { closes = d[2] || {}; init(d[0], d[1]); }).catch(function (err) {
     console.error(err);
     $('load-error').hidden = false;
   });

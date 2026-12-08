@@ -134,3 +134,20 @@ test('formatting', () => {
   assert.equal(M.fmtPct(0.5714, false), '57.1%');
   assert.equal(M.fmtPct(-0.042, true), '-4.2%');
 });
+
+test('clv: your line minus the close, same side', () => {
+  assert.equal(M.clv(9.5, 6.5), 3);        // took +9.5, closed +6.5: beat it by 3
+  assert.equal(M.clv(-4.5, -6), 1.5);      // laid 4.5, closed -6: beat it by 1.5
+  assert.equal(M.clv(-4.5, -3), -1.5);     // laid 4.5, closed -3: worse by 1.5
+  assert.equal(M.clv(1.5, 1.5), 0);
+});
+
+test('summarizeClv: average and how many beat the close', () => {
+  const s = M.summarizeClv([3, -1.5, 0, 2]);
+  assert.equal(s.n, 4);
+  assert.equal(s.beat, 2);
+  assert.equal(s.even, 1);
+  assert.equal(s.worse, 1);
+  assert.equal(s.avg, 0.875);
+  assert.equal(M.summarizeClv([]).avg, null);
+});
