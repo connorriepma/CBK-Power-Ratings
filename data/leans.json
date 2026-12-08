@@ -205,7 +205,7 @@
   "type": "spread",
   "line": 2.5,
   "modelLine": -4,
-  "ts": "2026-12-07T21:50:00.000Z"
+  "ts": "2026-12-08T00:18:00.000Z"
  },
  {
   "id": "2026-12-08_montana_south-dakota_montana",
@@ -218,7 +218,7 @@
   "type": "spread",
   "line": -4.5,
   "modelLine": -8,
-  "ts": "2026-12-07T21:50:00.000Z"
+  "ts": "2026-12-08T00:18:00.000Z"
  },
  {
   "id": "2026-12-08_long-beach-st_san-jose-st_long-beach-st",
@@ -231,6 +231,6 @@
   "type": "spread",
   "line": 10.5,
   "modelLine": 7,
-  "ts": "2026-12-07T21:50:00.000Z"
+  "ts": "2026-12-08T00:18:00.000Z"
  }
 ]
