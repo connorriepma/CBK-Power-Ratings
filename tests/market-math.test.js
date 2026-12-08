@@ -53,3 +53,30 @@ test('byWeek groups Monday-start weeks in order', () => {
   const many = Array.from({ length: 10 }, () => ({ date: '2026-11-17', model: 5, market: 5, margin: 5 })).concat(g.slice(1, 2));
   assert.deepEqual(X.byWeek(many).map(x => [x.week, x.n]), [['2026-11-16', 10], ['2026-11-23', 1]]);
 });
+
+test('moveToward: how far the close moved toward the model line from the open', () => {
+  // model likes home more than the open (12 vs 10): close at 11.5 moved toward the model by 1.5
+  near(X.moveToward({ model: 12, open: 10, market: 11.5 }), 1.5);
+  // model likes away more (4 vs 7): close at 8 moved away from the model by 1
+  near(X.moveToward({ model: 4, open: 7, market: 8 }), -1);
+  near(X.moveToward({ model: 4, open: 7, market: 6 }), 1);
+  assert.equal(X.moveToward({ model: 4, open: 4, market: 5 }), null);
+  assert.equal(X.moveToward({ model: 4, open: null, market: 5 }), null);
+  assert.equal(X.moveToward({ model: 4, open: 7, market: 7 }), 0);
+});
+
+test('movement and moveByGap count toward, away and flat and average the move', () => {
+  const games = [
+    { model: 12, open: 10, market: 11.5 },   // toward 1.5, gap 2
+    { model: 4, open: 7, market: 8 },        // away 1, gap 3
+    { model: 4, open: 7, market: 7 },        // flat, gap 3
+    { model: 9, open: 9, market: 10 },       // no side, left out
+    { model: 5, open: null, market: 5 }      // no open, left out
+  ];
+  const s = X.movement(games);
+  assert.equal(s.n, 3); assert.equal(s.toward, 1); assert.equal(s.away, 1); assert.equal(s.flat, 1);
+  near(s.avg, 0.5 / 3);
+  const b = X.moveByGap(games);
+  assert.equal(b[1].n, 1);   // 1.5-3 gap: the first game
+  assert.equal(b[2].n, 2);   // 3-5 gap: the other two
+});

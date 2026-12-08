@@ -6,10 +6,11 @@
   var C = window.CBK;
   var M = window.CBKMissesMath;
   var A = window.CBKAccuracyMath;
+  var X = window.CBKMarketMath;
   var GOAL = 9.65;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-  var model, rows = [], conf = {};
+  var model, rows = [], conf = {}, market = {};
   function lookup(e) { return model.buyGame({ date: e.date, home: e.home, away: e.away }); }
   function $(id) { return document.getElementById(id); }
   function fmtDate(iso) { var p = iso.split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]); }
@@ -97,6 +98,28 @@
       '</tbody></table></div><div class="ms-foot">Power conferences: ' + A.POWER.join(', ') + '.</div>';
   }
 
+  // How the Draft Kings line moved between the open and the close compared with the model's line. Toward = the close landed
+  // nearer the model than the open did. Read it as the result of betting the model's side at the opening number.
+  function renderMove() {
+    var games = X.join(rows, market, 'Draft Kings'), s = X.movement(games);
+    if (!s.n) { $('ac-move-sum').innerHTML = ''; $('ac-move').innerHTML = '<div class="ms-empty"><b>No opening lines yet</b>Opening and closing lines are saved for finished games.</div>'; return; }
+    var pct = function (x) { return (x * 100).toFixed(1) + '%'; };
+    $('ac-move-sum').innerHTML =
+      '<div><b>' + pct(s.pctToward) + '</b><span>Closed toward the model (' + s.toward + ' of ' + s.n + ')</span></div>' +
+      '<div><b>' + pct(s.pctAway) + '</b><span>Closed away from the model (' + s.away + ')</span></div>' +
+      '<div><b>' + sgn(s.avg, 2) + '</b><span>Avg move toward the model (pts)</span></div>' +
+      '<div><b>' + s.flat + '</b><span>Did not move</span></div>';
+    $('ac-move').innerHTML = '<div class="ms-scroll"><table><thead><tr><th>Model vs open</th><th>Games</th><th>Toward</th><th>Away</th><th>No move</th><th>Avg move toward</th></tr></thead><tbody>' +
+      X.moveByGap(games).filter(function (b) { return b.n; }).map(function (b) {
+        var label = b.hi === null ? b.lo + '+ pts' : b.lo + '\u2013' + b.hi + ' pts';
+        return '<tr><td data-l="Model vs open" class="ms-date">' + label + '</td><td data-l="Games" class="ms-num">' + b.n + '</td><td data-l="Toward" class="ms-num">' + b.toward +
+          ' (' + pct(b.pctToward) + ')</td><td data-l="Away" class="ms-num">' + b.away + ' (' + pct(b.pctAway) + ')</td><td data-l="No move" class="ms-num">' + b.flat +
+          '</td><td data-l="Avg move toward" class="ms-num">' + sgn(b.avg, 2) + '</td></tr>';
+      }).join('') + '</tbody></table></div><div class="ms-foot">Every finished game with a Draft Kings opening and closing line where the model\u2019s line differed from the open. ' +
+      'Toward means the closing line landed nearer the model\u2019s number than the opening line did, so betting the model\u2019s side at the open beat the close. ' +
+      'The average is in points and is the same thing as the model side\u2019s average closing line value.</div>';
+  }
+
   function renderGoal() {
     var g = A.goal(rows, GOAL, [500, 1000, 2000, 4000]);
     var ok = g.gap <= 0;
@@ -146,6 +169,7 @@
 
 
     renderGoal();
+    renderMove();
     renderChart();
     renderPeriod();
     renderPower();
@@ -174,6 +198,7 @@
     m.teams.forEach(function (t) { conf[t.key] = t.conference; });
     $('ac-big').addEventListener('change', renderPeriod);
     $('ac-by').addEventListener('change', renderPeriod);
+    C.getJSON('data/market_lines.json').catch(function () { return {}; }).then(function (mk) { market = mk || {}; render(); });
     rows = M.fromLog(m.log, lookup);
     document.addEventListener('cbk-results', function () { rows = M.fromLog(model.log, lookup); render(); });
     render();

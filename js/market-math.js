@@ -23,7 +23,7 @@
       var e = market && market[marketId(r.date, r.home, r.away)];
       var ln = e && e.lines && e.lines[provider];
       if (!ln || typeof ln.spread !== 'number') return;
-      out.push({ date: r.date, home: r.home, away: r.away, model: r.pred, market: -ln.spread, margin: r.margin });
+      out.push({ date: r.date, home: r.home, away: r.away, model: r.pred, market: -ln.spread, open: typeof ln.open === 'number' ? -ln.open : null, margin: r.margin });
     });
     return out;
   }
@@ -68,6 +68,37 @@
   // By the size of the market spread.
   function bySpread(games) { return bucket(games, SPREADS, function (g) { return Math.abs(g.market); }); }
 
+  // How far the market's line moved toward (+) or away from (-) the model's line between the open and the close, in points.
+  // Same as the result of betting the model's side at the opening number and comparing with the close (its CLV).
+  // null when the game has no opening line or the model agreed with the open exactly (no side to take).
+  function moveToward(g) {
+    if (typeof g.open !== 'number' || g.model === g.open) return null;
+    var m = (g.market - g.open) * (g.model > g.open ? 1 : -1);
+    return m === 0 ? 0 : m;
+  }
+
+  // Counts and the average move over a set of games. toward / away / flat are games where the close moved toward the model,
+  // away from it, or did not move.
+  function movement(games) {
+    var toward = 0, away = 0, flat = 0, sum = 0, n = 0;
+    games.forEach(function (g) {
+      var v = moveToward(g);
+      if (v === null) return;
+      n++; sum += v;
+      if (v > 0) toward++; else if (v < 0) away++; else flat++;
+    });
+    return { n: n, toward: toward, away: away, flat: flat, avg: n ? sum / n : null, pctToward: n ? toward / n : null, pctAway: n ? away / n : null };
+  }
+
+  // By how far the model's line was from the opening line.
+  function moveByGap(games) {
+    return GAPS.map(function (e) {
+      var g = games.filter(function (x) { var v = moveToward(x) === null ? null : Math.abs(x.model - x.open); return v !== null && v >= e[0] && (e[1] === null || v < e[1]); });
+      var r = movement(g); r.lo = e[0]; r.hi = e[1];
+      return r;
+    });
+  }
+
   // Monday-start weeks, like the accuracy page.
   function weekStart(iso) {
     var d = new Date(iso + 'T00:00:00Z'), back = (d.getUTCDay() + 6) % 7;
@@ -87,5 +118,5 @@
     });
   }
 
-  return { marketId: marketId, join: join, summary: summary, ats: ats, byGap: byGap, bySpread: bySpread, byWeek: byWeek, modelSide: modelSide, weekStart: weekStart };
+  return { marketId: marketId, join: join, summary: summary, ats: ats, byGap: byGap, bySpread: bySpread, byWeek: byWeek, modelSide: modelSide, moveToward: moveToward, movement: movement, moveByGap: moveByGap, weekStart: weekStart };
 });
