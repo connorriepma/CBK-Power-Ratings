@@ -113,6 +113,13 @@
     return v === null ? '<span class="pl-none">&mdash;</span>' : '<span class="pl-num ' + tone(v) + '">' + signed(v) + '</span><small>closed ' + M.fmtLine(closeOf(p)) + '</small>';
   }
 
+  // How much the pick's team won or lost the game by, straight up (not against the line). Empty until there is a final score.
+  function marginCell(e) {
+    if (e.pickScore === null) return '<span class="pl-none">&mdash;</span>';
+    var d = e.pickScore - e.oppScore;
+    return d === 0 ? 'Tied' : '<span class="pl-num ' + (d > 0 ? 'pos' : 'neg') + '">' + (d > 0 ? 'Won by ' : 'Lost by ') + Math.abs(d) + '</span>';
+  }
+
   function rowHTML(e) {
     var p = e.p, b = BADGE[e.result || 'pending'], edge = edgeOf(p);
     var mdl = p.modelLine === null ? '&mdash;'
@@ -127,7 +134,8 @@
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
-      '<td data-l="Result" class="pl-res"><span>' + res + '</span></td></tr>';
+      '<td data-l="Result" class="pl-res"><span>' + res + '</span></td>' +
+      '<td data-l="Margin" class="pl-mar">' + marginCell(e) + '</td></tr>';
   }
 
   function render() {
@@ -151,7 +159,7 @@
       return;
     }
     $('pl-body').innerHTML = '<div class="pl-scroll"><table><thead><tr><th>Game date</th><th>Game</th><th>Lean</th>' +
-      '<th>Model</th><th>CLV</th><th>Entered</th><th>Result</th></tr></thead><tbody>' +
+      '<th>Model</th><th>CLV</th><th>Entered</th><th>Result</th><th>Margin</th></tr></thead><tbody>' +
       list.map(rowHTML).join('') + '</tbody></table></div>';
   }
 
