@@ -7,7 +7,7 @@
   var M = window.CBKMissesMath;
   var A = window.CBKAccuracyMath;
   var X = window.CBKMarketMath;
-  var GOAL = 9.65;
+  var GOAL = 9.50;
   var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
   var model, rows = [], conf = {}, market = {};
