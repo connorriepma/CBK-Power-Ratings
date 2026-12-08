@@ -104,8 +104,7 @@
   function summaryHTML(s, type) {
     function box(val, label, cls) { return '<div><b class="' + (cls || '') + '">' + val + '</b><span>' + label + '</span></div>'; }
     return box(s.w + '-' + s.l + '-' + s.p, (type === 'spread' ? 'ATS record' : type === 'ml' ? 'Moneyline record' : 'Record') + ' (W-L-P)') +
-      box(s.winPct === null ? '&mdash;' : M.fmtPct(s.winPct, false), 'Win %') +
-      box(String(s.pending), 'Pending');
+      box(s.winPct === null ? '&mdash;' : M.fmtPct(s.winPct, false), 'Win %');
   }
 
   function clvCell(p) {
