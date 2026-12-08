@@ -203,7 +203,7 @@
   "neutral": false,
   "pick": "Denver",
   "type": "spread",
-  "line": 1.5,
+  "line": 2.5,
   "modelLine": -4,
   "ts": "2026-12-07T21:50:00.000Z"
  },
@@ -229,7 +229,7 @@
   "neutral": false,
   "pick": "Long Beach St",
   "type": "spread",
-  "line": 9.5,
+  "line": 10.5,
   "modelLine": 7,
   "ts": "2026-12-07T21:50:00.000Z"
  }
