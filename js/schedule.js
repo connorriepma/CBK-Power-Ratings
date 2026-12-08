@@ -11,6 +11,7 @@
   var daySelect = document.getElementById('day-select');
   var confFilter = document.getElementById('conf-filter');
   var confOnly = document.getElementById('conf-only');
+  var sortBy = document.getElementById('sort-by');
   var teamSearch = document.getElementById('team-search');
   var searchDate = null;
   var dayAll = [], dayDate = null; // the games on the day being shown (conference filters applied, search ignored)
@@ -89,6 +90,28 @@
     var h = model.current[C.teamKey(g.home)], a = model.current[C.teamKey(g.away)];
     function r(v) { return C.fmtRating(C.roundHalf(v)); }   // same half-point rounding as the Ratings page
     return ' title="' + esc('Combined rating: ' + r(c) + ' (' + g.home + ' ' + r(h) + ' + ' + g.away + ' ' + r(a) + ')') + '"';
+  }
+
+  // The day's order: best games first (combined rating, the default), smallest predicted spread first, or by tip time.
+  // Games the choice cannot rank (no rating, no confirmed time) go last, in best-first order.
+  function sortDay(games) {
+    var best = Games.sortBestFirst(model, games), mode = sortBy.value;
+    if (mode === 'best') return best;
+    var rank = {};
+    best.forEach(function (g, i) { rank[g.id] = i; });
+    function key(g) {
+      if (mode === 'spread') return combinedKnown(g) ? Math.abs(model.exactMargin(g)) : null;
+      var iso = gameTimes[[g.date].concat([g.home, g.away].sort()).join('|')];
+      return iso && !isNaN(new Date(iso)) ? new Date(iso).getTime() : null;
+    }
+    function combinedKnown(g) { return Games.combinedRating(model, g) !== null; }
+    return best.slice().sort(function (x, y) {
+      var kx = key(x), ky = key(y);
+      if (kx === null && ky === null) return rank[x.id] - rank[y.id];
+      if (kx === null) return 1;
+      if (ky === null) return -1;
+      return kx - ky || rank[x.id] - rank[y.id];
+    });
   }
 
   // Tip time in Pacific Time, only for games not yet played and only when the API had a real time.
@@ -195,7 +218,7 @@
     }
     dayIndex = Math.max(0, Math.min(dates.length - 1, index));
     var date = dates[dayIndex];
-    var allDay = Games.sortBestFirst(model, filteredGames().filter(function (g) { return g.date === date; }));
+    var allDay = sortDay(filteredGames().filter(function (g) { return g.date === date; }));
     dayAll = allDay; dayDate = date;
     // A new day starts with a clean search box.
     if (date !== searchDate) { teamSearch.value = ''; searchDate = date; }
@@ -374,6 +397,7 @@
     nextBtn.addEventListener('click', function () { renderDay(dayIndex + 1); });
     confFilter.addEventListener('change', function () { rebuildDates(dates[dayIndex]); });
     confOnly.addEventListener('change', function () { rebuildDates(dates[dayIndex]); });
+    sortBy.addEventListener('change', function () { renderDay(dayIndex); });
     teamSearch.addEventListener('input', function () { renderDay(dayIndex); });
     top25.addEventListener('change', function () { rebuildDates(dates[dayIndex]); });
 

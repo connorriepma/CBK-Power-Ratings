@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=cr2">
+  <link rel="stylesheet" href="css/style.css?v=cr3">
   <link rel="stylesheet" href="css/totals.css?v=20261102d">
 </head>
 <body class="has-ticker">
@@ -47,6 +47,11 @@
         <select id="day-select" aria-label="Day"></select>
         <button type="button" id="day-next" class="day-nav" aria-label="Next day">&rarr;</button>
         <select id="conf-filter" aria-label="Filter by conference"></select>
+        <select id="sort-by" aria-label="Sort games">
+          <option value="best">Sort: Combined rating</option>
+          <option value="spread">Sort: Smallest spread</option>
+          <option value="time">Sort: Start time</option>
+        </select>
         <input type="search" id="team-search" placeholder="Search teams" aria-label="Search teams on this day" autocomplete="off">
         <label class="conf-only"><input type="checkbox" id="conf-only"> Conference games only</label>
         <label class="conf-only"><input type="checkbox" id="top25-only"> AP Top 25 games</label>
@@ -85,7 +90,7 @@
   <script src="js/totals-math.js?v=20261031b"></script>
   <script src="js/game-view.js?v=20261107c"></script>
   <script src="js/store.js?v=20261012o"></script>
-  <script src="js/schedule.js?v=20261204a"></script>
+  <script src="js/schedule.js?v=20261208a"></script>
   <script src="js/rail.js?v=20261101a"></script>
 </body>
 </html>
