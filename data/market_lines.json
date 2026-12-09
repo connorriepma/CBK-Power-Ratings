@@ -26102,6 +26102,23 @@
    }
   }
  },
+ "2026-12-07_alabama-st_oklahoma": {
+  "away": "alabama-st",
+  "date": "2026-12-07",
+  "home": "oklahoma",
+  "lines": {
+   "Bovada": {
+    "open": -25.5,
+    "spread": -23.5,
+    "total": 135.5
+   },
+   "Draft Kings": {
+    "open": -25.5,
+    "spread": -24.5,
+    "total": 139.5
+   }
+  }
+ },
  "2026-12-07_coppin-st_mercyhurst": {
   "away": "mercyhurst",
   "date": "2026-12-07",
