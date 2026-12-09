@@ -2066,5 +2066,7 @@
 {"date":"2026-12-08","home":"washington","away":"southern-utah","neutral":false,"homeScore":87,"awayScore":63,"line":-20.5,"buy":2.66,"ts":"2026-12-09T05:07:39.000Z"},
 {"date":"2026-12-08","home":"western-illinois","away":"non-d1-opponent","neutral":false,"homeScore":96,"awayScore":61,"line":null,"ts":"2026-12-09T02:07:17.000Z"},
 {"date":"2026-12-08","home":"winthrop","away":"non-d1-opponent","neutral":false,"homeScore":118,"awayScore":66,"line":null,"ts":"2026-12-09T01:22:12.000Z"},
-{"date":"2026-12-08","home":"wisconsin","away":"purdue","neutral":false,"homeScore":62,"awayScore":65,"line":-0.5,"ts":"2026-12-09T04:22:33.000Z"}
+{"date":"2026-12-08","home":"wisconsin","away":"purdue","neutral":false,"homeScore":62,"awayScore":65,"line":-0.5,"ts":"2026-12-09T04:22:33.000Z"},
+{"date":"2026-12-09","home":"sacred-heart","away":"umass-lowell","neutral":false,"homeScore":62,"awayScore":63,"line":2.0,"ts":"2026-12-09T21:25:03.000Z"},
+{"date":"2026-12-09","home":"weber-st","away":"washington-st","neutral":false,"homeScore":76,"awayScore":75,"line":6.0,"ts":"2026-12-09T21:25:03.000Z"}
 ]
