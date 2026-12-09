@@ -232,5 +232,44 @@
   "line": 10.5,
   "modelLine": 7,
   "ts": "2026-12-08T00:18:00.000Z"
+ },
+ {
+  "id": "2026-12-09_georgia-southern_wofford_georgia-southern",
+  "gameId": "2026-12-09_georgia-southern_wofford",
+  "date": "2026-12-09",
+  "home": "Wofford",
+  "away": "Georgia Southern",
+  "neutral": false,
+  "pick": "Georgia Southern",
+  "type": "spread",
+  "line": 5.5,
+  "modelLine": 3,
+  "ts": "2026-12-10T02:19:00.000Z"
+ },
+ {
+  "id": "2026-12-09_duquesne_robert-morris_robert-morris",
+  "gameId": "2026-12-09_duquesne_robert-morris",
+  "date": "2026-12-09",
+  "home": "Duquesne",
+  "away": "Robert Morris",
+  "neutral": true,
+  "pick": "Robert Morris",
+  "type": "spread",
+  "line": 9.5,
+  "modelLine": 6.5,
+  "ts": "2026-12-10T02:19:00.000Z"
+ },
+ {
+  "id": "2026-12-09_central-michigan_kent-st_central-michigan",
+  "gameId": "2026-12-09_central-michigan_kent-st",
+  "date": "2026-12-09",
+  "home": "Central Michigan",
+  "away": "Kent St",
+  "neutral": false,
+  "pick": "Central Michigan",
+  "type": "spread",
+  "line": 4.5,
+  "modelLine": 2,
+  "ts": "2026-12-10T02:19:00.000Z"
  }
 ]
