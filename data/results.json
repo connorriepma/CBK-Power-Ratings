@@ -2010,5 +2010,7 @@
 {"date":"2026-12-07","home":"tennessee-tech","away":"non-d1-opponent","neutral":false,"homeScore":120,"awayScore":65,"line":null,"ts":"2026-12-08T02:28:37.000Z"},
 {"date":"2026-12-07","home":"vcu","away":"north-carolina-central","neutral":false,"homeScore":93,"awayScore":63,"line":-32.5,"buy":4,"ts":"2026-12-08T01:58:33.000Z"},
 {"date":"2026-12-07","home":"vmi","away":"non-d1-opponent","neutral":false,"homeScore":90,"awayScore":41,"line":null,"ts":"2026-12-08T00:58:17.000Z"},
-{"date":"2026-12-07","home":"western-carolina","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":45,"line":null,"ts":"2026-12-07T19:56:39.000Z"}
+{"date":"2026-12-07","home":"western-carolina","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":45,"line":null,"ts":"2026-12-07T19:56:39.000Z"},
+{"date":"2026-12-08","home":"stony-brook","away":"non-d1-opponent","neutral":false,"homeScore":95,"awayScore":45,"line":null,"ts":"2026-12-09T01:07:10.000Z"},
+{"date":"2026-12-08","home":"umbc","away":"bucknell","neutral":false,"homeScore":49,"awayScore":51,"line":-4.5,"ts":"2026-12-09T01:07:10.000Z"}
 ]
