@@ -2011,7 +2011,16 @@
 {"date":"2026-12-07","home":"vcu","away":"north-carolina-central","neutral":false,"homeScore":93,"awayScore":63,"line":-32.5,"buy":4,"ts":"2026-12-08T01:58:33.000Z"},
 {"date":"2026-12-07","home":"vmi","away":"non-d1-opponent","neutral":false,"homeScore":90,"awayScore":41,"line":null,"ts":"2026-12-08T00:58:17.000Z"},
 {"date":"2026-12-07","home":"western-carolina","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":45,"line":null,"ts":"2026-12-07T19:56:39.000Z"},
+{"date":"2026-12-08","home":"alabama","away":"houston","neutral":true,"homeScore":78,"awayScore":84,"line":8.0,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"chattanooga","away":"non-d1-opponent","neutral":false,"homeScore":108,"awayScore":53,"line":null,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"holy-cross","away":"non-d1-opponent","neutral":false,"homeScore":89,"awayScore":67,"line":null,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"kansas-city","away":"denver","neutral":false,"homeScore":74,"awayScore":77,"line":4.0,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"lindenwood","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":60,"line":null,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"manhattan","away":"loyola-md","neutral":false,"homeScore":74,"awayScore":63,"line":-4.5,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"northern-kentucky","away":"non-d1-opponent","neutral":false,"homeScore":97,"awayScore":54,"line":null,"ts":"2026-12-09T01:52:15.000Z"},
+{"date":"2026-12-08","home":"st-johns","away":"wagner","neutral":false,"homeScore":85,"awayScore":55,"line":-33.5,"buy":4.0,"ts":"2026-12-09T01:52:15.000Z"},
 {"date":"2026-12-08","home":"stony-brook","away":"non-d1-opponent","neutral":false,"homeScore":95,"awayScore":45,"line":null,"ts":"2026-12-09T01:07:10.000Z"},
+{"date":"2026-12-08","home":"syracuse","away":"colgate","neutral":false,"homeScore":81,"awayScore":57,"line":-12.5,"ts":"2026-12-09T01:52:15.000Z"},
 {"date":"2026-12-08","home":"umbc","away":"bucknell","neutral":false,"homeScore":49,"awayScore":51,"line":-4.5,"ts":"2026-12-09T01:07:10.000Z"},
 {"date":"2026-12-08","home":"winthrop","away":"non-d1-opponent","neutral":false,"homeScore":118,"awayScore":66,"line":null,"ts":"2026-12-09T01:22:12.000Z"}
 ]
