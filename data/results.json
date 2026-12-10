@@ -2069,11 +2069,13 @@
 {"date":"2026-12-08","home":"wisconsin","away":"purdue","neutral":false,"homeScore":62,"awayScore":65,"line":-0.5,"ts":"2026-12-09T04:22:33.000Z"},
 {"date":"2026-12-09","home":"brown","away":"non-d1-opponent","neutral":false,"homeScore":91,"awayScore":59,"line":null,"ts":"2026-12-10T00:56:38.000Z"},
 {"date":"2026-12-09","home":"georgetown","away":"rider","neutral":false,"homeScore":119,"awayScore":87,"line":-30.5,"buy":4.0,"ts":"2026-12-10T01:26:54.000Z"},
+{"date":"2026-12-09","home":"kansas-city","away":"eastern-illinois","neutral":false,"homeScore":82,"awayScore":69,"line":-7.0,"ts":"2026-12-10T01:41:56.000Z"},
 {"date":"2026-12-09","home":"pittsburgh","away":"west-virginia","neutral":true,"homeScore":59,"awayScore":93,"line":-1.0,"ts":"2026-12-10T01:11:51.000Z"},
 {"date":"2026-12-09","home":"sacred-heart","away":"umass-lowell","neutral":false,"homeScore":62,"awayScore":63,"line":2.0,"ts":"2026-12-09T21:25:03.000Z"},
 {"date":"2026-12-09","home":"sam-houston-st","away":"denver","neutral":true,"homeScore":77,"awayScore":64,"line":-4.0,"ts":"2026-12-09T23:10:52.000Z"},
 {"date":"2026-12-09","home":"temple","away":"non-d1-opponent","neutral":false,"homeScore":142,"awayScore":54,"line":null,"ts":"2026-12-10T01:26:54.000Z"},
 {"date":"2026-12-09","home":"tulane","away":"non-d1-opponent","neutral":false,"homeScore":78,"awayScore":46,"line":null,"ts":"2026-12-09T23:56:13.000Z"},
 {"date":"2026-12-09","home":"weber-st","away":"washington-st","neutral":false,"homeScore":76,"awayScore":75,"line":6.0,"ts":"2026-12-09T21:25:03.000Z"},
-{"date":"2026-12-09","home":"wofford","away":"georgia-southern","neutral":false,"homeScore":71,"awayScore":76,"line":-3.0,"ts":"2026-12-10T01:11:51.000Z"}
+{"date":"2026-12-09","home":"wofford","away":"georgia-southern","neutral":false,"homeScore":71,"awayScore":76,"line":-3.0,"ts":"2026-12-10T01:11:51.000Z"},
+{"date":"2026-12-09","home":"wright-st","away":"non-d1-opponent","neutral":false,"homeScore":121,"awayScore":53,"line":null,"ts":"2026-12-10T01:41:56.000Z"}
 ]
