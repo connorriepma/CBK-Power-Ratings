@@ -271,5 +271,18 @@
   "line": 4.5,
   "modelLine": 2,
   "ts": "2026-12-10T02:19:00.000Z"
+ },
+ {
+  "id": "2026-12-10_illinois-st_long-beach-st_long-beach-st",
+  "gameId": "2026-12-10_illinois-st_long-beach-st",
+  "date": "2026-12-10",
+  "home": "Illinois St",
+  "away": "Long Beach St",
+  "neutral": false,
+  "pick": "Long Beach St",
+  "type": "spread",
+  "line": 14.5,
+  "modelLine": 10.5,
+  "ts": "2026-12-10T00:08:00.000Z"
  }
 ]
