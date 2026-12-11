@@ -2120,6 +2120,12 @@
 {"date":"2026-12-09","home":"wright-st","away":"non-d1-opponent","neutral":false,"homeScore":121,"awayScore":53,"line":null,"ts":"2026-12-10T01:41:56.000Z"},
 {"date":"2026-12-09","home":"xavier","away":"purdue-fort-wayne","neutral":false,"homeScore":95,"awayScore":55,"line":-22.5,"buy":3.47,"ts":"2026-12-10T01:57:00.000Z"},
 {"date":"2026-12-09","home":"yale","away":"non-d1-opponent","neutral":false,"homeScore":98,"awayScore":47,"line":null,"ts":"2026-12-10T02:12:03.000Z"},
+{"date":"2026-12-10","home":"bellarmine","away":"non-d1-opponent","neutral":false,"homeScore":80,"awayScore":44,"line":null,"ts":"2026-12-11T02:01:33.000Z"},
+{"date":"2026-12-10","home":"delaware","away":"william-mary","neutral":false,"homeScore":84,"awayScore":69,"line":-0.5,"ts":"2026-12-11T02:01:33.000Z"},
+{"date":"2026-12-10","home":"fordham","away":"bryant","neutral":false,"homeScore":77,"awayScore":60,"line":-14.5,"buy":0.11,"ts":"2026-12-11T02:01:33.000Z"},
+{"date":"2026-12-10","home":"illinois-st","away":"long-beach-st","neutral":false,"homeScore":78,"awayScore":54,"line":-10.5,"ts":"2026-12-11T02:01:33.000Z"},
+{"date":"2026-12-10","home":"merrimack","away":"vermont","neutral":false,"homeScore":74,"awayScore":84,"line":-5.5,"ts":"2026-12-11T02:01:33.000Z"},
 {"date":"2026-12-10","home":"portland","away":"lamar","neutral":false,"homeScore":88,"awayScore":79,"line":-1.5,"ts":"2026-12-10T23:30:42.000Z"},
+{"date":"2026-12-10","home":"virginia-tech","away":"maryland-eastern-shore","neutral":false,"homeScore":83,"awayScore":51,"line":-35.0,"buy":4.0,"ts":"2026-12-11T02:01:33.000Z"},
 {"date":"2026-12-10","home":"vmi","away":"non-d1-opponent","neutral":false,"homeScore":89,"awayScore":46,"line":null,"ts":"2026-12-11T01:01:17.000Z"}
 ]
