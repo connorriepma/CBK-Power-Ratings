@@ -2120,6 +2120,7 @@
 {"date":"2026-12-09","home":"wright-st","away":"non-d1-opponent","neutral":false,"homeScore":121,"awayScore":53,"line":null,"ts":"2026-12-10T01:41:56.000Z"},
 {"date":"2026-12-09","home":"xavier","away":"purdue-fort-wayne","neutral":false,"homeScore":95,"awayScore":55,"line":-22.5,"buy":3.47,"ts":"2026-12-10T01:57:00.000Z"},
 {"date":"2026-12-09","home":"yale","away":"non-d1-opponent","neutral":false,"homeScore":98,"awayScore":47,"line":null,"ts":"2026-12-10T02:12:03.000Z"},
+{"date":"2026-12-10","home":"austin-peay","away":"air-force","neutral":false,"homeScore":76,"awayScore":68,"line":-8.0,"ts":"2026-12-11T03:16:43.000Z"},
 {"date":"2026-12-10","home":"bellarmine","away":"non-d1-opponent","neutral":false,"homeScore":80,"awayScore":44,"line":null,"ts":"2026-12-11T02:01:33.000Z"},
 {"date":"2026-12-10","home":"coppin-st","away":"mount-st-mary-s","neutral":false,"homeScore":63,"awayScore":60,"line":0.5,"ts":"2026-12-11T02:16:35.000Z"},
 {"date":"2026-12-10","home":"delaware","away":"william-mary","neutral":false,"homeScore":84,"awayScore":69,"line":-0.5,"ts":"2026-12-11T02:01:33.000Z"},
@@ -2131,6 +2132,7 @@
 {"date":"2026-12-10","home":"northern-arizona","away":"non-d1-opponent","neutral":false,"homeScore":82,"awayScore":68,"line":null,"ts":"2026-12-11T03:01:40.000Z"},
 {"date":"2026-12-10","home":"portland","away":"lamar","neutral":false,"homeScore":88,"awayScore":79,"line":-1.5,"ts":"2026-12-10T23:30:42.000Z"},
 {"date":"2026-12-10","home":"rice","away":"nicholls","neutral":false,"homeScore":88,"awayScore":59,"line":-11.5,"ts":"2026-12-11T03:01:40.000Z"},
+{"date":"2026-12-10","home":"st-thomas","away":"unc-asheville","neutral":false,"homeScore":82,"awayScore":75,"line":-9.5,"ts":"2026-12-11T03:16:43.000Z"},
 {"date":"2026-12-10","home":"virginia-tech","away":"maryland-eastern-shore","neutral":false,"homeScore":83,"awayScore":51,"line":-35.0,"buy":4.0,"ts":"2026-12-11T02:01:33.000Z"},
 {"date":"2026-12-10","home":"vmi","away":"non-d1-opponent","neutral":false,"homeScore":89,"awayScore":46,"line":null,"ts":"2026-12-11T01:01:17.000Z"}
 ]
