@@ -27884,5 +27884,22 @@
     "total": 151.5
    }
   }
+ },
+ "2026-12-11_denver_utsa": {
+  "away": "denver",
+  "date": "2026-12-11",
+  "home": "utsa",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 145.5
+   }
+  }
  }
 }
