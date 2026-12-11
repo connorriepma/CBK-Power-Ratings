@@ -312,19 +312,6 @@
   "ts": "2026-12-10T23:31:00.000Z"
  },
  {
-  "id": "2026-12-11_prairie-view-a-m_san-diego_prairie-view-a-m",
-  "gameId": "2026-12-11_prairie-view-a-m_san-diego",
-  "date": "2026-12-11",
-  "home": "San Diego",
-  "away": "Prairie View A&M",
-  "neutral": false,
-  "pick": "Prairie View A&M",
-  "type": "spread",
-  "line": 16.5,
-  "modelLine": 14.5,
-  "ts": "2026-12-10T23:31:00.000Z"
- },
- {
   "id": "2026-12-11_northern-iowa_uc-irvine_northern-iowa",
   "gameId": "2026-12-11_northern-iowa_uc-irvine",
   "date": "2026-12-11",
