@@ -2138,5 +2138,6 @@
 {"date":"2026-12-10","home":"st-thomas","away":"unc-asheville","neutral":false,"homeScore":82,"awayScore":75,"line":-9.5,"ts":"2026-12-11T03:16:43.000Z"},
 {"date":"2026-12-10","home":"utah-tech","away":"non-d1-opponent","neutral":false,"homeScore":110,"awayScore":79,"line":null,"ts":"2026-12-11T04:01:48.000Z"},
 {"date":"2026-12-10","home":"virginia-tech","away":"maryland-eastern-shore","neutral":false,"homeScore":83,"awayScore":51,"line":-35.0,"buy":4.0,"ts":"2026-12-11T02:01:33.000Z"},
-{"date":"2026-12-10","home":"vmi","away":"non-d1-opponent","neutral":false,"homeScore":89,"awayScore":46,"line":null,"ts":"2026-12-11T01:01:17.000Z"}
+{"date":"2026-12-10","home":"vmi","away":"non-d1-opponent","neutral":false,"homeScore":89,"awayScore":46,"line":null,"ts":"2026-12-11T01:01:17.000Z"},
+{"date":"2026-12-11","home":"utsa","away":"denver","neutral":false,"homeScore":73,"awayScore":81,"line":4.0,"ts":"2026-12-11T18:52:13.000Z"}
 ]
