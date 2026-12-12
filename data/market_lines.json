@@ -27885,6 +27885,40 @@
    }
   }
  },
+ "2026-12-11_army_columbia": {
+  "away": "army",
+  "date": "2026-12-11",
+  "home": "columbia",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -10.5,
+    "total": 139.5
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -10.5,
+    "total": 139.5
+   }
+  }
+ },
+ "2026-12-11_colorado-st_wyoming": {
+  "away": "wyoming",
+  "date": "2026-12-11",
+  "home": "colorado-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": 1.0,
+    "total": 147.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-11_denver_utsa": {
   "away": "denver",
   "date": "2026-12-11",
@@ -27898,6 +27932,193 @@
    "Draft Kings": {
     "open": -2.5,
     "spread": -1.5,
+    "total": 145.5
+   }
+  }
+ },
+ "2026-12-11_drake_north-carolina-central": {
+  "away": "north-carolina-central",
+  "date": "2026-12-11",
+  "home": "drake",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -17.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -18.5,
+    "spread": -17.5,
+    "total": 138.5
+   }
+  }
+ },
+ "2026-12-11_grand-canyon_memphis": {
+  "away": "grand-canyon",
+  "date": "2026-12-11",
+  "home": "memphis",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -2.0,
+    "total": 160.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 160.5
+   }
+  }
+ },
+ "2026-12-11_kansas-st_wichita-st": {
+  "away": "kansas-st",
+  "date": "2026-12-11",
+  "home": "wichita-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 154.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 155.5
+   }
+  }
+ },
+ "2026-12-11_lamar_oregon-st": {
+  "away": "lamar",
+  "date": "2026-12-11",
+  "home": "oregon-st",
+  "lines": {
+   "Bovada": {
+    "open": -12.5,
+    "spread": -15.5,
+    "total": 170.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -15.5,
+    "total": 168.5
+   }
+  }
+ },
+ "2026-12-11_montana-st_san-diego-st": {
+  "away": "montana-st",
+  "date": "2026-12-11",
+  "home": "san-diego-st",
+  "lines": {
+   "Bovada": {
+    "open": -14.0,
+    "spread": -13.5,
+    "total": 146.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 146.5
+   }
+  }
+ },
+ "2026-12-11_nc-state_unc-greensboro": {
+  "away": "unc-greensboro",
+  "date": "2026-12-11",
+  "home": "nc-state",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 148.5
+   }
+  }
+ },
+ "2026-12-11_northern-iowa_uc-irvine": {
+  "away": "northern-iowa",
+  "date": "2026-12-11",
+  "home": "uc-irvine",
+  "lines": {
+   "Bovada": {
+    "open": -12.0,
+    "spread": -11.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -11.5,
+    "total": 147.5
+   }
+  }
+ },
+ "2026-12-11_northern-kentucky_south-carolina-st": {
+  "away": "south-carolina-st",
+  "date": "2026-12-11",
+  "home": "northern-kentucky",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -9.0,
+    "total": 144.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -8.5,
+    "total": 144.5
+   }
+  }
+ },
+ "2026-12-11_prairie-view-a-m_san-diego": {
+  "away": "prairie-view-a-m",
+  "date": "2026-12-11",
+  "home": "san-diego",
+  "lines": {
+   "Bovada": {
+    "open": -18.5,
+    "spread": -18.5,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": null,
+    "spread": -18.5,
+    "total": 136.5
+   }
+  }
+ },
+ "2026-12-11_purdue_tennessee": {
+  "away": "tennessee",
+  "date": "2026-12-11",
+  "home": "purdue",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 3.5,
+    "total": 137.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 3.5,
+    "total": 137.5
+   }
+  }
+ },
+ "2026-12-11_tennessee-st_western-illinois": {
+  "away": "tennessee-st",
+  "date": "2026-12-11",
+  "home": "western-illinois",
+  "lines": {
+   "Bovada": {
+    "open": 11.5,
+    "spread": 11.0,
+    "total": 146.0
+   },
+   "Draft Kings": {
+    "open": 11.5,
+    "spread": 11.5,
     "total": 145.5
    }
   }
