@@ -364,19 +364,6 @@
   "ts": "2026-12-11T23:18:00.000Z"
  },
  {
-  "id": "2026-12-12_east-tennessee-st_jacksonville-st_jacksonville-st",
-  "gameId": "2026-12-12_east-tennessee-st_jacksonville-st",
-  "date": "2026-12-12",
-  "home": "Jacksonville St",
-  "away": "East Tennessee St",
-  "neutral": false,
-  "pick": "Jacksonville St",
-  "type": "spread",
-  "line": 1.5,
-  "modelLine": -0.5,
-  "ts": "2026-12-11T23:18:00.000Z"
- },
- {
   "id": "2026-12-12_kansas_uconn_kansas",
   "gameId": "2026-12-12_kansas_uconn",
   "date": "2026-12-12",
