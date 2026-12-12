@@ -427,5 +427,18 @@
   "line": 1.5,
   "modelLine": -0.5,
   "ts": "2026-12-11T23:18:00.000Z"
+ },
+ {
+  "id": "2026-12-13_north-texas_texas-st_texas-st",
+  "gameId": "2026-12-13_north-texas_texas-st",
+  "date": "2026-12-13",
+  "home": "Texas St",
+  "away": "North Texas",
+  "neutral": true,
+  "pick": "Texas St",
+  "type": "spread",
+  "line": -1.5,
+  "modelLine": -5.5,
+  "ts": "2026-12-12T23:48:00.000Z"
  }
 ]
