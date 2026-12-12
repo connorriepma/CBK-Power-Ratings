@@ -28351,6 +28351,23 @@
    }
   }
  },
+ "2026-12-12_davidson_usc-upstate": {
+  "away": "usc-upstate",
+  "date": "2026-12-12",
+  "home": "davidson",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 140.0
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-12_delaware-st_longwood": {
   "away": "longwood",
   "date": "2026-12-12",
@@ -28504,6 +28521,23 @@
    }
   }
  },
+ "2026-12-12_hampton_norfolk-st": {
+  "away": "norfolk-st",
+  "date": "2026-12-12",
+  "home": "hampton",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.0,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -5.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-12_high-point_miami-oh": {
   "away": "miami-oh",
   "date": "2026-12-12",
@@ -28572,6 +28606,23 @@
    }
   }
  },
+ "2026-12-12_indiana-st_oregon": {
+  "away": "indiana-st",
+  "date": "2026-12-12",
+  "home": "oregon",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -20.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -19.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-12_indiana_ucf": {
   "away": "ucf",
   "date": "2026-12-12",
@@ -28581,6 +28632,23 @@
     "open": -13.5,
     "spread": -14.5,
     "total": 157.5
+   }
+  }
+ },
+ "2026-12-12_kentucky_louisville": {
+  "away": "louisville",
+  "date": "2026-12-12",
+  "home": "kentucky",
+  "lines": {
+   "Bovada": {
+    "open": 2.0,
+    "spread": 3.5,
+    "total": 153.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 3.5,
+    "total": 153.5
    }
   }
  },
@@ -28649,6 +28717,23 @@
     "open": -30.5,
     "spread": -30.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-12_louisiana-tech_stephen-f-austin": {
+  "away": "stephen-f-austin",
+  "date": "2026-12-12",
+  "home": "louisiana-tech",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 141.5
    }
   }
  },
@@ -28783,6 +28868,23 @@
    }
   }
  },
+ "2026-12-12_south-carolina_youngstown-st": {
+  "away": "youngstown-st",
+  "date": "2026-12-12",
+  "home": "south-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -17.5,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -17.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-12_st-bonaventure_temple": {
   "away": "temple",
   "date": "2026-12-12",
@@ -28843,6 +28945,23 @@
     "open": 1.5,
     "spread": -1.5,
     "total": 130.5
+   }
+  }
+ },
+ "2026-12-12_unlv_washington-st": {
+  "away": "unlv",
+  "date": "2026-12-12",
+  "home": "washington-st",
+  "lines": {
+   "Bovada": {
+    "open": 5.5,
+    "spread": 5.0,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": 5.5,
+    "spread": 5.5,
+    "total": 155.5
    }
   }
  },
