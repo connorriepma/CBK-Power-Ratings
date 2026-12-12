@@ -250,3 +250,41 @@ class RealData(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LeagueGameExemption(unittest.TestCase):
+    """Games between two teams of an exempt conference skip the blowout credit cut; nothing else changes."""
+
+    START = {"a": 100.0, "b": 70.0}
+    HCA = {"a": 3.0, "b": 3.0}
+    CFG = cbk.Config.from_dict(
+        {
+            "kTiers": [{"upTo": None, "k": 0.05}],
+            "mismatchSpread": 25,
+            "missCap": {"normal": 30, "mismatch": 25},
+            "blowoutCredit": {"fullUpTo": 10, "floorAt": 20, "floor": 0.1, "exemptSameConference": ["Big Ten"]},
+        }
+    )
+    G = [game("2026-12-12", "a", "b", 115, 63)]  # a wins by 52 against a line of about 33
+
+    def gain(self, conf):
+        ratings, _ = cbk.replay(dict(self.START), self.HCA, self.G, self.CFG, {}, conf)
+        return ratings["a"] - self.START["a"]
+
+    def test_same_exempt_conference_gets_full_credit(self):
+        full = self.gain({"a": "Big Ten", "b": "Big Ten"})
+        cut = self.gain({"a": "Big Ten", "b": "MAC"})
+        self.assertAlmostEqual(full, 0.05 * 19.0, places=6)  # miss capped at 25 (mismatch): 52 - 33 = 19
+        self.assertAlmostEqual(cut, full * 0.1, places=6)
+
+    def test_other_conference_and_no_map_keep_the_cut(self):
+        cut = self.gain({"a": "MAC", "b": "MAC"})
+        self.assertAlmostEqual(cut, 0.05 * 19.0 * 0.1, places=6)
+        none, _ = cbk.replay(dict(self.START), self.HCA, self.G, self.CFG, {})
+        self.assertAlmostEqual(none["a"] - 100.0, cut, places=6)
+
+    def test_underperforming_is_unchanged(self):
+        loss = [game("2026-12-12", "a", "b", 60, 70)]
+        r1, _ = cbk.replay(dict(self.START), self.HCA, loss, self.CFG, {}, {"a": "Big Ten", "b": "Big Ten"})
+        r2, _ = cbk.replay(dict(self.START), self.HCA, loss, self.CFG, {}, {"a": "MAC", "b": "MAC"})
+        self.assertAlmostEqual(r1["a"], r2["a"], places=9)

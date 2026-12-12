@@ -71,6 +71,8 @@ window.CBK = (function () {
       missCap: { normal: raw.missCap.normal, mismatch: raw.missCap.mismatch },
       // Optional. Absent means no dampening.
       blowoutCredit: raw.blowoutCredit ? { fullUpTo: raw.blowoutCredit.fullUpTo, floorAt: raw.blowoutCredit.floorAt, floor: raw.blowoutCredit.floor } : null,
+      // Conferences whose games against each other skip the blowout credit cut. Absent means no exemption.
+      blowoutExempt: (raw.blowoutCredit && raw.blowoutCredit.exemptSameConference) || [],
       // Optional automatic buy-game line adjustment. Absent means hand-entered entries only.
       buyAdjust: raw.buyAdjust ? raw.buyAdjust : null,
       // Optional dated hand adjustments (injuries, returns): applied before any game on or after the date.
@@ -122,7 +124,7 @@ window.CBK = (function () {
     return mods;
   }
 
-  function replay(start, hca, rows, cfg, log, mods) {
+  function replay(start, hca, rows, cfg, log, mods, conf) {
     var r = Object.assign({}, start), played = {};
     Object.keys(start).forEach(function (k) { played[k] = 0; });
     var ordered = rows.slice().sort(function (a, b) {
@@ -149,7 +151,8 @@ window.CBK = (function () {
       var cap = Math.abs(pred) >= cfg.mismatchSpread ? cfg.missCap.mismatch : cfg.missCap.normal;
       var miss = Math.max(-cap, Math.min(cap, (g.homeScore - g.awayScore) - pred));
       // A favorite that beats the line in a big mismatch gets only part of the credit. Underperforming is never reduced.
-      var credit = (pred >= 0 ? miss > 0 : miss < 0) ? blowoutCredit(pred, cfg) : 1;
+      var leagueGame = !!conf && conf[g.home] === conf[g.away] && cfg.blowoutExempt.indexOf(conf[g.home]) >= 0;
+      var credit = (pred >= 0 ? miss > 0 : miss < 0) && !leagueGame ? blowoutCredit(pred, cfg) : 1;
       var used = miss * credit;
       var kh = kFor(played[g.home], cfg), ka = kFor(played[g.away], cfg);
       r[g.home] += kh * used;
@@ -208,9 +211,9 @@ window.CBK = (function () {
   function build(teamList, cfgRaw, schedule, tbdGames, resultRows, buyRaw) {
     var cfg = parseConfig(cfgRaw);
     var buy = parseBuyGames(buyRaw);
-    var byName = {}, byKey = {}, start = {}, hca = {};
+    var byName = {}, byKey = {}, start = {}, hca = {}, confOf = {};
     teamList.forEach(function (t) {
-      byName[t.team] = t; byKey[t.key] = t;
+      byName[t.team] = t; byKey[t.key] = t; confOf[t.key] = t.conference;
       start[t.key] = t.preseason_rating; hca[t.key] = t.home_court;
     });
 
@@ -273,7 +276,7 @@ window.CBK = (function () {
         } else delete g.buyAtEntry;
       });
       var log = [];
-      var out = replay(start, hca, rows, cfg, log, mods);
+      var out = replay(start, hca, rows, cfg, log, mods, confOf);
       model.current = out.current;
       refreshUpper(out.current);
       model.played = out.played;

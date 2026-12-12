@@ -21,7 +21,8 @@
  "blowoutCredit": {
   "fullUpTo": 10,
   "floorAt": 20,
-  "floor": 0.1
+  "floor": 0.1,
+  "exemptSameConference": ["ACC", "Big 12", "Big Ten", "SEC", "Big East", "Pac-12"]
  },
  "buyAdjust": {
   "rampFrom": 14,

@@ -169,8 +169,8 @@ def classify(games, names: Names, schedule, results, now_iso, postponed=None, ad
     cfg = cbk.Config.from_dict(cbk.load_json("rating_config.json"))
     mods = cbk.build_game_mods(schedule, teams)
     buy = cbk.load_buy_games()
-    ratings, _ = cbk.replay(start, hc, results, cfg, mods)
     conf = {t["key"]: t.get("conference") for t in teams}
+    ratings, _ = cbk.replay(start, hc, results, cfg, mods, conf)
     auto = (conf, cbk.upper_teams(ratings, conf, cfg.buy_adjust), cfg.buy_adjust)
 
     sched_by_date: dict[str, list[dict]] = {}

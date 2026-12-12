@@ -54,6 +54,9 @@ class Config:
     miss_cap_mismatch: float
     # (full_up_to, floor_at, floor) or None. See blowout_credit.
     blowout_credit: tuple[float, float, float] | None = None
+    # Conferences whose games against each other skip the blowout credit cut (a big win in a league game is real
+    # information, not a bench-clearing mismatch). Empty means no exemption.
+    blowout_exempt: frozenset = frozenset()
     # Automatic buy-game line adjustment, or None. See auto_buy.
     buy_adjust: "BuyAdjust | None" = None
     # Dated hand adjustments to a current rating: (date, team key, points). Applied before any game on or after
@@ -75,6 +78,7 @@ class Config:
             blowout_credit=(
                 (float(bc["fullUpTo"]), float(bc["floorAt"]), float(bc["floor"])) if bc else None
             ),
+            blowout_exempt=frozenset((bc or {}).get("exemptSameConference", [])),
             buy_adjust=BuyAdjust.from_dict(raw["buyAdjust"]) if raw.get("buyAdjust") else None,
             adjustments=tuple(
                 sorted((a["date"], a["team"], float(a["points"])) for a in raw.get("adjustments", []))
@@ -238,6 +242,7 @@ def replay(
     results: list[dict],
     cfg: Config,
     game_mods: dict | None = None,
+    conf: dict | None = None,
 ) -> tuple[dict[str, float], dict[str, int]]:
     """Replay results onto preseason ratings.
 
@@ -248,6 +253,7 @@ def replay(
             home and away are team keys.
         cfg: rating-update settings.
         game_mods: optional modified home courts from build_game_mods.
+        conf: optional team key -> conference. Needed only for the blowout-credit exemption in cfg.blowout_exempt.
 
     Returns:
         (current ratings, rated games played) keyed by team key. Games where
@@ -281,7 +287,8 @@ def replay(
         # A favorite that beats the line in a big mismatch gets only part of the credit.
         # Underperforming is never reduced.
         beat_line = miss > 0 if margin >= 0 else miss < 0
-        miss *= blowout_credit(margin, cfg) if beat_line else 1.0
+        league_game = bool(conf) and conf.get(home) == conf.get(away) and conf.get(home) in cfg.blowout_exempt
+        miss *= blowout_credit(margin, cfg) if beat_line and not league_game else 1.0
 
         k_home = k_for(played[home], cfg)
         k_away = k_for(played[away], cfg)
@@ -312,7 +319,8 @@ def build_current_ratings(results: list[dict] | None = None) -> list[dict]:
     start = {t["key"]: t["preseason_rating"] for t in teams}
     home_court = {t["key"]: t["home_court"] for t in teams}
     game_mods = build_game_mods(load_json("schedule.json"), teams)
-    current, played = replay(start, home_court, results, cfg, game_mods)
+    conf = {t["key"]: t["conference"] for t in teams}
+    current, played = replay(start, home_court, results, cfg, game_mods, conf)
 
     rows = []
     for t in teams:
