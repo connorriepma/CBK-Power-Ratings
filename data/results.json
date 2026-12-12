@@ -2160,6 +2160,9 @@
 {"date":"2026-12-12","home":"florida","away":"georgia-tech","neutral":true,"homeScore":92,"awayScore":77,"line":-17.5,"ts":"2026-12-12T19:29:02.000Z"},
 {"date":"2026-12-12","home":"georgetown","away":"north-carolina","neutral":false,"homeScore":71,"awayScore":79,"line":-2.0,"ts":"2026-12-12T19:14:01.000Z"},
 {"date":"2026-12-12","home":"indiana","away":"ucf","neutral":false,"homeScore":82,"awayScore":80,"line":-10.0,"ts":"2026-12-12T19:14:01.000Z"},
+{"date":"2026-12-12","home":"new-hampshire","away":"dartmouth","neutral":false,"homeScore":75,"awayScore":87,"line":-1.5,"ts":"2026-12-12T19:59:06.000Z"},
+{"date":"2026-12-12","home":"tarleton-st","away":"missouri-st","neutral":false,"homeScore":66,"awayScore":58,"line":-6.0,"ts":"2026-12-12T19:59:06.000Z"},
+{"date":"2026-12-12","home":"wagner","away":"umbc","neutral":false,"homeScore":62,"awayScore":51,"line":1.0,"ts":"2026-12-12T19:59:06.000Z"},
 {"date":"2026-12-12","home":"wisconsin","away":"villanova","neutral":true,"homeScore":52,"awayScore":60,"line":4.0,"ts":"2026-12-12T19:14:01.000Z"},
 {"date":"2026-12-12","home":"wofford","away":"non-d1-opponent","neutral":false,"homeScore":128,"awayScore":41,"line":null,"ts":"2026-12-12T19:44:04.000Z"}
 ]
