@@ -2158,6 +2158,7 @@
 {"date":"2026-12-11","home":"wichita-st","away":"kansas-st","neutral":true,"homeScore":69,"awayScore":75,"line":-9.5,"ts":"2026-12-12T03:40:21.000Z"},
 {"date":"2026-12-12","home":"boston-college","away":"george-washington","neutral":false,"homeScore":74,"awayScore":77,"line":-1.5,"ts":"2026-12-12T19:29:02.000Z"},
 {"date":"2026-12-12","home":"florida","away":"georgia-tech","neutral":true,"homeScore":92,"awayScore":77,"line":-17.5,"ts":"2026-12-12T19:29:02.000Z"},
+{"date":"2026-12-12","home":"gardner-webb","away":"campbell","neutral":false,"homeScore":71,"awayScore":75,"line":9.0,"ts":"2026-12-12T20:29:11.000Z"},
 {"date":"2026-12-12","home":"george-mason","away":"old-dominion","neutral":false,"homeScore":79,"awayScore":70,"line":-9.0,"ts":"2026-12-12T20:14:08.000Z"},
 {"date":"2026-12-12","home":"georgetown","away":"north-carolina","neutral":false,"homeScore":71,"awayScore":79,"line":-2.0,"ts":"2026-12-12T19:14:01.000Z"},
 {"date":"2026-12-12","home":"high-point","away":"miami-oh","neutral":true,"homeScore":92,"awayScore":69,"line":-6.5,"ts":"2026-12-12T20:14:08.000Z"},
