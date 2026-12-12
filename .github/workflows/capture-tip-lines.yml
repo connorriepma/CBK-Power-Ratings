@@ -1,0 +1,46 @@
+name: Capture tip-off lines
+
+# Saves the line a game had at tip off to data/tip_lines.json, so closing line value (CLV) shows before the final score is in.
+# It is provisional: when "Ingest market lines" saves the real closing line, that one wins and the tip entry is dropped.
+#   * Runs every 15 minutes, but makes NO API call unless a game tips within the next 35 minutes (or just tipped).
+#   * Games tipping within 35 minutes are re-saved each run, so the last look before tip off is what stays.
+# One API call per run that does look. Only data/tip_lines.json is touched. It does not change any rating or line on the site.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capture-tip-lines
+  cancel-in-progress: false
+
+jobs:
+  tip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Capture lines
+        run: |
+          set -o pipefail
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            python3 src/ingest_lines.py --tip --write | tee -a "$GITHUB_STEP_SUMMARY"
+            if [ -z "$(git status --porcelain data/tip_lines.json)" ]; then exit 0; fi
+            git add data/tip_lines.json
+            git commit -m "Save tip-off lines"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push was rejected (someone saved at the same time). Starting over from the latest main."
+            git fetch origin main
+            git reset --hard origin/main
+          done
+          echo "Could not save after 3 tries" >&2
+          exit 1

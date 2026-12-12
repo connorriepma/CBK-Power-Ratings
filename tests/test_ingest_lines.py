@@ -58,6 +58,41 @@ class Lines(unittest.TestCase):
         self.assertNotIn("WARNING", il.sanity(ok, RES))
 
 
+class TipLines(unittest.TestCase):
+    NOW = il.parse_time("2026-12-12T20:00:00Z")
+
+    def entry(self, start, spread=-3.5):
+        return {"date": "2026-12-12", "home": "duke", "away": "vermont", "lines": {"Draft Kings": {"spread": spread, "open": -3.0, "total": None}}, "start": start}
+
+    def test_pre_tip_in_window_is_saved_and_refreshed(self):
+        tip, n = il.tip_update({"g": self.entry("2026-12-12T20:20:00Z")}, {}, self.NOW)
+        self.assertEqual((n, tip["g"]["phase"]), (1, "pre"))
+        tip2, n2 = il.tip_update({"g": self.entry("2026-12-12T20:20:00Z", -4.0)}, tip, il.parse_time("2026-12-12T20:10:00Z"))
+        self.assertEqual(tip2["g"]["lines"]["Draft Kings"]["spread"], -4.0)
+
+    def test_far_from_tip_is_not_saved(self):
+        tip, n = il.tip_update({"g": self.entry("2026-12-12T23:00:00Z")}, {}, self.NOW)
+        self.assertEqual((n, tip), (0, {}))
+
+    def test_after_tip_keeps_the_pre_look(self):
+        tip, _ = il.tip_update({"g": self.entry("2026-12-12T20:20:00Z", -4.0)}, {}, self.NOW)
+        later, n = il.tip_update({"g": self.entry("2026-12-12T20:20:00Z", -9.0)}, tip, il.parse_time("2026-12-12T20:40:00Z"))
+        self.assertEqual((n, later["g"]["lines"]["Draft Kings"]["spread"], later["g"]["phase"]), (0, -4.0, "pre"))
+
+    def test_after_tip_with_no_look_saves_once_as_post(self):
+        tip, n = il.tip_update({"g": self.entry("2026-12-12T19:50:00Z")}, {}, self.NOW)
+        self.assertEqual((n, tip["g"]["phase"]), (1, "post"))
+        again, n2 = il.tip_update({"g": self.entry("2026-12-12T19:50:00Z", -9.0)}, tip, il.parse_time("2026-12-12T20:10:00Z"))
+        self.assertEqual((n2, again["g"]["lines"]["Draft Kings"]["spread"]), (0, -3.5))
+
+    def test_games_near_tip_gate(self):
+        times = {"a": "2026-12-12T20:20:00.000Z", "b": "2026-12-13T02:00:00.000Z"}
+        self.assertTrue(il.games_near_tip(times, self.NOW))
+        self.assertFalse(il.games_near_tip({"b": "2026-12-13T02:00:00.000Z"}, self.NOW))
+        self.assertTrue(il.games_near_tip({"c": "2026-12-12T19:45:00.000Z"}, self.NOW))
+        self.assertFalse(il.games_near_tip({"c": "2026-12-12T19:20:00.000Z"}, self.NOW))
+
+
 if __name__ == "__main__":
     unittest.main()
 

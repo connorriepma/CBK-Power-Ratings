@@ -14,6 +14,7 @@
     push: ['pl-b-push', '=', 'Push'], pending: ['pl-b-pend', '○', 'Pending']
   };
 
+  var tipLines = {};   // data/tip_lines.json: provisional line at tip off, used until the real closing line is saved
   var closes = {};   // data/market_lines.json: the saved closing line for each finished game
   var model, raw = [], rows = [], gamesById = {}, byDate = {}, dates = [];
   var coll = Store.collection('leans.json'), editMode = false, owner, form, addBtn, editingId = null;
@@ -83,7 +84,8 @@
     return x === 0 ? 0 : x;
   }
   // Closing line: only saved once the game is final.
-  function closeOf(p) { var ln = dkLine(p, closes[p.gameId]); return ln ? sideOf(p, ln.spread) : null; }
+  function closeOf(p) { var ln = dkLine(p, closes[p.gameId] || tipLines[p.gameId]); return ln ? sideOf(p, ln.spread) : null; }
+  function atTipOnly(p) { return !closes[p.gameId] && !!tipLines[p.gameId]; }
   function clvOf(p) { var c = closeOf(p); return c === null ? null : M.clv(p.line, c); }
   // Average of the vs-spread margin (the pick's margin plus the line you took) across graded leans.
   function coverBox(list) {
@@ -119,7 +121,7 @@
 
   function clvCell(p) {
     var v = clvOf(p);
-    return v === null ? '<span class="pl-none">&mdash;</span>' : '<span class="pl-num ' + tone(v) + '">' + signed(v) + '</span><small>closed ' + M.fmtLine(closeOf(p)) + '</small>';
+    return v === null ? '<span class="pl-none">&mdash;</span>' : '<span class="pl-num ' + tone(v) + '">' + signed(v) + '</span><small>' + (atTipOnly(p) ? 'at tip ' : 'closed ') + M.fmtLine(closeOf(p)) + '</small>';
   }
 
   // How much the lean won or lost by against the line you took: the pick's margin plus the line. Empty until there is a final score.
@@ -160,7 +162,7 @@
       ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
         'Entered is when you first saved the lean, in your local time; editing a lean does not change it. ' +
         'Edge (spread leans only) is your line minus the model’s line from the same side, saved when the lean was entered: positive means you got a better number than the model. ' +
-        'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It fills in once the game is final and the closing line is saved.'
+        'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It shows the line at tip off as soon as a game starts, then the final closing line once it is saved.'
       : '';
     if (!list.length) {
       var filteredOut = rows.length > 0;
@@ -317,7 +319,7 @@
     setRaw(Array.isArray(data) ? data : []);
   }
 
-  Promise.all([C.load(), C.getJSON('data/leans.json'), C.getJSON('data/market_lines.json').catch(function () { return {}; })]).then(function (d) { closes = d[2] || {}; init(d[0], d[1]); }).catch(function (err) {
+  Promise.all([C.load(), C.getJSON('data/leans.json'), C.getJSON('data/market_lines.json').catch(function () { return {}; }), C.getJSON('data/tip_lines.json').catch(function () { return {}; })]).then(function (d) { closes = d[2] || {}; tipLines = d[3] || {}; init(d[0], d[1]); }).catch(function (err) {
     console.error(err);
     $('load-error').hidden = false;
   });

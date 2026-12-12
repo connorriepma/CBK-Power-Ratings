@@ -11,6 +11,10 @@ Rules, all enforced in code:
   * Spread convention is the site's: negative means the HOME team is favored (a line of -7.5 is home by 7.5).
     The report checks that sign against the model's own line on the same games and warns loudly if it looks flipped.
 
+  * --tip saves the line a game had when it TIPPED OFF, before any score exists, to data/tip_lines.json. It is provisional:
+    once the normal run saves the real closing line to market_lines.json, that one wins and the tip entry is dropped.
+    Games tipping within the next 35 minutes are re-saved on every run (the last pre-tip look wins); a game that has already tipped
+    and has no pre-tip look is saved once, marked phase "post". It makes no API call unless a game tips within that window.
   * --upcoming is the other mode: it saves the CURRENT line for games not yet played to data/upcoming_lines.json
     (replaced on every run, never used to grade anything). The Plays tab uses it for Suggested plays.
 
@@ -40,6 +44,7 @@ import ingest_scores as ing  # noqa: E402
 API = "https://api.collegebasketballdata.com/lines"
 FILE = "market_lines.json"
 UPCOMING = "upcoming_lines.json"
+TIP = "tip_lines.json"
 PREFERRED = ("Caesars", "Consensus", "consensus")
 
 
@@ -70,7 +75,7 @@ def provider_lines(game: dict) -> dict:
     return out
 
 
-def match(games, names, schedule, results, existing, upcoming=False):
+def match(games, names, schedule, results, existing, upcoming=False, with_start=False):
     """-> (new entries keyed by result id, report rows).
 
     Normal mode saves only games that already have a result. upcoming=True is the reverse: only games with NO result yet.
@@ -125,8 +130,48 @@ def match(games, names, schedule, results, existing, upcoming=False):
             # The schedule has the teams the other way round from the API: flip the sign so it stays home-based.
             lines = {p: {k: (-v if k in ("spread", "open") and v is not None else v) for k, v in d.items()} for p, d in lines.items()}
         new[rid] = {"date": r["date"], "home": r["home"], "away": r["away"], "lines": lines}
+        if with_start:
+            new[rid]["start"] = g.get("startDate")
         row.update(status="NEW", note=", ".join(sorted(lines)))
     return new, rows
+
+
+def parse_time(x):
+    try:
+        return datetime.fromisoformat(str(x).replace("Z", "+00:00")).astimezone(timezone.utc)
+    except (ValueError, TypeError):
+        return None
+
+
+def games_near_tip(times: dict, now, before_min: int = 35, after_min: int = 20) -> bool:
+    """True when some game in data/game_times.json tips within [now - after_min, now + before_min]."""
+    for v in times.values():
+        t = parse_time(v)
+        if t is not None and now - timedelta(minutes=after_min) <= t <= now + timedelta(minutes=before_min):
+            return True
+    return False
+
+
+def tip_update(new: dict, tip: dict, now, before_min: int = 35):
+    """Merge fresh lines (rid -> entry with "start") into the saved tip lines. -> (merged, number changed).
+
+    Before tip, inside the window: save (re-save) the line as phase "pre". After tip: save once as phase "post" if there is no entry.
+    A "pre" entry is never replaced after tip, so the last look before tip off is what stays.
+    """
+    out, changed = dict(tip), 0
+    for rid, e in new.items():
+        start = parse_time(e.get("start"))
+        if start is None:
+            continue
+        stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        if now < start:
+            if start - now <= timedelta(minutes=before_min):
+                out[rid] = {**e, "phase": "pre", "savedAt": stamp}
+                changed += 1
+        elif rid not in out:
+            out[rid] = {**e, "phase": "post", "savedAt": stamp}
+            changed += 1
+    return out, changed
 
 
 def sanity(new: dict, results: list[dict]) -> str:
@@ -156,11 +201,47 @@ def sanity(new: dict, results: list[dict]) -> str:
     return msg
 
 
+def run_tip(key, names, schedule, results, existing, write) -> int:
+    now = datetime.now(timezone.utc)
+    times_path = cbk.DATA_DIR / "game_times.json"
+    try:
+        times = json.loads(times_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        times = None
+    if times is not None and not games_near_tip(times, now):
+        print("No game tips within the next 35 minutes (or just tipped). No API call made.")
+        return 0
+    games = fetch_lines(key, 0, 1)
+    new, rows = match(games, names, schedule, results, {}, upcoming=True, with_start=True)
+    path = cbk.DATA_DIR / TIP
+    tip = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    cutoff = (now - timedelta(days=4)).strftime("%Y-%m-%d")
+    tip = {k: v for k, v in tip.items() if k not in existing and v.get("date", "") >= cutoff}   # the real close wins; old ones go
+    merged, changed = tip_update(new, tip, now)
+    out = [f"## Tip-off lines ({'WRITE' if write else 'dry run'})", "",
+           f"API games: {len(games)}. Saved or refreshed: {changed}. Entries now: {len(merged)}."]
+    for rid, e in sorted(merged.items()):
+        st = parse_time(e.get("start"))
+        sv = parse_time(e.get("savedAt"))
+        gap = f"{(st - sv).total_seconds() / 60:.0f} min before tip" if st and sv and sv <= st else (f"{(sv - st).total_seconds() / 60:.0f} min AFTER tip" if st and sv else "")
+        out.append(f'- {rid}: {e.get("phase")} {gap}')
+    text = "\n".join(out)
+    print(text)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        Path(summary).write_text(text + "\n", encoding="utf-8")
+    if write and (changed or merged != tip):
+        path.write_text(json.dumps(merged, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
+        print(f"Saved {len(merged)} tip-off entries.")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--upcoming", action="store_true", help=f"save current lines for games not yet played to data/{UPCOMING}")
     ap.add_argument("--ahead", type=int, default=7, help="with --upcoming: how many days ahead to look")
+    ap.add_argument("--tip", action="store_true", help=f"save the line at tip off for games with no result yet to data/{TIP}")
     ap.add_argument("--write", action="store_true", help=f"save NEW lines to data/{FILE} (off by default)")
     args = ap.parse_args()
     key = os.environ.get("CBBD_API_KEY")
@@ -172,6 +253,8 @@ def main() -> int:
     path = cbk.DATA_DIR / FILE
     existing = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
+    if args.tip:
+        return run_tip(key, names, schedule, results, existing, args.write)
     if args.upcoming:
         games = fetch_lines(key, 0, args.ahead)
         new, rows = match(games, names, schedule, results, {}, upcoming=True)
