@@ -3,6 +3,8 @@ name: Ingest market lines
 # Saves the market closing line for each finished game to data/market_lines.json (see src/ingest_lines.py).
 #   * First run: use "Run workflow" with days = 30 and save = false to look, then again with save = true to backfill.
 #   * Scheduled runs (every morning, Pacific) SAVE the last 3 days. Lines already saved are never changed.
+#   * Also runs right after each "Ingest scores" run that saved new results (so a finished game gets its closing line within
+#     minutes). Those runs make no API call unless data/results.json changed in the last 30 minutes.
 # One API call per run. Only data/market_lines.json is touched. It does not change any rating or line on the site.
 on:
   workflow_dispatch:
@@ -15,6 +17,9 @@ on:
         default: "false"
   schedule:
     - cron: "40 14 * * *"      # 6:40 am Pacific (7:40 am in daylight time)
+  workflow_run:
+    workflows: ["Ingest scores"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -30,14 +35,22 @@ jobs:
     env:
       CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
       DAYS: ${{ github.event.inputs.days || '3' }}
-      SAVE: ${{ github.event_name == 'schedule' || github.event.inputs.save == 'true' }}
+      SAVE: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_run' || github.event.inputs.save == 'true' }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 30
       - name: Pull lines
         run: |
           set -o pipefail
+          if [ "${{ github.event_name }}" = "workflow_run" ]; then
+            # Only act when the score run just saved new results; otherwise make no API call.
+            if [ -z "$(git log --since='30 minutes ago' --pretty=%H -- data/results.json)" ]; then
+              echo "No new results in the last 30 minutes. No API call made." | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           if [ "$SAVE" = "true" ]; then FLAG="--write"; else FLAG=""; fi
