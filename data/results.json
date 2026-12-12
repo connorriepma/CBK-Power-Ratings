@@ -2148,5 +2148,6 @@
 {"date":"2026-12-11","home":"northern-kentucky","away":"south-carolina-st","neutral":false,"homeScore":82,"awayScore":76,"line":-11.5,"ts":"2026-12-12T02:25:15.000Z"},
 {"date":"2026-12-11","home":"purdue","away":"tennessee","neutral":false,"homeScore":90,"awayScore":63,"line":2.0,"ts":"2026-12-12T03:10:18.000Z"},
 {"date":"2026-12-11","home":"utsa","away":"denver","neutral":false,"homeScore":73,"awayScore":81,"line":4.0,"ts":"2026-12-11T18:52:13.000Z"},
-{"date":"2026-12-11","home":"western-illinois","away":"tennessee-st","neutral":false,"homeScore":56,"awayScore":70,"line":8.0,"ts":"2026-12-12T02:10:13.000Z"}
+{"date":"2026-12-11","home":"western-illinois","away":"tennessee-st","neutral":false,"homeScore":56,"awayScore":70,"line":8.0,"ts":"2026-12-12T02:10:13.000Z"},
+{"date":"2026-12-11","home":"wichita-st","away":"kansas-st","neutral":true,"homeScore":69,"awayScore":75,"line":-9.5,"ts":"2026-12-12T03:40:21.000Z"}
 ]
