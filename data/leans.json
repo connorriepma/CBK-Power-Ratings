@@ -440,5 +440,31 @@
   "line": -1.5,
   "modelLine": -5.5,
   "ts": "2026-12-12T23:48:00.000Z"
+ },
+ {
+  "id": "2026-12-14_northern-colorado_stanford_northern-colorado",
+  "gameId": "2026-12-14_northern-colorado_stanford",
+  "date": "2026-12-14",
+  "home": "Stanford",
+  "away": "Northern Colorado",
+  "neutral": false,
+  "pick": "Northern Colorado",
+  "type": "spread",
+  "line": 22.5,
+  "modelLine": 15,
+  "ts": "2026-12-13T22:47:00.000Z"
+ },
+ {
+  "id": "2026-12-14_arizona-st_oregon-st_oregon-st",
+  "gameId": "2026-12-14_arizona-st_oregon-st",
+  "date": "2026-12-14",
+  "home": "Oregon St",
+  "away": "Arizona St",
+  "neutral": false,
+  "pick": "Oregon St",
+  "type": "spread",
+  "line": 1.5,
+  "modelLine": -1,
+  "ts": "2026-12-13T22:47:00.000Z"
  }
 ]
