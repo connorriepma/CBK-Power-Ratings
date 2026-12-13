@@ -211,7 +211,7 @@ def run_tip(key, names, schedule, results, existing, write, force=False) -> int:
     if not force and times is not None and not games_near_tip(times, now):
         print("No game tips within the next 35 minutes (or just tipped). No API call made.")
         return 0
-    games = fetch_lines(key, 0, 1)
+    games = fetch_lines(key, 1, 1)   # from yesterday on, so a game that already tipped is still in the answer
     new, rows = match(games, names, schedule, results, {}, upcoming=True, with_start=True)
     path = cbk.DATA_DIR / TIP
     tip = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
