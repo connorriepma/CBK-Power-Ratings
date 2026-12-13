@@ -2265,6 +2265,8 @@
 {"date":"2026-12-13","home":"cleveland-st","away":"non-d1-opponent","neutral":false,"homeScore":89,"awayScore":56,"line":null,"ts":"2026-12-13T21:13:33.000Z"},
 {"date":"2026-12-13","home":"coastal-carolina","away":"non-d1-opponent","neutral":false,"homeScore":91,"awayScore":49,"line":null,"ts":"2026-12-13T21:58:47.000Z"},
 {"date":"2026-12-13","home":"detroit-mercy","away":"non-d1-opponent","neutral":false,"homeScore":90,"awayScore":66,"line":null,"ts":"2026-12-13T22:59:18.000Z"},
+{"date":"2026-12-13","home":"eastern-kentucky","away":"lipscomb","neutral":false,"homeScore":105,"awayScore":103,"line":-1.0,"ot":2,"ts":"2026-12-13T23:44:45.000Z"},
+{"date":"2026-12-13","home":"fairfield","away":"le-moyne","neutral":false,"homeScore":75,"awayScore":63,"line":-9.0,"ts":"2026-12-13T23:44:45.000Z"},
 {"date":"2026-12-13","home":"florida-gulf-coast","away":"alcorn-st","neutral":false,"homeScore":87,"awayScore":76,"line":-13.5,"ts":"2026-12-13T19:27:34.000Z"},
 {"date":"2026-12-13","home":"georgia","away":"alabama-a-m","neutral":false,"homeScore":92,"awayScore":56,"line":-24.5,"buy":4,"ts":"2026-12-13T21:13:33.000Z"},
 {"date":"2026-12-13","home":"grambling-st","away":"lsu-new-orleans","neutral":false,"homeScore":81,"awayScore":80,"line":-3.5,"ot":1,"ts":"2026-12-13T22:13:59.000Z"},
