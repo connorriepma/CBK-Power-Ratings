@@ -2208,6 +2208,7 @@
 {"date":"2026-12-12","home":"michigan-st","away":"merrimack","neutral":false,"homeScore":83,"awayScore":55,"line":-28.5,"buy":4.0,"ts":"2026-12-12T20:59:13.000Z"},
 {"date":"2026-12-12","home":"michigan","away":"northwestern","neutral":false,"homeScore":90,"awayScore":74,"line":-12.5,"ts":"2026-12-12T23:39:24.000Z"},
 {"date":"2026-12-12","home":"milwaukee","away":"illinois-chicago","neutral":false,"homeScore":68,"awayScore":74,"line":5.0,"ts":"2026-12-12T21:59:20.000Z"},
+{"date":"2026-12-12","home":"murray-st","away":"santa-clara","neutral":true,"homeScore":83,"awayScore":65,"line":-1.0,"ts":"2026-12-13T07:30:06.000Z"},
 {"date":"2026-12-12","home":"nebraska","away":"missouri","neutral":true,"homeScore":83,"awayScore":75,"line":-5.5,"ot":1,"ts":"2026-12-13T02:39:47.000Z"},
 {"date":"2026-12-12","home":"nevada","away":"sam-houston-st","neutral":false,"homeScore":79,"awayScore":64,"line":-9.5,"ts":"2026-12-13T05:10:04.000Z"},
 {"date":"2026-12-12","home":"new-hampshire","away":"dartmouth","neutral":false,"homeScore":75,"awayScore":87,"line":-1.5,"ts":"2026-12-12T19:59:06.000Z"},
