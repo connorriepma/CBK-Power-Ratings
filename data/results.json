@@ -2258,6 +2258,9 @@
 {"date":"2026-12-12","home":"wisconsin","away":"villanova","neutral":true,"homeScore":52,"awayScore":60,"line":4.0,"ts":"2026-12-12T19:14:01.000Z"},
 {"date":"2026-12-12","home":"wofford","away":"non-d1-opponent","neutral":false,"homeScore":128,"awayScore":41,"line":null,"ts":"2026-12-12T19:44:04.000Z"},
 {"date":"2026-12-12","home":"xavier","away":"fiu","neutral":false,"homeScore":92,"awayScore":73,"line":-16.5,"buy":0.9,"ts":"2026-12-13T01:09:36.000Z"},
+{"date":"2026-12-13","home":"appalachian-st","away":"east-carolina","neutral":false,"homeScore":89,"awayScore":62,"line":-6.5,"ts":"2026-12-13T20:13:04.000Z"},
 {"date":"2026-12-13","home":"florida-gulf-coast","away":"alcorn-st","neutral":false,"homeScore":87,"awayScore":76,"line":-13.5,"ts":"2026-12-13T19:27:34.000Z"},
-{"date":"2026-12-13","home":"virginia","away":"western-carolina","neutral":false,"homeScore":92,"awayScore":54,"line":-28.5,"buy":4.0,"ts":"2026-12-13T19:27:34.000Z"}
+{"date":"2026-12-13","home":"virginia-tech","away":"radford","neutral":false,"homeScore":86,"awayScore":48,"line":-20.0,"buy":2.35,"ts":"2026-12-13T20:13:04.000Z"},
+{"date":"2026-12-13","home":"virginia","away":"western-carolina","neutral":false,"homeScore":92,"awayScore":54,"line":-28.5,"buy":4.0,"ts":"2026-12-13T19:27:34.000Z"},
+{"date":"2026-12-13","home":"west-florida","away":"navy","neutral":false,"homeScore":73,"awayScore":76,"line":-1.5,"ts":"2026-12-13T20:13:04.000Z"}
 ]
