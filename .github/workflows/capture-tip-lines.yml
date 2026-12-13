@@ -7,6 +7,13 @@ name: Capture tip-off lines
 # One API call per run that does look. Only data/tip_lines.json is touched. It does not change any rating or line on the site.
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: "true = skip the 'a game tips soon' check and also catch games that already tipped"
+        default: "false"
+      save:
+        description: "true = save, false = only report"
+        default: "true"
   schedule:
     - cron: "*/15 * * * *"
 
@@ -23,6 +30,8 @@ jobs:
     timeout-minutes: 10
     env:
       CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+      FORCE: ${{ github.event.inputs.force || 'false' }}
+      SAVE: ${{ github.event.inputs.save || 'true' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,8 +42,10 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           for attempt in 1 2 3; do
-            python3 src/ingest_lines.py --tip --write | tee -a "$GITHUB_STEP_SUMMARY"
-            if [ -z "$(git status --porcelain data/tip_lines.json)" ]; then exit 0; fi
+            if [ "$FORCE" = "true" ]; then FF="--force"; else FF=""; fi
+            if [ "$SAVE" = "true" ]; then WF="--write"; else WF=""; fi
+            python3 src/ingest_lines.py --tip $FF $WF | tee -a "$GITHUB_STEP_SUMMARY"
+            if [ "$SAVE" != "true" ] || [ -z "$(git status --porcelain data/tip_lines.json)" ]; then exit 0; fi
             git add data/tip_lines.json
             git commit -m "Save tip-off lines"
             if git push origin HEAD:main; then exit 0; fi

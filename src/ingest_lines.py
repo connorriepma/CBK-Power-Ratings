@@ -201,14 +201,14 @@ def sanity(new: dict, results: list[dict]) -> str:
     return msg
 
 
-def run_tip(key, names, schedule, results, existing, write) -> int:
+def run_tip(key, names, schedule, results, existing, write, force=False) -> int:
     now = datetime.now(timezone.utc)
     times_path = cbk.DATA_DIR / "game_times.json"
     try:
         times = json.loads(times_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         times = None
-    if times is not None and not games_near_tip(times, now):
+    if not force and times is not None and not games_near_tip(times, now):
         print("No game tips within the next 35 minutes (or just tipped). No API call made.")
         return 0
     games = fetch_lines(key, 0, 1)
@@ -224,7 +224,8 @@ def run_tip(key, names, schedule, results, existing, write) -> int:
         st = parse_time(e.get("start"))
         sv = parse_time(e.get("savedAt"))
         gap = f"{(st - sv).total_seconds() / 60:.0f} min before tip" if st and sv and sv <= st else (f"{(sv - st).total_seconds() / 60:.0f} min AFTER tip" if st and sv else "")
-        out.append(f'- {rid}: {e.get("phase")} {gap}')
+        dk = (e.get("lines") or {}).get("Draft Kings") or {}
+        out.append(f'- {rid}: {e.get("phase")} {gap}; Draft Kings spread {dk.get("spread")} (open {dk.get("open")})')
     text = "\n".join(out)
     print(text)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
@@ -242,6 +243,7 @@ def main() -> int:
     ap.add_argument("--upcoming", action="store_true", help=f"save current lines for games not yet played to data/{UPCOMING}")
     ap.add_argument("--ahead", type=int, default=7, help="with --upcoming: how many days ahead to look")
     ap.add_argument("--tip", action="store_true", help=f"save the line at tip off for games with no result yet to data/{TIP}")
+    ap.add_argument("--force", action="store_true", help="with --tip: skip the 'a game tips soon' check and catch games that already tipped")
     ap.add_argument("--write", action="store_true", help=f"save NEW lines to data/{FILE} (off by default)")
     args = ap.parse_args()
     key = os.environ.get("CBBD_API_KEY")
@@ -254,7 +256,7 @@ def main() -> int:
     existing = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
     if args.tip:
-        return run_tip(key, names, schedule, results, existing, args.write)
+        return run_tip(key, names, schedule, results, existing, args.write, args.force)
     if args.upcoming:
         games = fetch_lines(key, 0, args.ahead)
         new, rows = match(games, names, schedule, results, {}, upcoming=True)
