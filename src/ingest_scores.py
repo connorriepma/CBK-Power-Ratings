@@ -224,6 +224,7 @@ def classify(games, names: Names, schedule, results, now_iso, postponed=None, ad
             row.update(status="UNMATCHED", note=why + hint + f' [API startDate {g["startDate"]}, neutralSite={g.get("neutralSite")}, resolved {h} / {a}]')
             continue
         s = cands[0]
+        row["ot"] = overtimes(g)
         pts = {g["homeTeam"]: g["homePoints"], g["awayTeam"]: g["awayPoints"]}
         names_of = {}
         for api_name, res in ((g["homeTeam"], h), (g["awayTeam"], a)):
@@ -251,10 +252,39 @@ def classify(games, names: Names, schedule, results, now_iso, postponed=None, ad
                  "homeScore": home_score, "awayScore": away_score, "line": line}
         if bonus:
             entry["buy"] = bonus          # buy-game points inside the locked line; the site reads it back
+        if row["ot"]:
+            entry["ot"] = row["ot"]       # overtimes played; the schedule shows it next to the final score
         entry["ts"] = now_iso
         row.update(status="NEW", note=row["note"] + f'would save {away_score}-{home_score} (away-home), line {line}')
         new.append(entry)
     return rows, new
+
+
+def overtimes(g: dict) -> int:
+    """How many overtimes the API says the game had (periods beyond the two halves), 0 when unknown."""
+    hp, ap = g.get("homePeriodPoints"), g.get("awayPeriodPoints")
+    if isinstance(hp, list) and isinstance(ap, list) and len(hp) == len(ap) and len(hp) > 2:
+        return len(hp) - 2
+    return 0
+
+
+def ot_updates(rows: list[dict], results: list[dict]) -> dict:
+    """{result id: overtimes} for games already saved whose API record shows more overtimes than the saved row has."""
+    by_id = {result_id(r["date"], r["home"], r["away"]): r for r in results}
+    out = {}
+    for r in rows:
+        saved = by_id.get(r.get("rid"))
+        if r.get("status") == "MATCHES YOURS" and saved and r.get("ot", 0) > saved.get("ot", 0):
+            out[r["rid"]] = r["ot"]
+    return out
+
+
+def apply_ot(results: list[dict], updates: dict) -> list[dict]:
+    for r in results:
+        n = updates.get(result_id(r["date"], r["home"], r["away"]))
+        if n:
+            r["ot"] = n
+    return results
 
 
 def cbk_key(name: str) -> str:
@@ -339,11 +369,15 @@ def main() -> int:
     if summary:
         Path(summary).write_text(text + "\n", encoding="utf-8")
 
+    upd = ot_updates(rows, results) if args.write else {}
+    if args.write and upd and not new:
+        (DATA / "results.json").write_text(serialize(apply_ot(results, upd)), encoding="utf-8")
+        print(f"Added overtime to {len(upd)} saved results.")
     if args.write and new:
         if len(new) > args.max_new:
             print(f"Refusing to save {len(new)} games (limit {args.max_new}).", file=sys.stderr)
             return 1
-        (DATA / "results.json").write_text(serialize(results + new), encoding="utf-8")
+        (DATA / "results.json").write_text(serialize(apply_ot(results, upd) + new), encoding="utf-8")
         if adds:
             (DATA / "schedule.json").write_text(json.dumps(schedule + adds, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             done = {frozenset((s["home"], s["away"])) for s in adds}

@@ -269,6 +269,7 @@ window.CBK = (function () {
           home: homeIsHome ? r.homeScore : r.awayScore,
           away: homeIsHome ? r.awayScore : r.homeScore
         };
+        if (r.ot > 0) g.result.ot = r.ot;      // overtimes played, saved with the result when the API has them
         if (typeof r.line === 'number') g.lineAtEntry = r.line; else delete g.lineAtEntry;
         // The buy-game points the locked line carried, written when the score was saved.
         if (typeof r.buy === 'number' && r.buy > 0 && typeof r.line === 'number') {

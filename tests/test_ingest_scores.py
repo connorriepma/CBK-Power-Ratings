@@ -171,3 +171,28 @@ class WindowTests(unittest.TestCase):
         self.assertEqual(t("2026-11-07T15:22:00+00:00"), 0)            # Saturday 7 am: before the window
         self.assertEqual(t("2026-11-07T17:07:00+00:00"), w.CAP_MINUTES * 60)  # Saturday 9 am: capped
         self.assertLess(t("2026-11-08T04:25:00+00:00"), w.CAP_MINUTES * 60)   # Saturday night: runs to midnight
+
+
+class OvertimeTests(unittest.TestCase):
+    def test_overtimes_from_period_points(self):
+        self.assertEqual(ing.overtimes({"homePeriodPoints": [30, 30], "awayPeriodPoints": [28, 32]}), 0)
+        self.assertEqual(ing.overtimes({"homePeriodPoints": [39, 36, 10], "awayPeriodPoints": [42, 33, 7]}), 1)
+        self.assertEqual(ing.overtimes({"homePeriodPoints": [34, 35, 10, 9], "awayPeriodPoints": [38, 31, 10, 5]}), 2)
+        self.assertEqual(ing.overtimes({}), 0)
+        self.assertEqual(ing.overtimes({"homePeriodPoints": [30, 30, 5], "awayPeriodPoints": [30, 30]}), 0)
+
+    def test_apply_ot_marks_only_matching_rows(self):
+        rid = ing.result_id("2026-12-11", "south-florida", "jacksonville")
+        res = [{"date": "2026-12-11", "home": "south-florida", "away": "jacksonville", "homeScore": 85, "awayScore": 82},
+               {"date": "2026-12-11", "home": "a", "away": "b", "homeScore": 70, "awayScore": 60}]
+        out = ing.apply_ot(res, {rid: 1})
+        self.assertEqual(out[0]["ot"], 1)
+        self.assertNotIn("ot", out[1])
+
+    def test_ot_updates_skips_rows_already_marked(self):
+        rid = ing.result_id("2026-12-11", "south-florida", "jacksonville")
+        res = [{"date": "2026-12-11", "home": "south-florida", "away": "jacksonville", "homeScore": 85, "awayScore": 82, "ot": 1}]
+        rows = [{"rid": rid, "status": "MATCHES YOURS", "ot": 1}]
+        self.assertEqual(ing.ot_updates(rows, res), {})
+        res[0].pop("ot")
+        self.assertEqual(ing.ot_updates(rows, res), {rid: 1})
