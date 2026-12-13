@@ -1,0 +1,45 @@
+name: Backfill overtime
+
+# One-off tool (about 17 API calls): marks every saved result that went to overtime, from the API's period scores.
+# Run it from the Actions tab. "write" = false only reports what it would mark.
+on:
+  workflow_dispatch:
+    inputs:
+      write:
+        description: "Save the overtime counts (true) or only report (false)"
+        default: "false"
+  push:
+    branches: [overtime-backfill]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: backfill-ot
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+      WRITE: ${{ github.event.inputs.write }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'push' && github.ref_name || 'main' }}
+      - name: Backfill
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          if [ "$WRITE" = "true" ]; then FLAG="--write"; else FLAG=""; fi
+          python3 src/backfill_ot.py $FLAG | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$WRITE" = "true" ] && ! git diff --quiet data/results.json; then
+            git add data/results.json
+            git commit -m "Add overtime to saved results (from the API's period scores)"
+            for i in 1 2 3; do
+              git push origin HEAD:main && break
+              git fetch origin main && git rebase origin/main
+            done
+          fi

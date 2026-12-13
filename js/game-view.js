@@ -31,8 +31,9 @@ window.CBKGames = (function () {
       var homeWon = g.result.home > g.result.away;
       var win = homeWon ? g.home : g.away, winPts = homeWon ? g.result.home : g.result.away;
       var lose = homeWon ? g.away : g.home, losePts = homeWon ? g.result.away : g.result.home;
+      var ot = g.result.ot > 0 ? '<span class="fin-ot" title="Final after ' + (g.result.ot > 1 ? g.result.ot + ' overtimes' : 'overtime') + '">F/' + (g.result.ot > 1 ? g.result.ot : '') + 'OT</span>' : '';
       return '<div class="g-prob final" title="' + esc(adjustmentTip(model, g)) + '">' +
-        '<div class="fin-w">' + esc(win) + ' ' + winPts + '</div><div class="fin-l">' + esc(lose) + ' ' + losePts + '</div></div>';
+        '<div class="fin-w">' + esc(win) + ' ' + winPts + ot + '</div><div class="fin-l">' + esc(lose) + ' ' + losePts + '</div></div>';
     }
     var wp = model.winProb(g);
     if (!wp) {
