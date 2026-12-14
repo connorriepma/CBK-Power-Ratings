@@ -2,7 +2,7 @@ name: Capture tip-off lines
 
 # Saves the line a game had at tip off to data/tip_lines.json, so closing line value (CLV) shows before the final score is in.
 # It is provisional: when "Ingest market lines" saves the real closing line, that one wins and the tip entry is dropped.
-#   * Runs every 15 minutes, but makes NO API call unless a game tips within the next 35 minutes (or just tipped).
+#   * Runs after every "Ingest scores" run (about every 30 minutes) and on a 15-minute schedule (GitHub skips many of those), but makes NO API call unless a game tips within the next 35 minutes (or just tipped).
 #   * Games tipping within 35 minutes are re-saved each run, so the last look before tip off is what stays.
 # One API call per run that does look. Only data/tip_lines.json is touched. It does not change any rating or line on the site.
 on:
@@ -15,7 +15,10 @@ on:
         description: "true = save, false = only report"
         default: "true"
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/15 * * * *"        # GitHub often skips these, so the score job below is the one to count on
+  workflow_run:
+    workflows: ["Ingest scores"]  # the score job runs about every 30 minutes; each time it finishes, look for games near tip off
+    types: [completed]
 
 permissions:
   contents: write
