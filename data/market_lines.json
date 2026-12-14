@@ -30090,5 +30090,17 @@
     "total": 148.5
    }
   }
+ },
+ "2026-12-14_queens_sacred-heart": {
+  "away": "queens",
+  "date": "2026-12-14",
+  "home": "sacred-heart",
+  "lines": {
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 6.5,
+    "total": 164.5
+   }
+  }
  }
 }
