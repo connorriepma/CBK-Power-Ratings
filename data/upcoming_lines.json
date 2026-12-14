@@ -5,10 +5,15 @@
    "date": "2026-12-14",
    "home": "oregon-st",
    "lines": {
+    "Bovada": {
+     "open": -1.0,
+     "spread": -1.0,
+     "total": 154.5
+    },
     "Draft Kings": {
      "open": 1.5,
      "spread": -1.5,
-     "total": 153.5
+     "total": 154.5
     }
    }
   },
@@ -31,13 +36,13 @@
    "lines": {
     "Bovada": {
      "open": -2.5,
-     "spread": -2.5,
-     "total": 141.5
+     "spread": -3.0,
+     "total": 142.5
     },
     "Draft Kings": {
      "open": -1.5,
-     "spread": -2.5,
-     "total": 141.5
+     "spread": -3.5,
+     "total": 142.5
     }
    }
   },
@@ -60,12 +65,12 @@
    "lines": {
     "Bovada": {
      "open": -2.5,
-     "spread": -2.5,
+     "spread": -2.0,
      "total": 146.5
     },
     "Draft Kings": {
      "open": -2.5,
-     "spread": -2.5,
+     "spread": -1.5,
      "total": 146.5
     }
    }
@@ -102,7 +107,7 @@
     "Draft Kings": {
      "open": -22.5,
      "spread": -22.5,
-     "total": 139.5
+     "total": 140.5
     }
    }
   },
@@ -114,7 +119,7 @@
     "Draft Kings": {
      "open": -10.5,
      "spread": -9.5,
-     "total": 129.5
+     "total": 130.5
     }
    }
   },
@@ -143,5 +148,5 @@
    }
   }
  },
- "updated": "2026-12-14T02:13:52Z"
+ "updated": "2026-12-14T06:22:14Z"
 }
