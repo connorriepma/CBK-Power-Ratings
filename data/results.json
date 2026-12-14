@@ -2294,6 +2294,7 @@
 {"date":"2026-12-13","home":"washington","away":"ucla","neutral":false,"homeScore":78,"awayScore":91,"line":5.0,"ts":"2026-12-14T03:15:59.000Z"},
 {"date":"2026-12-13","home":"west-florida","away":"navy","neutral":false,"homeScore":73,"awayScore":76,"line":-1.5,"ts":"2026-12-13T20:13:04.000Z"},
 {"date":"2026-12-13","home":"west-virginia","away":"coppin-st","neutral":false,"homeScore":89,"awayScore":47,"line":-38.5,"buy":4,"ts":"2026-12-13T22:13:59.000Z"},
+{"date":"2026-12-14","home":"mercyhurst","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":51,"line":null,"ts":"2026-12-14T20:16:54.000Z"},
 {"date":"2026-12-14","home":"northern-arizona","away":"non-d1-opponent","neutral":false,"homeScore":93,"awayScore":65,"line":null,"ts":"2026-12-14T19:01:05.000Z"},
 {"date":"2026-12-14","home":"sacred-heart","away":"queens","neutral":false,"homeScore":85,"awayScore":89,"line":4.5,"ts":"2026-12-14T18:15:21.000Z"}
 ]
