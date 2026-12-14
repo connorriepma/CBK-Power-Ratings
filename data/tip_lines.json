@@ -1,22 +1,17 @@
 {
- "2026-12-13_ucla_washington": {
-  "away": "ucla",
-  "date": "2026-12-13",
-  "home": "washington",
+ "2026-12-14_queens_sacred-heart": {
+  "away": "queens",
+  "date": "2026-12-14",
+  "home": "sacred-heart",
   "lines": {
-   "Bovada": {
-    "open": 9.5,
-    "spread": 9.5,
-    "total": 145.0
-   },
    "Draft Kings": {
-    "open": 7.5,
-    "spread": 9.5,
-    "total": 145.5
+    "open": 4.5,
+    "spread": 6.5,
+    "total": 164.5
    }
   },
   "phase": "post",
-  "savedAt": "2026-12-14T02:23:05Z",
-  "start": "2026-12-14T01:00:00.000Z"
+  "savedAt": "2026-12-14T17:15:00Z",
+  "start": "2026-12-14T16:00:00.000Z"
  }
 }
