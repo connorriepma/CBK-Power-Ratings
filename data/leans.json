@@ -466,5 +466,57 @@
   "line": 1.5,
   "modelLine": -1,
   "ts": "2026-12-13T22:47:00.000Z"
+ },
+ {
+  "id": "2026-12-15_monmouth_siena_monmouth",
+  "gameId": "2026-12-15_monmouth_siena",
+  "date": "2026-12-15",
+  "home": "Monmouth",
+  "away": "Siena",
+  "neutral": false,
+  "pick": "Monmouth",
+  "type": "spread",
+  "line": 6.5,
+  "modelLine": 3,
+  "ts": "2026-12-14T22:24:00.000Z"
+ },
+ {
+  "id": "2026-12-15_drexel_pittsburgh_drexel",
+  "gameId": "2026-12-15_drexel_pittsburgh",
+  "date": "2026-12-15",
+  "home": "Pittsburgh",
+  "away": "Drexel",
+  "neutral": false,
+  "pick": "Drexel",
+  "type": "spread",
+  "line": 20.5,
+  "modelLine": 23,
+  "ts": "2026-12-14T22:24:00.000Z"
+ },
+ {
+  "id": "2026-12-15_drake_evansville_evansville",
+  "gameId": "2026-12-15_drake_evansville",
+  "date": "2026-12-15",
+  "home": "Evansville",
+  "away": "Drake",
+  "neutral": false,
+  "pick": "Evansville",
+  "type": "spread",
+  "line": 3.5,
+  "modelLine": -2,
+  "ts": "2026-12-14T22:24:00.000Z"
+ },
+ {
+  "id": "2026-12-15_mercer_new-mexico_mercer",
+  "gameId": "2026-12-15_mercer_new-mexico",
+  "date": "2026-12-15",
+  "home": "New Mexico",
+  "away": "Mercer",
+  "neutral": false,
+  "pick": "Mercer",
+  "type": "spread",
+  "line": 23.5,
+  "modelLine": 15,
+  "ts": "2026-12-14T22:24:00.000Z"
  }
 ]
