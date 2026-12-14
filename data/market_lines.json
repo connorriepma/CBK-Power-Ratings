@@ -30057,6 +30057,23 @@
    }
   }
  },
+ "2026-12-13_ucla_washington": {
+  "away": "ucla",
+  "date": "2026-12-13",
+  "home": "washington",
+  "lines": {
+   "Bovada": {
+    "open": 9.5,
+    "spread": 9.5,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": 7.5,
+    "spread": 9.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-13_virginia_western-carolina": {
   "away": "western-carolina",
   "date": "2026-12-13",
