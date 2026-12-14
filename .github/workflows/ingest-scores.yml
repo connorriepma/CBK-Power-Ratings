@@ -90,7 +90,7 @@ jobs:
               N=$(python3 -c "import json,subprocess;print(len(json.load(open('data/results.json')))-len(json.loads(subprocess.check_output(['git','show','HEAD:data/results.json']))))")
               git add data/results.json data/preseason_locks.json data/schedule.json data/tbd_games.json data/postponed.json
               git commit -m "Auto-save scores ($N games from the API)"
-              if git push origin HEAD:main; then return 0; fi
+              if git push origin HEAD:main; then NEWSCORES=1; return 0; fi
               echo "Push was rejected (someone saved at the same time). Starting over from the latest main."
               git fetch origin main
               git reset --hard origin/main
@@ -109,12 +109,28 @@ jobs:
             END=$((NOW + LOOP_MINUTES * 60))
           fi
 
+          # Start the line jobs straight from here after every check. GitHub's own "run after" trigger and the 15-minute
+          # schedule both get skipped, which left closing lines (CLV) missing for hours.
+          #   * tip-off capture: makes no API call unless a game tips within ~35 minutes or just tipped
+          #   * market lines: only when this check saved new scores, so the closing lines of finished games get saved
+          NEWSCORES=0
+          kick() {
+            if [ "$EVENT" = "push" ] || [ "$SAVE" != "true" ]; then return 0; fi
+            gh workflow run capture-tip-lines.yml --ref main -f force=false -f save=true || echo "Could not start the tip-off capture."
+            if [ "$NEWSCORES" = "1" ]; then
+              gh workflow run ingest-lines.yml --ref main -f days=3 -f save=true || echo "Could not start the market lines job."
+              NEWSCORES=0
+            fi
+          }
+
           FAILED=0
           once && FAILED=0 || FAILED=1
+          kick
           while [ "$(date -u +%s)" -lt "$((END - 1))" ]; do
             sleep "$INTERVAL"
             if [ "$EVENT" != "push" ] && [ "$SAVE" = "true" ]; then git fetch -q origin main && git reset -q --hard origin/main; fi
             once && FAILED=0 || FAILED=1
+            kick
           done
 
           # The relay: GitHub sometimes skips scheduled starts for hours. A run that ends inside the game hours starts the
