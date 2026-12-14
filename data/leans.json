@@ -481,16 +481,16 @@
   "ts": "2026-12-14T22:24:00.000Z"
  },
  {
-  "id": "2026-12-15_drexel_pittsburgh_drexel",
+  "id": "2026-12-15_drexel_pittsburgh_pittsburgh",
   "gameId": "2026-12-15_drexel_pittsburgh",
   "date": "2026-12-15",
   "home": "Pittsburgh",
   "away": "Drexel",
   "neutral": false,
-  "pick": "Drexel",
+  "pick": "Pittsburgh",
   "type": "spread",
-  "line": 20.5,
-  "modelLine": 23,
+  "line": -20.5,
+  "modelLine": -23,
   "ts": "2026-12-14T22:24:00.000Z"
  },
  {
