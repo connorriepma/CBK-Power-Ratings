@@ -838,3 +838,4 @@ body.has-ticker .sidebar { top: 52px; }
 #view-misses .ac-fold[open] summary::before { transform: rotate(90deg); }
 #view-misses .ac-fold > div { margin-top: 10px; }
 #view-misses .ac-sort { cursor: pointer; user-select: none; }
+#view-plays .fu-usd { display: inline; font-family: inherit; font-size: 12px; font-weight: 400; color: var(--muted); letter-spacing: 0; }
