@@ -97,7 +97,9 @@
   function clvBoxes(list) {
     var vals = list.map(function (e) { return clvOf(e.p); }).filter(function (v) { return v !== null; }), s = M.summarizeClv(vals);
     if (!s.n) return '';
-    return '<div><b class="' + tone(s.avg) + '">' + (s.avg > 0.004 ? '+' : '') + s.avg.toFixed(1) + '</b><span>Avg CLV (pts)</span></div>' +
+    var mv = vals.filter(function (v) { return v !== 0; }), ms = M.summarizeClv(mv);
+    var movedBox = '<div><b class="' + (ms.n ? tone(ms.avg) : '') + '">' + (ms.n ? (ms.avg > 0.004 ? '+' : '') + ms.avg.toFixed(1) : '&mdash;') + '</b><span>Avg CLV, moved only (' + ms.n + ' of ' + s.n + ')</span></div>';
+    return '<div><b class="' + tone(s.avg) + '">' + (s.avg > 0.004 ? '+' : '') + s.avg.toFixed(1) + '</b><span>Avg CLV (pts)</span></div>' + movedBox +
       '<div><b>' + s.beat + '/' + s.n + '</b><span>Beat the close</span></div>';
   }
 
