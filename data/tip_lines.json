@@ -73,5 +73,25 @@
   "phase": "pre",
   "savedAt": "2026-12-14T23:49:12Z",
   "start": "2026-12-15T00:00:00.000Z"
+ },
+ "2026-12-14_winthrop_wyoming": {
+  "away": "winthrop",
+  "date": "2026-12-14",
+  "home": "wyoming",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -22.5,
+    "total": 162.5
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -21.5,
+    "total": 162.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-15T01:04:46Z",
+  "start": "2026-12-15T01:30:00.000Z"
  }
 }
