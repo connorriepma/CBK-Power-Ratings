@@ -14,6 +14,26 @@
   "savedAt": "2026-12-15T00:19:31Z",
   "start": "2026-12-15T00:30:00.000Z"
  },
+ "2026-12-14_cal-baptist_uc-davis": {
+  "away": "cal-baptist",
+  "date": "2026-12-14",
+  "home": "uc-davis",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -2.5,
+    "total": 143.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-15T01:35:04Z",
+  "start": "2026-12-15T02:00:00.000Z"
+ },
  "2026-12-14_cincinnati_stetson": {
   "away": "stetson",
   "date": "2026-12-14",
@@ -34,6 +54,26 @@
   "savedAt": "2026-12-14T23:49:12Z",
   "start": "2026-12-15T00:00:00.000Z"
  },
+ "2026-12-14_denver_utah-tech": {
+  "away": "denver",
+  "date": "2026-12-14",
+  "home": "utah-tech",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 147.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-15T01:35:04Z",
+  "start": "2026-12-15T02:00:00.000Z"
+ },
  "2026-12-14_howard_towson": {
   "away": "towson",
   "date": "2026-12-14",
@@ -53,6 +93,26 @@
   "phase": "pre",
   "savedAt": "2026-12-14T23:49:12Z",
   "start": "2026-12-15T00:00:00.000Z"
+ },
+ "2026-12-14_mcneese_santa-clara": {
+  "away": "mcneese",
+  "date": "2026-12-14",
+  "home": "santa-clara",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -2.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -3.5,
+    "total": 153.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-15T01:35:04Z",
+  "start": "2026-12-15T02:00:00.000Z"
  },
  "2026-12-14_northwestern-st_ut-martin": {
   "away": "northwestern-st",
