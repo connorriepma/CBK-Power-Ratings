@@ -30091,6 +30091,57 @@
    }
   }
  },
+ "2026-12-14_cincinnati_stetson": {
+  "away": "stetson",
+  "date": "2026-12-14",
+  "home": "cincinnati",
+  "lines": {
+   "Bovada": {
+    "open": -30.5,
+    "spread": -29.5,
+    "total": 147.0
+   },
+   "Draft Kings": {
+    "open": -30.5,
+    "spread": -29.5,
+    "total": 146.5
+   }
+  }
+ },
+ "2026-12-14_howard_towson": {
+  "away": "towson",
+  "date": "2026-12-14",
+  "home": "howard",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 1.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 138.5
+   }
+  }
+ },
+ "2026-12-14_northwestern-st_ut-martin": {
+  "away": "northwestern-st",
+  "date": "2026-12-14",
+  "home": "ut-martin",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -9.0,
+    "total": 131.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -9.5,
+    "total": 131.5
+   }
+  }
+ },
  "2026-12-14_queens_sacred-heart": {
   "away": "queens",
   "date": "2026-12-14",
