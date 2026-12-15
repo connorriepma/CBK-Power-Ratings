@@ -16,23 +16,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-15T02:35:19Z",
+  "savedAt": "2026-12-15T02:50:24Z",
   "start": "2026-12-15T03:00:00.000Z"
- },
- "2026-12-14_belmont_charleston": {
-  "away": "charleston",
-  "date": "2026-12-14",
-  "home": "belmont",
-  "lines": {
-   "Draft Kings": {
-    "open": -1.5,
-    "spread": 1.5,
-    "total": 152.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-15T00:19:31Z",
-  "start": "2026-12-15T00:30:00.000Z"
  },
  "2026-12-14_cal-baptist_uc-davis": {
   "away": "cal-baptist",
@@ -102,7 +87,7 @@
    "Bovada": {
     "open": -21.5,
     "spread": -22.0,
-    "total": 144.5
+    "total": 145.0
    },
    "Draft Kings": {
     "open": -22.5,
@@ -111,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-15T02:35:19Z",
+  "savedAt": "2026-12-15T02:50:24Z",
   "start": "2026-12-15T03:00:00.000Z"
  },
  "2026-12-14_winthrop_wyoming": {
