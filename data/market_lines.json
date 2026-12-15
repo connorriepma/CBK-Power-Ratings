@@ -30120,6 +30120,23 @@
    }
   }
  },
+ "2026-12-14_denver_utah-tech": {
+  "away": "denver",
+  "date": "2026-12-14",
+  "home": "utah-tech",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-14_howard_towson": {
   "away": "towson",
   "date": "2026-12-14",
@@ -30163,6 +30180,23 @@
     "open": 4.5,
     "spread": 6.5,
     "total": 164.5
+   }
+  }
+ },
+ "2026-12-14_winthrop_wyoming": {
+  "away": "winthrop",
+  "date": "2026-12-14",
+  "home": "wyoming",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -22.5,
+    "total": 162.0
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -21.5,
+    "total": 162.5
    }
   }
  }
