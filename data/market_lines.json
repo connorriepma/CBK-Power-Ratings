@@ -30188,6 +30188,23 @@
    }
   }
  },
+ "2026-12-14_northern-colorado_stanford": {
+  "away": "northern-colorado",
+  "date": "2026-12-14",
+  "home": "stanford",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -22.0,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-14_northwestern-st_ut-martin": {
   "away": "northwestern-st",
   "date": "2026-12-14",
