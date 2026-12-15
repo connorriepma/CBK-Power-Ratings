@@ -8080,7 +8080,7 @@
   "conf": false
  },
  {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "home": "Kansas St",
   "away": "Omaha",
   "neutral": false,
@@ -43441,5 +43441,12 @@
   "neutral": false,
   "conf": false,
   "site": "Miami, Fla."
+ },
+ {
+  "date": "2026-12-21",
+  "home": "New Mexico St",
+  "away": "Non D1 Opponent",
+  "neutral": false,
+  "conf": false
  }
 ]
