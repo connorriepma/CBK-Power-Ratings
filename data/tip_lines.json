@@ -1,4 +1,19 @@
 {
+ "2026-12-14_belmont_charleston": {
+  "away": "charleston",
+  "date": "2026-12-14",
+  "home": "belmont",
+  "lines": {
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 152.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-15T00:04:15Z",
+  "start": "2026-12-15T00:30:00.000Z"
+ },
  "2026-12-14_cincinnati_stetson": {
   "away": "stetson",
   "date": "2026-12-14",
