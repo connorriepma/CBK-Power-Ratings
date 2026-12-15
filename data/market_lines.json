@@ -30103,6 +30103,23 @@
    }
   }
  },
+ "2026-12-14_cal-baptist_uc-davis": {
+  "away": "cal-baptist",
+  "date": "2026-12-14",
+  "home": "uc-davis",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -2.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-14_cincinnati_stetson": {
   "away": "stetson",
   "date": "2026-12-14",
@@ -30151,6 +30168,23 @@
     "open": 1.5,
     "spread": 1.5,
     "total": 138.5
+   }
+  }
+ },
+ "2026-12-14_mcneese_santa-clara": {
+  "away": "mcneese",
+  "date": "2026-12-14",
+  "home": "santa-clara",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -2.5,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -3.5,
+    "total": 153.5
    }
   }
  },
