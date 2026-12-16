@@ -483,5 +483,10 @@
   "at": "2026-12-15T14:27:59Z",
   "change": "DATE 2026-12-28 Omaha @ Kansas St -> 2026-12-29",
   "type": "date"
+ },
+ {
+  "at": "2026-12-16T08:50:51Z",
+  "change": "ADD 2026-12-29 Non D1 Opponent @ New Mexico",
+  "type": "add"
  }
 ]
