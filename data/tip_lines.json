@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T00:00:08Z",
+  "savedAt": "2026-12-16T00:00:24Z",
   "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_central-connecticut_vcu": {
@@ -236,7 +236,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T00:00:08Z",
+  "savedAt": "2026-12-16T00:00:24Z",
   "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_mississippi-st_mississippi-valley-st": {
@@ -256,7 +256,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T00:00:08Z",
+  "savedAt": "2026-12-16T00:00:24Z",
   "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_monmouth_siena": {
@@ -273,26 +273,6 @@
     "open": 6.5,
     "spread": 7.5,
     "total": 170.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-15T21:59:14Z",
-  "start": "2026-12-15T22:00:00.000Z"
- },
- "2026-12-15_morehead-st_north-alabama": {
-  "away": "north-alabama",
-  "date": "2026-12-15",
-  "home": "morehead-st",
-  "lines": {
-   "Bovada": {
-    "open": 1.5,
-    "spread": 1.0,
-    "total": 150.5
-   },
-   "Draft Kings": {
-    "open": 1.5,
-    "spread": 1.5,
-    "total": 150.5
    }
   },
   "phase": "pre",
