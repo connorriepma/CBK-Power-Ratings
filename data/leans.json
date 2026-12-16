@@ -518,5 +518,31 @@
   "line": 23.5,
   "modelLine": 15,
   "ts": "2026-12-14T22:24:00.000Z"
+ },
+ {
+  "id": "2026-12-16_alabama-st_west-florida_alabama-st",
+  "gameId": "2026-12-16_alabama-st_west-florida",
+  "date": "2026-12-16",
+  "home": "West Florida",
+  "away": "Alabama St",
+  "neutral": false,
+  "pick": "Alabama St",
+  "type": "spread",
+  "line": 5.5,
+  "modelLine": -1,
+  "ts": "2026-12-16T02:02:00.000Z"
+ },
+ {
+  "id": "2026-12-16_boise-st_utah-valley_utah-valley",
+  "gameId": "2026-12-16_boise-st_utah-valley",
+  "date": "2026-12-16",
+  "home": "Boise St",
+  "away": "Utah Valley",
+  "neutral": false,
+  "pick": "Utah Valley",
+  "type": "spread",
+  "line": 15.5,
+  "modelLine": 11,
+  "ts": "2026-12-16T02:02:00.000Z"
  }
 ]
