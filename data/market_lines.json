@@ -30387,6 +30387,23 @@
    }
   }
  },
+ "2026-12-15_clemson_south-carolina": {
+  "away": "clemson",
+  "date": "2026-12-15",
+  "home": "south-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -4.0,
+    "spread": -3.5,
+    "total": null
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -3.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-15_creighton_mount-st-mary-s": {
   "away": "mount-st-mary-s",
   "date": "2026-12-15",
@@ -30642,6 +30659,23 @@
    }
   }
  },
+ "2026-12-15_mercer_new-mexico": {
+  "away": "mercer",
+  "date": "2026-12-15",
+  "home": "new-mexico",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -22.0,
+    "total": 165.5
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -21.5,
+    "total": 164.5
+   }
+  }
+ },
  "2026-12-15_mississippi-st_mississippi-valley-st": {
   "away": "mississippi-valley-st",
   "date": "2026-12-15",
@@ -30707,6 +30741,23 @@
     "open": 1.5,
     "spread": -1.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-15_new-mexico-st_pacific": {
+  "away": "pacific",
+  "date": "2026-12-15",
+  "home": "new-mexico-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -2.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -2.5,
+    "total": 141.5
    }
   }
  },
