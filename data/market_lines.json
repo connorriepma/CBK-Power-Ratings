@@ -30421,6 +30421,23 @@
    }
   }
  },
+ "2026-12-15_drake_evansville": {
+  "away": "drake",
+  "date": "2026-12-15",
+  "home": "evansville",
+  "lines": {
+   "Bovada": {
+    "open": 4.0,
+    "spread": 3.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 144.5
+   }
+  }
+ },
  "2026-12-15_drexel_pittsburgh": {
   "away": "drexel",
   "date": "2026-12-15",
@@ -30537,6 +30554,23 @@
     "open": -3.5,
     "spread": -4.5,
     "total": 152.5
+   }
+  }
+ },
+ "2026-12-15_maryland_morgan-st": {
+  "away": "morgan-st",
+  "date": "2026-12-15",
+  "home": "maryland",
+  "lines": {
+   "Bovada": {
+    "open": -32.0,
+    "spread": -31.5,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -31.5,
+    "total": 150.5
    }
   }
  },
