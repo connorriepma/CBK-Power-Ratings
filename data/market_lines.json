@@ -30438,6 +30438,40 @@
    }
   }
  },
+ "2026-12-15_incarnate-word_texas-tech": {
+  "away": "incarnate-word",
+  "date": "2026-12-15",
+  "home": "texas-tech",
+  "lines": {
+   "Bovada": {
+    "open": -34.5,
+    "spread": -34.5,
+    "total": 136.0
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -35.5,
+    "total": 136.5
+   }
+  }
+ },
+ "2026-12-15_mississippi-st_mississippi-valley-st": {
+  "away": "mississippi-valley-st",
+  "date": "2026-12-15",
+  "home": "mississippi-st",
+  "lines": {
+   "Bovada": {
+    "open": -32.0,
+    "spread": -30.5,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -30.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-15_monmouth_siena": {
   "away": "siena",
   "date": "2026-12-15",
@@ -30468,6 +30502,23 @@
    "Draft Kings": {
     "open": 1.5,
     "spread": 1.5,
+    "total": 150.5
+   }
+  }
+ },
+ "2026-12-15_nc-state_north-carolina": {
+  "away": "north-carolina",
+  "date": "2026-12-15",
+  "home": "nc-state",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -2.0,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
     "total": 150.5
    }
   }
