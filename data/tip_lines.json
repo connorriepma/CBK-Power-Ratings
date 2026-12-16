@@ -436,7 +436,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T01:01:04Z",
+  "savedAt": "2026-12-16T01:16:03Z",
   "start": "2026-12-16T01:30:00.000Z"
  },
  "2026-12-15_ohio-st_stony-brook": {
@@ -478,6 +478,26 @@
   "phase": "pre",
   "savedAt": "2026-12-15T23:45:08Z",
   "start": "2026-12-16T00:00:00.000Z"
+ },
+ "2026-12-15_omaha_sam-houston-st": {
+  "away": "sam-houston-st",
+  "date": "2026-12-15",
+  "home": "omaha",
+  "lines": {
+   "Bovada": {
+    "open": 5.5,
+    "spread": 7.5,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 6.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T01:16:03Z",
+  "start": "2026-12-16T01:45:00.000Z"
  },
  "2026-12-15_seton-hall_unc-greensboro": {
   "away": "unc-greensboro",
