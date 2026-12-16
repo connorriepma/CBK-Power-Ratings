@@ -30268,6 +30268,23 @@
    }
   }
  },
+ "2026-12-15_monmouth_siena": {
+  "away": "siena",
+  "date": "2026-12-15",
+  "home": "monmouth",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 170.0
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 7.5,
+    "total": 170.5
+   }
+  }
+ },
  "2026-12-15_morehead-st_north-alabama": {
   "away": "north-alabama",
   "date": "2026-12-15",
