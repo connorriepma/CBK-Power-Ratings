@@ -30301,5 +30301,22 @@
     "total": 150.5
    }
   }
+ },
+ "2026-12-15_ohio-st_stony-brook": {
+  "away": "stony-brook",
+  "date": "2026-12-15",
+  "home": "ohio-st",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -19.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -19.5,
+    "total": 143.5
+   }
+  }
  }
 }
