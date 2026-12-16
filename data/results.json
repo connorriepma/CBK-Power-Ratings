@@ -2354,5 +2354,6 @@
 {"date":"2026-12-15","home":"ut-arlington","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":60,"line":null,"ts":"2026-12-15T19:27:38.000Z"},
 {"date":"2026-12-15","home":"utsa","away":"non-d1-opponent","neutral":false,"homeScore":85,"awayScore":55,"line":null,"ts":"2026-12-16T02:31:17.000Z"},
 {"date":"2026-12-15","home":"vcu","away":"central-connecticut","neutral":false,"homeScore":67,"awayScore":38,"line":-27.0,"buy":4.0,"ts":"2026-12-16T02:01:07.000Z"},
-{"date":"2026-12-15","home":"wake-forest","away":"gardner-webb","neutral":false,"homeScore":96,"awayScore":61,"line":-28.5,"buy":4.0,"ts":"2026-12-16T04:01:46.000Z"}
+{"date":"2026-12-15","home":"wake-forest","away":"gardner-webb","neutral":false,"homeScore":96,"awayScore":61,"line":-28.5,"buy":4.0,"ts":"2026-12-16T04:01:46.000Z"},
+{"date":"2026-12-16","home":"jacksonville-st","away":"non-d1-opponent","neutral":false,"homeScore":93,"awayScore":50,"line":null,"ts":"2026-12-16T18:56:38.000Z"}
 ]
