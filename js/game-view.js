@@ -103,5 +103,28 @@ window.CBKGames = (function () {
     });
   }
 
-  return { lineHTML: lineHTML, probHTML: probHTML, adjustmentTip: adjustmentTip, combinedRating: combinedRating, sortBestFirst: sortBestFirst };
+  // "Best games" score: the two teams' combined rating minus SPREAD_WEIGHT points for every point of predicted margin,
+  // so two good teams in a toss-up outrank one great team against a weak one. Null when a team is unrated.
+  var SPREAD_WEIGHT = 2;
+  function gameScore(model, g) {
+    var c = combinedRating(model, g);
+    if (c === null) return null;
+    return c - SPREAD_WEIGHT * Math.abs(model.exactMargin(g));
+  }
+
+  // Highest game score first; unrated games last; ties fall back to the combined-rating order.
+  function sortByScore(model, games) {
+    var base = sortBestFirst(model, games), rank = new Map();
+    base.forEach(function (g, i) { rank.set(g, i); });
+    return base.slice().sort(function (x, y) {
+      var sx = gameScore(model, x), sy = gameScore(model, y);
+      if (sx === null && sy !== null) return 1;
+      if (sy === null && sx !== null) return -1;
+      if (sx !== null && sy !== null && Math.abs(sx - sy) > 1e-9) return sy - sx;
+      return rank.get(x) - rank.get(y);
+    });
+  }
+
+  return { lineHTML: lineHTML, probHTML: probHTML, adjustmentTip: adjustmentTip, combinedRating: combinedRating, sortBestFirst: sortBestFirst,
+           gameScore: gameScore, sortByScore: sortByScore, SPREAD_WEIGHT: SPREAD_WEIGHT };
 })();

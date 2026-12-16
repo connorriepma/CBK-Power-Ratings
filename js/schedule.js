@@ -89,14 +89,17 @@
     if (c === null) return '';
     var h = model.current[C.teamKey(g.home)], a = model.current[C.teamKey(g.away)];
     function r(v) { return C.fmtRating(C.roundHalf(v)); }   // same half-point rounding as the Ratings page
-    return ' title="' + esc('Combined rating: ' + r(c) + ' (' + g.home + ' ' + r(h) + ' + ' + g.away + ' ' + r(a) + ')') + '"';
+    var s = Games.gameScore(model, g);
+    return ' title="' + esc('Combined rating: ' + r(c) + ' (' + g.home + ' ' + r(h) + ' + ' + g.away + ' ' + r(a) + ')' +
+      '\nGame score: ' + s.toFixed(1) + ' (combined rating \u2212 ' + Games.SPREAD_WEIGHT + ' \u00d7 predicted spread)') + '"';
   }
 
   // The day's order: best games first (combined rating, the default), smallest predicted spread first, or by tip time.
   // Games the choice cannot rank (no rating, no confirmed time) go last, in best-first order.
   function sortDay(games) {
-    var best = Games.sortBestFirst(model, games), mode = sortBy.value;
-    if (mode === 'best') return best;
+    var best = Games.sortByScore(model, games), mode = sortBy.value;
+    if (mode === 'blend') return best;
+    if (mode === 'best') return Games.sortBestFirst(model, games);
     var rank = {};
     best.forEach(function (g, i) { rank[g.id] = i; });
     function key(g) {
