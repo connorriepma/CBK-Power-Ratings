@@ -30285,6 +30285,23 @@
    }
   }
  },
+ "2026-12-15_central-arkansas_east-texas-a-m": {
+  "away": "east-texas-a-m",
+  "date": "2026-12-15",
+  "home": "central-arkansas",
+  "lines": {
+   "Bovada": {
+    "open": -12.0,
+    "spread": -12.0,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-15_central-connecticut_vcu": {
   "away": "central-connecticut",
   "date": "2026-12-15",
