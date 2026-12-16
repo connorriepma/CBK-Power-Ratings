@@ -419,6 +419,26 @@
   "savedAt": "2026-12-15T23:45:08Z",
   "start": "2026-12-16T00:00:00.000Z"
  },
+ "2026-12-15_new-mexico-st_pacific": {
+  "away": "pacific",
+  "date": "2026-12-15",
+  "home": "new-mexico-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -2.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -2.5,
+    "total": 141.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T01:00:51Z",
+  "start": "2026-12-16T01:30:00.000Z"
+ },
  "2026-12-15_ohio-st_stony-brook": {
   "away": "stony-brook",
   "date": "2026-12-15",
