@@ -30285,6 +30285,23 @@
    }
   }
  },
+ "2026-12-15_austin-peay_seattle": {
+  "away": "austin-peay",
+  "date": "2026-12-15",
+  "home": "seattle",
+  "lines": {
+   "Bovada": {
+    "open": -14.0,
+    "spread": -14.5,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -15.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-15_byu_weber-st": {
   "away": "weber-st",
   "date": "2026-12-15",
