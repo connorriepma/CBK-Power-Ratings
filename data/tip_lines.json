@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T00:00:24Z",
+  "savedAt": "2026-12-16T00:15:27Z",
   "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_central-connecticut_vcu": {
@@ -226,7 +226,7 @@
   "lines": {
    "Bovada": {
     "open": -34.5,
-    "spread": -35.0,
+    "spread": -35.5,
     "total": 136.5
    },
    "Draft Kings": {
@@ -236,7 +236,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T00:00:24Z",
+  "savedAt": "2026-12-16T00:15:27Z",
   "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_mississippi-st_mississippi-valley-st": {
@@ -256,7 +256,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T00:00:24Z",
+  "savedAt": "2026-12-16T00:15:27Z",
   "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_monmouth_siena": {
