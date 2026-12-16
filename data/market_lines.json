@@ -30268,6 +30268,23 @@
    }
   }
  },
+ "2026-12-15_auburn_middle-tennessee": {
+  "away": "middle-tennessee",
+  "date": "2026-12-15",
+  "home": "auburn",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -22.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -22.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-15_campbell_duke": {
   "away": "campbell",
   "date": "2026-12-15",
@@ -30333,6 +30350,23 @@
     "open": -13.5,
     "spread": -13.5,
     "total": 136.5
+   }
+  }
+ },
+ "2026-12-15_creighton_mount-st-mary-s": {
+  "away": "mount-st-mary-s",
+  "date": "2026-12-15",
+  "home": "creighton",
+  "lines": {
+   "Bovada": {
+    "open": -32.5,
+    "spread": -31.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -31.5,
+    "total": 150.5
    }
   }
  },
@@ -30421,6 +30455,23 @@
    }
   }
  },
+ "2026-12-15_florida-a-m_saint-louis": {
+  "away": "florida-a-m",
+  "date": "2026-12-15",
+  "home": "saint-louis",
+  "lines": {
+   "Bovada": {
+    "open": -41.5,
+    "spread": -39.0,
+    "total": 158.5
+   },
+   "Draft Kings": {
+    "open": -39.5,
+    "spread": -39.5,
+    "total": 158.5
+   }
+  }
+ },
  "2026-12-15_high-point_north-carolina-central": {
   "away": "north-carolina-central",
   "date": "2026-12-15",
@@ -30469,6 +30520,23 @@
     "open": -34.5,
     "spread": -35.5,
     "total": 136.5
+   }
+  }
+ },
+ "2026-12-15_little-rock_milwaukee": {
+  "away": "milwaukee",
+  "date": "2026-12-15",
+  "home": "little-rock",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.0,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -4.5,
+    "total": 152.5
    }
   }
  },
@@ -30588,6 +30656,18 @@
     "open": -22.5,
     "spread": -20.5,
     "total": 130.5
+   }
+  }
+ },
+ "2026-12-15_st-thomas_uc-san-diego": {
+  "away": "uc-san-diego",
+  "date": "2026-12-15",
+  "home": "st-thomas",
+  "lines": {
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 155.5
    }
   }
  }
