@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T22:28:55Z",
+  "savedAt": "2026-12-16T22:43:55Z",
   "start": "2026-12-16T23:00:00.000Z"
  },
  "2026-12-16_columbia_norfolk-st": {
@@ -31,12 +31,12 @@
    },
    "Draft Kings": {
     "open": -13.5,
-    "spread": -10.5,
+    "spread": -11.5,
     "total": 144.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T22:28:55Z",
+  "savedAt": "2026-12-16T22:43:55Z",
   "start": "2026-12-16T23:00:00.000Z"
  },
  "2026-12-16_georgia_west-georgia": {
@@ -51,12 +51,12 @@
    },
    "Draft Kings": {
     "open": -31.5,
-    "spread": -27.5,
+    "spread": -28.5,
     "total": 163.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T22:28:55Z",
+  "savedAt": "2026-12-16T22:43:55Z",
   "start": "2026-12-16T23:00:00.000Z"
  }
 }
