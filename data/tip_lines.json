@@ -51,12 +51,12 @@
    },
    "Draft Kings": {
     "open": 7.5,
-    "spread": 8.5,
+    "spread": 7.5,
     "total": 176.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_alcorn-st_miami": {
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_ball-st_ohio": {
@@ -91,12 +91,12 @@
    },
    "Draft Kings": {
     "open": 4.5,
-    "spread": 4.5,
+    "spread": 5.5,
     "total": 152.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_bowling-green_miami-oh": {
@@ -116,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_butler_usc-upstate": {
@@ -136,7 +136,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_canisius_syracuse": {
@@ -156,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_charleston-southern_north-florida": {
@@ -176,8 +176,28 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
+ },
+ "2026-12-16_chattanooga_south-carolina-st": {
+  "away": "south-carolina-st",
+  "date": "2026-12-16",
+  "home": "chattanooga",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 144.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T23:59:33Z",
+  "start": "2026-12-17T00:30:00.000Z"
  },
  "2026-12-16_coastal-carolina_georgia-southern": {
   "away": "coastal-carolina",
@@ -196,7 +216,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_columbia_norfolk-st": {
@@ -256,7 +276,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_fiu_ucf": {
@@ -271,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_florida-st_jacksonville": {
@@ -291,7 +311,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_georgetown_sacred-heart": {
@@ -331,7 +351,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_georgia_west-georgia": {
@@ -354,6 +374,26 @@
   "savedAt": "2026-12-16T22:59:12Z",
   "start": "2026-12-16T23:00:00.000Z"
  },
+ "2026-12-16_lipscomb_western-kentucky": {
+  "away": "lipscomb",
+  "date": "2026-12-16",
+  "home": "western-kentucky",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -14.5,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -15.5,
+    "total": 161.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T23:59:33Z",
+  "start": "2026-12-17T00:30:00.000Z"
+ },
  "2026-12-16_marshall_old-dominion": {
   "away": "old-dominion",
   "date": "2026-12-16",
@@ -371,7 +411,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_maryland-eastern-shore_saint-joseph-s": {
@@ -386,7 +426,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_northern-arizona_west-virginia": {
@@ -406,7 +446,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_oakland_toledo": {
@@ -426,7 +466,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_penn-st_ut-martin": {
@@ -461,7 +501,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_rutgers_saint-peter-s": {
@@ -496,7 +536,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  },
  "2026-12-16_stetson_wright-st": {
@@ -516,7 +556,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:53:50Z",
+  "savedAt": "2026-12-16T23:59:33Z",
   "start": "2026-12-17T00:00:00.000Z"
  }
 }
