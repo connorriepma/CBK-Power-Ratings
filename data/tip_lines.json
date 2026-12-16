@@ -19,6 +19,26 @@
   "savedAt": "2026-12-15T23:45:08Z",
   "start": "2026-12-16T00:00:00.000Z"
  },
+ "2026-12-15_central-arkansas_east-texas-a-m": {
+  "away": "east-texas-a-m",
+  "date": "2026-12-15",
+  "home": "central-arkansas",
+  "lines": {
+   "Bovada": {
+    "open": -12.0,
+    "spread": -12.0,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 143.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T00:00:08Z",
+  "start": "2026-12-16T00:30:00.000Z"
+ },
  "2026-12-15_central-connecticut_vcu": {
   "away": "central-connecticut",
   "date": "2026-12-15",
@@ -198,6 +218,46 @@
   "phase": "pre",
   "savedAt": "2026-12-15T23:45:08Z",
   "start": "2026-12-16T00:00:00.000Z"
+ },
+ "2026-12-15_incarnate-word_texas-tech": {
+  "away": "incarnate-word",
+  "date": "2026-12-15",
+  "home": "texas-tech",
+  "lines": {
+   "Bovada": {
+    "open": -34.5,
+    "spread": -35.0,
+    "total": 136.5
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -35.5,
+    "total": 136.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T00:00:08Z",
+  "start": "2026-12-16T00:30:00.000Z"
+ },
+ "2026-12-15_mississippi-st_mississippi-valley-st": {
+  "away": "mississippi-valley-st",
+  "date": "2026-12-15",
+  "home": "mississippi-st",
+  "lines": {
+   "Bovada": {
+    "open": -32.0,
+    "spread": -30.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -30.5,
+    "total": 148.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-16T00:00:08Z",
+  "start": "2026-12-16T00:30:00.000Z"
  },
  "2026-12-15_monmouth_siena": {
   "away": "siena",
