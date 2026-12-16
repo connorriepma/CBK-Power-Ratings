@@ -30540,6 +30540,23 @@
    }
   }
  },
+ "2026-12-15_jackson-st_tulsa": {
+  "away": "jackson-st",
+  "date": "2026-12-15",
+  "home": "tulsa",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -22.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -22.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-15_little-rock_milwaukee": {
   "away": "milwaukee",
   "date": "2026-12-15",
