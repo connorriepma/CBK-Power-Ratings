@@ -30285,6 +30285,40 @@
    }
   }
  },
+ "2026-12-15_byu_weber-st": {
+  "away": "weber-st",
+  "date": "2026-12-15",
+  "home": "byu",
+  "lines": {
+   "Bovada": {
+    "open": -33.5,
+    "spread": -34.0,
+    "total": 172.5
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -33.5,
+    "total": 171.5
+   }
+  }
+ },
+ "2026-12-15_cal-poly_colorado": {
+  "away": "cal-poly",
+  "date": "2026-12-15",
+  "home": "colorado",
+  "lines": {
+   "Bovada": {
+    "open": -16.5,
+    "spread": -17.0,
+    "total": 158.5
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -17.5,
+    "total": 157.5
+   }
+  }
+ },
  "2026-12-15_campbell_duke": {
   "away": "campbell",
   "date": "2026-12-15",
@@ -30489,6 +30523,23 @@
    }
   }
  },
+ "2026-12-15_gardner-webb_wake-forest": {
+  "away": "gardner-webb",
+  "date": "2026-12-15",
+  "home": "wake-forest",
+  "lines": {
+   "Bovada": {
+    "open": -30.5,
+    "spread": -28.5,
+    "total": 146.0
+   },
+   "Draft Kings": {
+    "open": -28.5,
+    "spread": -29.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-15_high-point_north-carolina-central": {
   "away": "north-carolina-central",
   "date": "2026-12-15",
@@ -30690,6 +30741,23 @@
     "open": -28.5,
     "spread": -27.5,
     "total": 147.5
+   }
+  }
+ },
+ "2026-12-15_omaha_sam-houston-st": {
+  "away": "sam-houston-st",
+  "date": "2026-12-15",
+  "home": "omaha",
+  "lines": {
+   "Bovada": {
+    "open": 5.5,
+    "spread": 7.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 6.5,
+    "total": 149.5
    }
   }
  },
