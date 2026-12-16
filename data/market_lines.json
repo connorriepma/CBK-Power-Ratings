@@ -30268,6 +30268,23 @@
    }
   }
  },
+ "2026-12-15_campbell_duke": {
+  "away": "campbell",
+  "date": "2026-12-15",
+  "home": "duke",
+  "lines": {
+   "Bovada": {
+    "open": -34.5,
+    "spread": -31.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": -35.5,
+    "spread": -31.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-15_central-connecticut_vcu": {
   "away": "central-connecticut",
   "date": "2026-12-15",
@@ -30299,6 +30316,91 @@
     "open": -13.5,
     "spread": -13.5,
     "total": 136.5
+   }
+  }
+ },
+ "2026-12-15_dayton_ut-rio-grande-valley": {
+  "away": "ut-rio-grande-valley",
+  "date": "2026-12-15",
+  "home": "dayton",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -13.5,
+    "total": 140.5
+   }
+  }
+ },
+ "2026-12-15_delaware-st_uconn": {
+  "away": "delaware-st",
+  "date": "2026-12-15",
+  "home": "uconn",
+  "lines": {
+   "Bovada": {
+    "open": -43.5,
+    "spread": -42.5,
+    "total": 139.0
+   },
+   "Draft Kings": {
+    "open": -42.5,
+    "spread": -42.5,
+    "total": 139.5
+   }
+  }
+ },
+ "2026-12-15_delaware_duquesne": {
+  "away": "delaware",
+  "date": "2026-12-15",
+  "home": "duquesne",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -8.0,
+    "total": 135.5
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -8.5,
+    "total": 135.5
+   }
+  }
+ },
+ "2026-12-15_drexel_pittsburgh": {
+  "away": "drexel",
+  "date": "2026-12-15",
+  "home": "pittsburgh",
+  "lines": {
+   "Bovada": {
+    "open": -20.0,
+    "spread": -20.5,
+    "total": 140.0
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -20.5,
+    "total": 139.5
+   }
+  }
+ },
+ "2026-12-15_east-tennessee-st_northern-kentucky": {
+  "away": "northern-kentucky",
+  "date": "2026-12-15",
+  "home": "east-tennessee-st",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -8.5,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -8.5,
+    "total": 148.5
    }
   }
  },
@@ -30401,6 +30503,23 @@
     "open": -28.5,
     "spread": -27.5,
     "total": 147.5
+   }
+  }
+ },
+ "2026-12-15_seton-hall_unc-greensboro": {
+  "away": "unc-greensboro",
+  "date": "2026-12-15",
+  "home": "seton-hall",
+  "lines": {
+   "Bovada": {
+    "open": -22.0,
+    "spread": -20.5,
+    "total": 130.5
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -20.5,
+    "total": 130.5
    }
   }
  }
