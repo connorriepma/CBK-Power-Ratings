@@ -30858,6 +30858,23 @@
    }
   }
  },
+ "2026-12-16_akron_buffalo": {
+  "away": "akron",
+  "date": "2026-12-16",
+  "home": "buffalo",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 4.0,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 4.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-16_columbia_norfolk-st": {
   "away": "norfolk-st",
   "date": "2026-12-16",
@@ -30872,6 +30889,40 @@
     "open": -13.5,
     "spread": -11.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-16_dartmouth_temple": {
+  "away": "dartmouth",
+  "date": "2026-12-16",
+  "home": "temple",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -10.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -10.5,
+    "total": 147.5
+   }
+  }
+ },
+ "2026-12-16_georgetown_sacred-heart": {
+  "away": "sacred-heart",
+  "date": "2026-12-16",
+  "home": "georgetown",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -22.0,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -21.5,
+    "spread": -21.5,
+    "total": 160.5
    }
   }
  },
@@ -30906,6 +30957,23 @@
     "open": -7.5,
     "spread": -9.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-16_rutgers_saint-peter-s": {
+  "away": "saint-peter-s",
+  "date": "2026-12-16",
+  "home": "rutgers",
+  "lines": {
+   "Bovada": {
+    "open": -23.5,
+    "spread": -22.0,
+    "total": 136.5
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -21.5,
+    "total": 135.5
    }
   }
  }
