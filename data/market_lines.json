@@ -30909,6 +30909,40 @@
    }
   }
  },
+ "2026-12-16_alcorn-st_miami": {
+  "away": "alcorn-st",
+  "date": "2026-12-16",
+  "home": "miami",
+  "lines": {
+   "Bovada": {
+    "open": -47.5,
+    "spread": -46.5,
+    "total": 160.5
+   },
+   "Draft Kings": {
+    "open": -46.5,
+    "spread": -47.5,
+    "total": 161.5
+   }
+  }
+ },
+ "2026-12-16_ball-st_ohio": {
+  "away": "ohio",
+  "date": "2026-12-16",
+  "home": "ball-st",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 5.0,
+    "total": 153.0
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 5.5,
+    "total": 152.5
+   }
+  }
+ },
  "2026-12-16_bowling-green_miami-oh": {
   "away": "miami-oh",
   "date": "2026-12-16",
@@ -31122,6 +31156,23 @@
     "open": -31.5,
     "spread": -28.5,
     "total": 163.5
+   }
+  }
+ },
+ "2026-12-16_lipscomb_western-kentucky": {
+  "away": "lipscomb",
+  "date": "2026-12-16",
+  "home": "western-kentucky",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -14.5,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -15.5,
+    "total": 161.5
    }
   }
  },
