@@ -30977,6 +30977,23 @@
    }
   }
  },
+ "2026-12-16_boise-st_utah-valley": {
+  "away": "utah-valley",
+  "date": "2026-12-16",
+  "home": "boise-st",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -16.5,
+    "total": 162.0
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -16.5,
+    "total": 162.5
+   }
+  }
+ },
  "2026-12-16_bowling-green_miami-oh": {
   "away": "miami-oh",
   "date": "2026-12-16",
