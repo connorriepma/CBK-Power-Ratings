@@ -73,11 +73,11 @@
  "2026-12-16|Jacksonville St|Non D1 Opponent": "2026-12-16T17:00:00.000Z",
  "2026-12-16|Lipscomb|Western Kentucky": "2026-12-17T00:30:00.000Z",
  "2026-12-16|Long Island|Louisville": "2026-12-17T02:00:00.000Z",
- "2026-12-16|Louisiana Tech|Troy": "2026-12-17T01:30:00.000Z",
+ "2026-12-16|Louisiana Tech|Troy": "2026-12-17T02:00:00.000Z",
  "2026-12-16|Louisiana|Louisiana Monroe": "2026-12-17T01:00:00.000Z",
  "2026-12-16|Marshall|Old Dominion": "2026-12-17T00:00:00.000Z",
  "2026-12-16|Maryland Eastern Shore|Saint Joseph's": "2026-12-17T00:00:00.000Z",
- "2026-12-16|Memphis|Texas": "2026-12-17T02:00:00.000Z",
+ "2026-12-16|Memphis|Texas": "2026-12-17T02:10:00.000Z",
  "2026-12-16|Mercyhurst|Northwestern": "2026-12-17T01:00:00.000Z",
  "2026-12-16|Minnesota|Texas Southern": "2026-12-17T01:30:00.000Z",
  "2026-12-16|Morehead St|Tennessee": "2026-12-17T01:00:00.000Z",
@@ -1770,5 +1770,11 @@
  "2027-02-13|UCLA|USC": "2027-02-13T22:30:00.000Z",
  "2027-02-13|USC Upstate|Winthrop": "2027-02-13T19:00:00.000Z",
  "2027-02-14|Creighton|Seton Hall": "2027-02-14T20:00:00.000Z",
- "2027-02-14|Ohio St|Washington": "2027-02-14T18:00:00.000Z"
+ "2027-02-14|Ohio St|Washington": "2027-02-14T18:00:00.000Z",
+ "2027-02-15|Alcorn St|Florida A&M": "2027-02-15T23:00:00.000Z",
+ "2027-02-15|Coppin St|South Carolina St": "2027-02-16T00:00:00.000Z",
+ "2027-02-15|East Texas A&M|SE Louisiana": "2027-02-16T00:00:00.000Z",
+ "2027-02-15|Lamar|UT Rio Grande Valley": "2027-02-16T00:00:00.000Z",
+ "2027-02-15|Louisville|Virginia": "2027-02-16T00:00:00.000Z",
+ "2027-02-15|Maryland Eastern Shore|Norfolk St": "2027-02-16T00:00:00.000Z"
 }
