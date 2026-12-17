@@ -31416,6 +31416,23 @@
    }
   }
  },
+ "2026-12-16_san-francisco_texas-st": {
+  "away": "san-francisco",
+  "date": "2026-12-16",
+  "home": "texas-st",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -8.5,
+    "total": 137.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -8.5,
+    "total": 137.5
+   }
+  }
+ },
  "2026-12-16_st-bonaventure_ualbany": {
   "away": "ualbany",
   "date": "2026-12-16",
