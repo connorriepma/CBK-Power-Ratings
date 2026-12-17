@@ -544,5 +544,70 @@
   "line": 15.5,
   "modelLine": 11,
   "ts": "2026-12-16T02:02:00.000Z"
+ },
+ {
+  "id": "2026-12-18_colorado-st_nevada_colorado-st",
+  "gameId": "2026-12-18_colorado-st_nevada",
+  "date": "2026-12-18",
+  "home": "Colorado St",
+  "away": "Nevada",
+  "neutral": true,
+  "pick": "Colorado St",
+  "type": "spread",
+  "line": 5.5,
+  "modelLine": 3,
+  "ts": "2026-12-17T23:16:00.000Z"
+ },
+ {
+  "id": "2026-12-18_charleston_northern-colorado_northern-colorado",
+  "gameId": "2026-12-18_charleston_northern-colorado",
+  "date": "2026-12-18",
+  "home": "Charleston",
+  "away": "Northern Colorado",
+  "neutral": false,
+  "pick": "Northern Colorado",
+  "type": "spread",
+  "line": 11.5,
+  "modelLine": 5,
+  "ts": "2026-12-17T23:16:00.000Z"
+ },
+ {
+  "id": "2026-12-18_campbell_east-carolina_campbell",
+  "gameId": "2026-12-18_campbell_east-carolina",
+  "date": "2026-12-18",
+  "home": "East Carolina",
+  "away": "Campbell",
+  "neutral": false,
+  "pick": "Campbell",
+  "type": "spread",
+  "line": 1.5,
+  "modelLine": -1,
+  "ts": "2026-12-17T23:16:00.000Z"
+ },
+ {
+  "id": "2026-12-18_uc-riverside_utah-tech_utah-tech",
+  "gameId": "2026-12-18_uc-riverside_utah-tech",
+  "date": "2026-12-18",
+  "home": "UC Riverside",
+  "away": "Utah Tech",
+  "neutral": false,
+  "pick": "Utah Tech",
+  "type": "spread",
+  "line": 4.5,
+  "modelLine": 1.5,
+  "ts": "2026-12-17T23:16:00.000Z"
+ },
+ {
+  "id": "2026-12-18_new-mexico_uc-irvine_uc-irvine",
+  "gameId": "2026-12-18_new-mexico_uc-irvine",
+  "date": "2026-12-18",
+  "home": "UC Irvine",
+  "away": "New Mexico",
+  "neutral": false,
+  "pick": "UC Irvine",
+  "type": "spread",
+  "line": 4.5,
+  "modelLine": 1,
+  "ts": "2026-12-17T23:16:00.000Z"
  }
 ]
