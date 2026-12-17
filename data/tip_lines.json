@@ -59,21 +59,6 @@
   "savedAt": "2026-12-17T01:15:37Z",
   "start": "2026-12-17T01:30:00.000Z"
  },
- "2026-12-16_louisiana_louisiana-monroe": {
-  "away": "louisiana-monroe",
-  "date": "2026-12-16",
-  "home": "louisiana",
-  "lines": {
-   "Draft Kings": {
-    "open": -9.5,
-    "spread": -10.5,
-    "total": 131.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T00:45:10Z",
-  "start": "2026-12-17T01:00:00.000Z"
- },
  "2026-12-16_memphis_texas": {
   "away": "memphis",
   "date": "2026-12-16",
@@ -93,26 +78,6 @@
   "phase": "pre",
   "savedAt": "2026-12-17T01:45:48Z",
   "start": "2026-12-17T02:00:00.000Z"
- },
- "2026-12-16_mercyhurst_northwestern": {
-  "away": "mercyhurst",
-  "date": "2026-12-16",
-  "home": "northwestern",
-  "lines": {
-   "Bovada": {
-    "open": -16.5,
-    "spread": -16.5,
-    "total": 133.5
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -15.5,
-    "total": 134.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T00:45:10Z",
-  "start": "2026-12-17T01:00:00.000Z"
  },
  "2026-12-16_minnesota_texas-southern": {
   "away": "texas-southern",
@@ -134,26 +99,6 @@
   "savedAt": "2026-12-17T01:15:37Z",
   "start": "2026-12-17T01:30:00.000Z"
  },
- "2026-12-16_north-texas_winthrop": {
-  "away": "winthrop",
-  "date": "2026-12-16",
-  "home": "north-texas",
-  "lines": {
-   "Bovada": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 158.5
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 157.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T00:45:10Z",
-  "start": "2026-12-17T01:00:00.000Z"
- },
  "2026-12-16_oregon_southern": {
   "away": "southern",
   "date": "2026-12-16",
@@ -171,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T03:01:11Z",
+  "savedAt": "2026-12-17T03:16:18Z",
   "start": "2026-12-17T03:30:00.000Z"
  },
  "2026-12-16_portland_utah": {
