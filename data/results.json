@@ -2357,5 +2357,6 @@
 {"date":"2026-12-15","home":"wake-forest","away":"gardner-webb","neutral":false,"homeScore":96,"awayScore":61,"line":-28.5,"buy":4.0,"ts":"2026-12-16T04:01:46.000Z"},
 {"date":"2026-12-16","home":"arkansas-pine-bluff","away":"non-d1-opponent","neutral":false,"homeScore":128,"awayScore":70,"line":null,"ts":"2026-12-16T19:11:55.000Z"},
 {"date":"2026-12-16","home":"jacksonville-st","away":"non-d1-opponent","neutral":false,"homeScore":93,"awayScore":50,"line":null,"ts":"2026-12-16T18:56:38.000Z"},
-{"date":"2026-12-16","home":"rice","away":"non-d1-opponent","neutral":false,"homeScore":74,"awayScore":64,"line":null,"ts":"2026-12-16T19:11:55.000Z"}
+{"date":"2026-12-16","home":"rice","away":"non-d1-opponent","neutral":false,"homeScore":74,"awayScore":64,"line":null,"ts":"2026-12-16T19:11:55.000Z"},
+{"date":"2026-12-16","home":"umass-lowell","away":"non-d1-opponent","neutral":false,"homeScore":133,"awayScore":56,"line":null,"ts":"2026-12-17T00:45:02.000Z"}
 ]
