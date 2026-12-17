@@ -139,6 +139,26 @@
   "savedAt": "2026-12-17T00:45:10Z",
   "start": "2026-12-17T01:00:00.000Z"
  },
+ "2026-12-16_boise-st_utah-valley": {
+  "away": "utah-valley",
+  "date": "2026-12-16",
+  "home": "boise-st",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -16.5,
+    "total": 162.0
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -16.5,
+    "total": 162.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-17T01:30:49Z",
+  "start": "2026-12-17T02:00:00.000Z"
+ },
  "2026-12-16_bowling-green_miami-oh": {
   "away": "miami-oh",
   "date": "2026-12-16",
@@ -394,6 +414,26 @@
   "savedAt": "2026-12-17T00:29:54Z",
   "start": "2026-12-17T00:30:00.000Z"
  },
+ "2026-12-16_long-island_louisville": {
+  "away": "long-island",
+  "date": "2026-12-16",
+  "home": "louisville",
+  "lines": {
+   "Bovada": {
+    "open": -32.5,
+    "spread": -34.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -34.5,
+    "total": 148.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-17T01:30:49Z",
+  "start": "2026-12-17T02:00:00.000Z"
+ },
  "2026-12-16_louisiana-tech_troy": {
   "away": "louisiana-tech",
   "date": "2026-12-16",
@@ -463,6 +503,26 @@
   "phase": "pre",
   "savedAt": "2026-12-16T23:59:52Z",
   "start": "2026-12-17T00:00:00.000Z"
+ },
+ "2026-12-16_memphis_texas": {
+  "away": "memphis",
+  "date": "2026-12-16",
+  "home": "texas",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 159.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-17T01:30:49Z",
+  "start": "2026-12-17T02:00:00.000Z"
  },
  "2026-12-16_mercyhurst_northwestern": {
   "away": "mercyhurst",
@@ -604,25 +664,25 @@
   "savedAt": "2026-12-17T00:45:10Z",
   "start": "2026-12-17T01:00:00.000Z"
  },
- "2026-12-16_penn-st_ut-martin": {
-  "away": "ut-martin",
+ "2026-12-16_portland_utah": {
+  "away": "portland",
   "date": "2026-12-16",
-  "home": "penn-st",
+  "home": "utah",
   "lines": {
    "Bovada": {
-    "open": -7.5,
-    "spread": -9.0,
-    "total": 148.0
+    "open": -11.5,
+    "spread": -11.5,
+    "total": 151.0
    },
    "Draft Kings": {
-    "open": -7.5,
-    "spread": -9.5,
-    "total": 149.5
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 151.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-16T23:29:49Z",
-  "start": "2026-12-16T23:30:00.000Z"
+  "savedAt": "2026-12-17T01:30:49Z",
+  "start": "2026-12-17T02:00:00.000Z"
  },
  "2026-12-16_queens_unc-asheville": {
   "away": "unc-asheville",
