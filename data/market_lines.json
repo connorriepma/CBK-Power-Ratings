@@ -31244,6 +31244,23 @@
    }
   }
  },
+ "2026-12-16_long-island_louisville": {
+  "away": "long-island",
+  "date": "2026-12-16",
+  "home": "louisville",
+  "lines": {
+   "Bovada": {
+    "open": -32.5,
+    "spread": -34.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -34.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-16_louisiana_louisiana-monroe": {
   "away": "louisiana-monroe",
   "date": "2026-12-16",
@@ -31418,6 +31435,23 @@
     "open": -7.5,
     "spread": -9.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-16_portland_utah": {
+  "away": "portland",
+  "date": "2026-12-16",
+  "home": "utah",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -11.5,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 151.5
    }
   }
  },
