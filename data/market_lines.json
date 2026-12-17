@@ -30926,6 +30926,23 @@
    }
   }
  },
+ "2026-12-16_arkansas-st_south-alabama": {
+  "away": "south-alabama",
+  "date": "2026-12-16",
+  "home": "arkansas-st",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 159.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 158.5
+   }
+  }
+ },
  "2026-12-16_ball-st_ohio": {
   "away": "ohio",
   "date": "2026-12-16",
@@ -30940,6 +30957,23 @@
     "open": 4.5,
     "spread": 5.5,
     "total": 152.5
+   }
+  }
+ },
+ "2026-12-16_bellarmine_southern-indiana": {
+  "away": "bellarmine",
+  "date": "2026-12-16",
+  "home": "southern-indiana",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 2.5,
+    "total": 137.5
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 1.5,
+    "total": 137.5
    }
   }
  },
@@ -31008,6 +31042,23 @@
     "open": -4.5,
     "spread": -2.5,
     "total": 165.5
+   }
+  }
+ },
+ "2026-12-16_chattanooga_south-carolina-st": {
+  "away": "south-carolina-st",
+  "date": "2026-12-16",
+  "home": "chattanooga",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 144.5
    }
   }
  },
@@ -31205,6 +31256,23 @@
    }
   }
  },
+ "2026-12-16_morehead-st_tennessee": {
+  "away": "morehead-st",
+  "date": "2026-12-16",
+  "home": "tennessee",
+  "lines": {
+   "Bovada": {
+    "open": -32.5,
+    "spread": -32.0,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": -30.5,
+    "spread": -31.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-16_northern-arizona_west-virginia": {
   "away": "northern-arizona",
   "date": "2026-12-16",
@@ -31236,6 +31304,23 @@
     "open": -6.5,
     "spread": -5.5,
     "total": 155.5
+   }
+  }
+ },
+ "2026-12-16_oklahoma-st_oral-roberts": {
+  "away": "oral-roberts",
+  "date": "2026-12-16",
+  "home": "oklahoma-st",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -24.5,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -24.5,
+    "total": 159.5
    }
   }
  },
