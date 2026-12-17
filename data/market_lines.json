@@ -30857,5 +30857,39 @@
     "total": 155.5
    }
   }
+ },
+ "2026-12-16_columbia_norfolk-st": {
+  "away": "norfolk-st",
+  "date": "2026-12-16",
+  "home": "columbia",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -10.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -11.5,
+    "total": 144.5
+   }
+  }
+ },
+ "2026-12-16_georgia_west-georgia": {
+  "away": "west-georgia",
+  "date": "2026-12-16",
+  "home": "georgia",
+  "lines": {
+   "Bovada": {
+    "open": -31.5,
+    "spread": -29.5,
+    "total": 161.0
+   },
+   "Draft Kings": {
+    "open": -31.5,
+    "spread": -28.5,
+    "total": 163.5
+   }
+  }
  }
 }
