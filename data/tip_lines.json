@@ -1,162 +1,22 @@
 {
- "2026-12-16_boise-st_utah-valley": {
-  "away": "utah-valley",
-  "date": "2026-12-16",
-  "home": "boise-st",
+ "2026-12-17_illinois-st_murray-st": {
+  "away": "illinois-st",
+  "date": "2026-12-17",
+  "home": "murray-st",
   "lines": {
    "Bovada": {
-    "open": -15.5,
-    "spread": -16.5,
-    "total": 162.0
+    "open": -9.0,
+    "spread": -8.5,
+    "total": 152.0
    },
    "Draft Kings": {
-    "open": -15.5,
-    "spread": -16.5,
-    "total": 162.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T01:45:48Z",
-  "start": "2026-12-17T02:00:00.000Z"
- },
- "2026-12-16_long-island_louisville": {
-  "away": "long-island",
-  "date": "2026-12-16",
-  "home": "louisville",
-  "lines": {
-   "Bovada": {
-    "open": -32.5,
-    "spread": -34.5,
-    "total": 151.5
-   },
-   "Draft Kings": {
-    "open": -33.5,
-    "spread": -34.5,
-    "total": 148.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T01:45:48Z",
-  "start": "2026-12-17T02:00:00.000Z"
- },
- "2026-12-16_louisiana-tech_troy": {
-  "away": "louisiana-tech",
-  "date": "2026-12-16",
-  "home": "troy",
-  "lines": {
-   "Bovada": {
-    "open": 1.5,
-    "spread": 2.5,
-    "total": 132.0
-   },
-   "Draft Kings": {
-    "open": 1.5,
-    "spread": 3.5,
-    "total": 134.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T01:15:37Z",
-  "start": "2026-12-17T01:30:00.000Z"
- },
- "2026-12-16_memphis_texas": {
-  "away": "memphis",
-  "date": "2026-12-16",
-  "home": "texas",
-  "lines": {
-   "Bovada": {
-    "open": -15.5,
-    "spread": -15.5,
-    "total": 161.5
-   },
-   "Draft Kings": {
-    "open": -15.5,
-    "spread": -15.5,
-    "total": 159.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T01:45:48Z",
-  "start": "2026-12-17T02:00:00.000Z"
- },
- "2026-12-16_minnesota_texas-southern": {
-  "away": "texas-southern",
-  "date": "2026-12-16",
-  "home": "minnesota",
-  "lines": {
-   "Bovada": {
-    "open": -30.5,
-    "spread": -29.5,
-    "total": 147.5
-   },
-   "Draft Kings": {
-    "open": -29.5,
-    "spread": -29.5,
-    "total": 144.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T01:15:37Z",
-  "start": "2026-12-17T01:30:00.000Z"
- },
- "2026-12-16_oregon_southern": {
-  "away": "southern",
-  "date": "2026-12-16",
-  "home": "oregon",
-  "lines": {
-   "Bovada": {
-    "open": -29.5,
-    "spread": -28.5,
-    "total": 153.5
-   },
-   "Draft Kings": {
-    "open": -26.5,
-    "spread": -26.5,
-    "total": 153.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T03:16:18Z",
-  "start": "2026-12-17T03:30:00.000Z"
- },
- "2026-12-16_portland_utah": {
-  "away": "portland",
-  "date": "2026-12-16",
-  "home": "utah",
-  "lines": {
-   "Bovada": {
-    "open": -11.5,
-    "spread": -11.5,
-    "total": 151.0
-   },
-   "Draft Kings": {
-    "open": -10.5,
-    "spread": -11.5,
-    "total": 151.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T01:45:48Z",
-  "start": "2026-12-17T02:00:00.000Z"
- },
- "2026-12-16_san-francisco_texas-st": {
-  "away": "san-francisco",
-  "date": "2026-12-16",
-  "home": "texas-st",
-  "lines": {
-   "Bovada": {
     "open": -9.5,
     "spread": -8.5,
-    "total": 137.5
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -8.5,
-    "total": 137.5
+    "total": 153.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T01:15:37Z",
-  "start": "2026-12-17T01:30:00.000Z"
+  "savedAt": "2026-12-17T22:34:20Z",
+  "start": "2026-12-17T23:00:00.000Z"
  }
 }
