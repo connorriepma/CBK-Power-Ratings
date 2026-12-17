@@ -31455,6 +31455,23 @@
    }
   }
  },
+ "2026-12-16_oregon_southern": {
+  "away": "southern",
+  "date": "2026-12-16",
+  "home": "oregon",
+  "lines": {
+   "Bovada": {
+    "open": -29.5,
+    "spread": -28.5,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -26.5,
+    "spread": -26.5,
+    "total": 153.5
+   }
+  }
+ },
  "2026-12-16_penn-st_ut-martin": {
   "away": "ut-martin",
   "date": "2026-12-16",
