@@ -31261,6 +31261,23 @@
    }
   }
  },
+ "2026-12-16_louisiana-tech_troy": {
+  "away": "louisiana-tech",
+  "date": "2026-12-16",
+  "home": "troy",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 132.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 3.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-16_louisiana_louisiana-monroe": {
   "away": "louisiana-monroe",
   "date": "2026-12-16",
