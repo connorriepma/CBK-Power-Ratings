@@ -31302,6 +31302,23 @@
    }
   }
  },
+ "2026-12-16_memphis_texas": {
+  "away": "memphis",
+  "date": "2026-12-16",
+  "home": "texas",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 159.5
+   }
+  }
+ },
  "2026-12-16_mercyhurst_northwestern": {
   "away": "mercyhurst",
   "date": "2026-12-16",
