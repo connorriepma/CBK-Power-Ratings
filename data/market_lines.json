@@ -30891,5 +30891,22 @@
     "total": 163.5
    }
   }
+ },
+ "2026-12-16_penn-st_ut-martin": {
+  "away": "ut-martin",
+  "date": "2026-12-16",
+  "home": "penn-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -9.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -9.5,
+    "total": 149.5
+   }
+  }
  }
 }
