@@ -31227,6 +31227,18 @@
    }
   }
  },
+ "2026-12-16_louisiana_louisiana-monroe": {
+  "away": "louisiana-monroe",
+  "date": "2026-12-16",
+  "home": "louisiana",
+  "lines": {
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -10.5,
+    "total": 131.5
+   }
+  }
+ },
  "2026-12-16_marshall_old-dominion": {
   "away": "old-dominion",
   "date": "2026-12-16",
@@ -31256,6 +31268,23 @@
    }
   }
  },
+ "2026-12-16_mercyhurst_northwestern": {
+  "away": "mercyhurst",
+  "date": "2026-12-16",
+  "home": "northwestern",
+  "lines": {
+   "Bovada": {
+    "open": -16.5,
+    "spread": -16.5,
+    "total": 133.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -15.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-16_morehead-st_tennessee": {
   "away": "morehead-st",
   "date": "2026-12-16",
@@ -31270,6 +31299,23 @@
     "open": -30.5,
     "spread": -31.5,
     "total": 143.5
+   }
+  }
+ },
+ "2026-12-16_north-texas_winthrop": {
+  "away": "winthrop",
+  "date": "2026-12-16",
+  "home": "north-texas",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 158.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 157.5
    }
   }
  },
