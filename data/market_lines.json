@@ -31285,6 +31285,23 @@
    }
   }
  },
+ "2026-12-16_minnesota_texas-southern": {
+  "away": "texas-southern",
+  "date": "2026-12-16",
+  "home": "minnesota",
+  "lines": {
+   "Bovada": {
+    "open": -30.5,
+    "spread": -29.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -29.5,
+    "spread": -29.5,
+    "total": 144.5
+   }
+  }
+ },
  "2026-12-16_morehead-st_tennessee": {
   "away": "morehead-st",
   "date": "2026-12-16",
