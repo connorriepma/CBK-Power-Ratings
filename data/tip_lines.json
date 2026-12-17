@@ -6,8 +6,8 @@
   "lines": {
    "Bovada": {
     "open": -20.5,
-    "spread": -20.5,
-    "total": 135.0
+    "spread": -21.0,
+    "total": 135.5
    },
    "Draft Kings": {
     "open": -21.5,
@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T23:34:57Z",
+  "savedAt": "2026-12-17T23:49:56Z",
   "start": "2026-12-18T00:00:00.000Z"
  },
  "2026-12-17_holy-cross_texas-a-m": {
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T23:34:57Z",
+  "savedAt": "2026-12-17T23:49:56Z",
   "start": "2026-12-18T00:00:00.000Z"
  },
  "2026-12-17_illinois-st_murray-st": {
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T23:34:57Z",
+  "savedAt": "2026-12-17T23:49:56Z",
   "start": "2026-12-18T00:00:00.000Z"
  },
  "2026-12-17_mount-st-mary-s_nebraska": {
@@ -86,7 +86,7 @@
   "lines": {
    "Bovada": {
     "open": -35.0,
-    "spread": -35.0,
+    "spread": -34.5,
     "total": 143.5
    },
    "Draft Kings": {
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T23:34:57Z",
+  "savedAt": "2026-12-17T23:49:56Z",
   "start": "2026-12-18T00:00:00.000Z"
  }
 }
