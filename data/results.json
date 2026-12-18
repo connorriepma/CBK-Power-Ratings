@@ -2427,6 +2427,8 @@
 {"date":"2026-12-17","home":"uc-davis","away":"idaho-st","neutral":false,"homeScore":83,"awayScore":58,"line":-6.0,"ts":"2026-12-18T04:06:31.000Z"},
 {"date":"2026-12-17","home":"wagner","away":"manhattan","neutral":false,"homeScore":71,"awayScore":81,"line":-1.5,"ot":1,"ts":"2026-12-18T02:36:05.000Z"},
 {"date":"2026-12-18","home":"arkansas-pine-bluff","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"},
+{"date":"2026-12-18","home":"charleston-southern","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":65,"line":null,"ts":"2026-12-18T21:06:08.000Z"},
 {"date":"2026-12-18","home":"illinois-chicago","away":"charlotte","neutral":false,"homeScore":63,"awayScore":67,"line":-1.5,"ts":"2026-12-18T19:50:21.000Z"},
+{"date":"2026-12-18","home":"loyola-chicago","away":"florida-atlantic","neutral":true,"homeScore":72,"awayScore":50,"line":-1.0,"ts":"2026-12-18T21:06:08.000Z"},
 {"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"}
 ]
