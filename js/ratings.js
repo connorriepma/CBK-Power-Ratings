@@ -8,11 +8,21 @@
 
   // Display order of the conference filter tabs.
   var CONFERENCES = [
-    'All Conferences', 'ACC', 'Big Ten', 'Big 12', 'SEC', 'Big East', 'Pac-12', 'A10', 'AAC',
+    'All Conferences', 'P6', 'Non-P6', 'ACC', 'Big Ten', 'Big 12', 'SEC', 'Big East', 'Pac-12', 'A10', 'AAC',
     'America East', 'ASUN', 'Big Sky', 'Big South', 'Big West', 'CAA', 'C-USA', 'Horizon', 'Ivy',
     'MAAC', 'MAC', 'MEAC', 'Missouri Valley', 'Mountain West', 'NEC', 'OVC', 'Patriot', 'Southern',
     'Southland', 'Summit League', 'Sun Belt', 'SWAC', 'UAC', 'WCC'
   ];
+
+  // Same six leagues the rest of the site treats as the power conferences.
+  var POWER_SIX = ['ACC', 'Big Ten', 'Big 12', 'SEC', 'Big East', 'Pac-12'];
+
+  function inSelection(t) {
+    if (selected === 'All Conferences') return true;
+    if (selected === 'P6') return POWER_SIX.indexOf(t.conference) >= 0;
+    if (selected === 'Non-P6') return POWER_SIX.indexOf(t.conference) < 0;
+    return t.conference === selected;
+  }
 
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
@@ -50,11 +60,9 @@
   }
 
   function renderRows() {
-    var list = teams.filter(function (t) {
-      return selected === 'All Conferences' || t.conference === selected;
-    });
+    var list = teams.filter(inSelection);
 
-    document.getElementById('conf-strip').textContent = selected;
+    document.getElementById('conf-strip').textContent = selected === 'P6' ? 'Power 6' : selected === 'Non-P6' ? 'Non-Power 6' : selected;
     document.getElementById('count').textContent = list.length + (list.length === 1 ? ' team' : ' teams');
 
     var any = model.records.any;
