@@ -31598,6 +31598,23 @@
    }
   }
  },
+ "2026-12-17_cleveland-st_oregon-st": {
+  "away": "cleveland-st",
+  "date": "2026-12-17",
+  "home": "oregon-st",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -22.0,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -22.5,
+    "total": 157.5
+   }
+  }
+ },
  "2026-12-17_coppin-st_liberty": {
   "away": "coppin-st",
   "date": "2026-12-17",
