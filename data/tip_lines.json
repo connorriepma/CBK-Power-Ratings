@@ -27,7 +27,7 @@
    "Bovada": {
     "open": -22.5,
     "spread": -22.0,
-    "total": 155.0
+    "total": 154.5
    },
    "Draft Kings": {
     "open": -23.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T02:06:07Z",
+  "savedAt": "2026-12-18T02:21:15Z",
   "start": "2026-12-18T02:30:00.000Z"
  },
  "2026-12-17_duke_grambling-st": {
@@ -78,26 +78,6 @@
   "phase": "pre",
   "savedAt": "2026-12-18T00:50:50Z",
   "start": "2026-12-18T01:00:00.000Z"
- },
- "2026-12-17_holy-cross_texas-a-m": {
-  "away": "holy-cross",
-  "date": "2026-12-17",
-  "home": "texas-a-m",
-  "lines": {
-   "Bovada": {
-    "open": -43.5,
-    "spread": -44.0,
-    "total": 165.0
-   },
-   "Draft Kings": {
-    "open": -41.5,
-    "spread": -43.5,
-    "total": 164.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T23:50:06Z",
-  "start": "2026-12-18T00:00:00.000Z"
  },
  "2026-12-17_houston-christian_nicholls": {
   "away": "nicholls",
