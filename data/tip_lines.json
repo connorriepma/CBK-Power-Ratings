@@ -16,27 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T21:06:21Z",
+  "savedAt": "2026-12-18T21:21:24Z",
   "start": "2026-12-18T21:30:00.000Z"
- },
- "2026-12-18_florida-atlantic_loyola-chicago": {
-  "away": "florida-atlantic",
-  "date": "2026-12-18",
-  "home": "loyola-chicago",
-  "lines": {
-   "Bovada": {
-    "open": -2.5,
-    "spread": -2.0,
-    "total": 149.0
-   },
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": -1.5,
-    "total": 149.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T18:45:09Z",
-  "start": "2026-12-18T19:00:00.000Z"
  }
 }
