@@ -31598,6 +31598,23 @@
    }
   }
  },
+ "2026-12-17_duke_grambling-st": {
+  "away": "grambling-st",
+  "date": "2026-12-17",
+  "home": "duke",
+  "lines": {
+   "Bovada": {
+    "open": -35.5,
+    "spread": -35.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -35.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-17_holy-cross_texas-a-m": {
   "away": "holy-cross",
   "date": "2026-12-17",
@@ -31612,6 +31629,23 @@
     "open": -41.5,
     "spread": -44.5,
     "total": 165.5
+   }
+  }
+ },
+ "2026-12-17_howard_north-carolina-a-t": {
+  "away": "north-carolina-a-t",
+  "date": "2026-12-17",
+  "home": "howard",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -6.5,
+    "total": 143.5
    }
   }
  },
