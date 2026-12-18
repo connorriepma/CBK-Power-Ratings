@@ -79,6 +79,26 @@
   "savedAt": "2026-12-17T23:50:06Z",
   "start": "2026-12-18T00:00:00.000Z"
  },
+ "2026-12-17_houston-christian_nicholls": {
+  "away": "nicholls",
+  "date": "2026-12-17",
+  "home": "houston-christian",
+  "lines": {
+   "Bovada": {
+    "open": -9.0,
+    "spread": -9.0,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -9.5,
+    "total": 143.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T01:05:56Z",
+  "start": "2026-12-18T01:30:00.000Z"
+ },
  "2026-12-17_howard_north-carolina-a-t": {
   "away": "north-carolina-a-t",
   "date": "2026-12-17",
