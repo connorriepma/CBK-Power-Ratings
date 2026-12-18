@@ -31818,5 +31818,22 @@
     "total": 143.5
    }
   }
+ },
+ "2026-12-18_charlotte_illinois-chicago": {
+  "away": "charlotte",
+  "date": "2026-12-18",
+  "home": "illinois-chicago",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 137.5
+   }
+  }
  }
 }
