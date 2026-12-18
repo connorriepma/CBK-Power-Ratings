@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_charleston_northern-colorado": {
@@ -51,28 +51,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
- },
- "2026-12-18_colorado-st_nevada": {
-  "away": "nevada",
-  "date": "2026-12-18",
-  "home": "colorado-st",
-  "lines": {
-   "Bovada": {
-    "open": 4.5,
-    "spread": 4.5,
-    "total": 149.0
-   },
-   "Draft Kings": {
-    "open": 5.5,
-    "spread": 4.5,
-    "total": 148.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T21:21:40Z",
-  "start": "2026-12-18T21:30:00.000Z"
  },
  "2026-12-18_davidson_drake": {
   "away": "drake",
@@ -91,7 +71,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_eastern-kentucky_south-dakota-st": {
@@ -111,7 +91,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_fairleigh-dickinson_loyola-md": {
@@ -131,7 +111,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_florida_grand-canyon": {
@@ -166,12 +146,12 @@
    },
    "Draft Kings": {
     "open": -19.5,
-    "spread": -20.5,
+    "spread": -21.5,
     "total": 148.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_indiana_missouri": {
@@ -211,7 +191,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_new-haven_stony-brook": {
@@ -251,7 +231,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_siu-edwardsville_valparaiso": {
@@ -271,7 +251,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:37:59Z",
+  "savedAt": "2026-12-18T23:53:03Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
  "2026-12-18_southern-indiana_vanderbilt": {
