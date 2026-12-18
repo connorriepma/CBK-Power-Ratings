@@ -79,6 +79,26 @@
   "savedAt": "2026-12-17T23:50:06Z",
   "start": "2026-12-18T00:00:00.000Z"
  },
+ "2026-12-17_middle-tennessee_uab": {
+  "away": "middle-tennessee",
+  "date": "2026-12-17",
+  "home": "uab",
+  "lines": {
+   "Bovada": {
+    "open": -5.0,
+    "spread": -5.0,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T00:05:12Z",
+  "start": "2026-12-18T00:30:00.000Z"
+ },
  "2026-12-17_mount-st-mary-s_nebraska": {
   "away": "mount-st-mary-s",
   "date": "2026-12-17",
