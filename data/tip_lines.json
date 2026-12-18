@@ -19,6 +19,26 @@
   "savedAt": "2026-12-18T21:21:40Z",
   "start": "2026-12-18T21:30:00.000Z"
  },
+ "2026-12-18_indiana_missouri": {
+  "away": "missouri",
+  "date": "2026-12-18",
+  "home": "indiana",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -8.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T22:07:15Z",
+  "start": "2026-12-18T22:30:00.000Z"
+ },
  "2026-12-18_southern-indiana_vanderbilt": {
   "away": "southern-indiana",
   "date": "2026-12-18",
