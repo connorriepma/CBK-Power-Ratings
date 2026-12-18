@@ -31581,6 +31581,23 @@
    }
   }
  },
+ "2026-12-17_coppin-st_liberty": {
+  "away": "coppin-st",
+  "date": "2026-12-17",
+  "home": "liberty",
+  "lines": {
+   "Bovada": {
+    "open": -20.5,
+    "spread": -21.0,
+    "total": 135.5
+   },
+   "Draft Kings": {
+    "open": -21.5,
+    "spread": -20.5,
+    "total": 135.5
+   }
+  }
+ },
  "2026-12-17_illinois-st_murray-st": {
   "away": "illinois-st",
   "date": "2026-12-17",
@@ -31595,6 +31612,23 @@
     "open": -9.5,
     "spread": -8.5,
     "total": 151.5
+   }
+  }
+ },
+ "2026-12-17_mount-st-mary-s_nebraska": {
+  "away": "mount-st-mary-s",
+  "date": "2026-12-17",
+  "home": "nebraska",
+  "lines": {
+   "Bovada": {
+    "open": -35.0,
+    "spread": -34.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -34.5,
+    "total": 143.5
    }
   }
  }
