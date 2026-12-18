@@ -1,4 +1,24 @@
 {
+ "2026-12-18_binghamton_niagara": {
+  "away": "binghamton",
+  "date": "2026-12-18",
+  "home": "niagara",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 140.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T23:07:37Z",
+  "start": "2026-12-18T23:30:00.000Z"
+ },
  "2026-12-18_colorado-st_nevada": {
   "away": "nevada",
   "date": "2026-12-18",
@@ -58,6 +78,26 @@
   "phase": "pre",
   "savedAt": "2026-12-18T22:29:47Z",
   "start": "2026-12-18T22:30:00.000Z"
+ },
+ "2026-12-18_new-haven_stony-brook": {
+  "away": "new-haven",
+  "date": "2026-12-18",
+  "home": "stony-brook",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 127.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -15.5,
+    "total": 127.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T23:07:37Z",
+  "start": "2026-12-18T23:30:00.000Z"
  },
  "2026-12-18_southern-indiana_vanderbilt": {
   "away": "southern-indiana",
