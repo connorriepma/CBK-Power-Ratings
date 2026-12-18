@@ -11,12 +11,12 @@
    },
    "Draft Kings": {
     "open": -2.5,
-    "spread": -3.5,
+    "spread": -4.5,
     "total": 140.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:07:37Z",
+  "savedAt": "2026-12-18T23:22:39Z",
   "start": "2026-12-18T23:30:00.000Z"
  },
  "2026-12-18_colorado-st_nevada": {
@@ -87,7 +87,7 @@
    "Bovada": {
     "open": -15.5,
     "spread": -15.5,
-    "total": 127.5
+    "total": 127.0
    },
    "Draft Kings": {
     "open": -14.5,
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T23:07:37Z",
+  "savedAt": "2026-12-18T23:22:39Z",
   "start": "2026-12-18T23:30:00.000Z"
  },
  "2026-12-18_southern-indiana_vanderbilt": {
