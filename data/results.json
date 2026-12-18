@@ -2412,5 +2412,7 @@
 {"date":"2026-12-17","home":"liberty","away":"coppin-st","neutral":false,"homeScore":81,"awayScore":62,"line":-20.0,"buy":2.44,"ts":"2026-12-18T01:50:53.000Z"},
 {"date":"2026-12-17","home":"murray-st","away":"illinois-st","neutral":false,"homeScore":95,"awayScore":69,"line":-7.5,"ts":"2026-12-18T01:20:46.000Z"},
 {"date":"2026-12-17","home":"nebraska","away":"mount-st-mary-s","neutral":false,"homeScore":105,"awayScore":47,"line":-35.5,"buy":4.0,"ts":"2026-12-18T01:50:53.000Z"},
-{"date":"2026-12-17","home":"texas-a-m","away":"holy-cross","neutral":false,"homeScore":86,"awayScore":70,"line":-36.5,"buy":4.0,"ts":"2026-12-18T02:05:58.000Z"}
+{"date":"2026-12-17","home":"texas-a-m","away":"holy-cross","neutral":false,"homeScore":86,"awayScore":70,"line":-36.5,"buy":4.0,"ts":"2026-12-18T02:05:58.000Z"},
+{"date":"2026-12-17","home":"uab","away":"middle-tennessee","neutral":false,"homeScore":70,"awayScore":83,"line":-3.0,"ts":"2026-12-18T02:36:05.000Z"},
+{"date":"2026-12-17","home":"wagner","away":"manhattan","neutral":false,"homeScore":71,"awayScore":81,"line":-1.5,"ot":1,"ts":"2026-12-18T02:36:05.000Z"}
 ]
