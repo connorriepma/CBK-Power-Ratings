@@ -1,202 +1,42 @@
 {
- "2026-12-17_bethune-cookman_iowa": {
-  "away": "bethune-cookman",
-  "date": "2026-12-17",
-  "home": "iowa",
+ "2026-12-18_charlotte_illinois-chicago": {
+  "away": "charlotte",
+  "date": "2026-12-18",
+  "home": "illinois-chicago",
   "lines": {
    "Bovada": {
-    "open": -25.0,
-    "spread": -25.0,
-    "total": 140.0
-   },
-   "Draft Kings": {
-    "open": -25.5,
-    "spread": -24.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T01:51:07Z",
-  "start": "2026-12-18T02:00:00.000Z"
- },
- "2026-12-17_cleveland-st_oregon-st": {
-  "away": "cleveland-st",
-  "date": "2026-12-17",
-  "home": "oregon-st",
-  "lines": {
-   "Bovada": {
-    "open": -22.5,
-    "spread": -22.0,
-    "total": 154.5
-   },
-   "Draft Kings": {
-    "open": -23.5,
-    "spread": -22.5,
-    "total": 157.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T02:21:15Z",
-  "start": "2026-12-18T02:30:00.000Z"
- },
- "2026-12-17_duke_grambling-st": {
-  "away": "grambling-st",
-  "date": "2026-12-17",
-  "home": "duke",
-  "lines": {
-   "Bovada": {
-    "open": -35.5,
-    "spread": -35.5,
-    "total": 147.5
-   },
-   "Draft Kings": {
-    "open": -34.5,
-    "spread": -35.5,
-    "total": 147.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T00:50:50Z",
-  "start": "2026-12-18T01:00:00.000Z"
- },
- "2026-12-17_green-bay_north-dakota": {
-  "away": "green-bay",
-  "date": "2026-12-17",
-  "home": "north-dakota",
-  "lines": {
-   "Bovada": {
-    "open": 1.0,
-    "spread": -1.0,
-    "total": 151.0
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 138.5
    },
    "Draft Kings": {
     "open": -1.5,
-    "spread": 1.5,
-    "total": 151.5
+    "spread": -1.5,
+    "total": 137.5
    }
   },
-  "phase": "pre",
-  "savedAt": "2026-12-18T00:50:50Z",
-  "start": "2026-12-18T01:00:00.000Z"
+  "phase": "post",
+  "savedAt": "2026-12-18T18:45:09Z",
+  "start": "2026-12-18T17:00:00.000Z"
  },
- "2026-12-17_houston-christian_nicholls": {
-  "away": "nicholls",
-  "date": "2026-12-17",
-  "home": "houston-christian",
-  "lines": {
-   "Bovada": {
-    "open": -9.0,
-    "spread": -9.0,
-    "total": 143.5
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -9.5,
-    "total": 143.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T01:20:53Z",
-  "start": "2026-12-18T01:30:00.000Z"
- },
- "2026-12-17_howard_north-carolina-a-t": {
-  "away": "north-carolina-a-t",
-  "date": "2026-12-17",
-  "home": "howard",
-  "lines": {
-   "Bovada": {
-    "open": -6.5,
-    "spread": -7.5,
-    "total": 143.5
-   },
-   "Draft Kings": {
-    "open": -5.5,
-    "spread": -6.5,
-    "total": 143.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T00:50:50Z",
-  "start": "2026-12-18T01:00:00.000Z"
- },
- "2026-12-17_idaho-st_uc-davis": {
-  "away": "idaho-st",
-  "date": "2026-12-17",
-  "home": "uc-davis",
-  "lines": {
-   "Bovada": {
-    "open": -5.5,
-    "spread": -5.0,
-    "total": 147.5
-   },
-   "Draft Kings": {
-    "open": -5.5,
-    "spread": -5.5,
-    "total": 146.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T01:51:07Z",
-  "start": "2026-12-18T02:00:00.000Z"
- },
- "2026-12-17_jackson-st_oklahoma": {
-  "away": "jackson-st",
-  "date": "2026-12-17",
-  "home": "oklahoma",
-  "lines": {
-   "Bovada": {
-    "open": -25.5,
-    "spread": -25.0,
-    "total": 141.5
-   },
-   "Draft Kings": {
-    "open": -28.5,
-    "spread": -24.5,
-    "total": 141.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T01:51:07Z",
-  "start": "2026-12-18T02:00:00.000Z"
- },
- "2026-12-17_manhattan_wagner": {
-  "away": "manhattan",
-  "date": "2026-12-17",
-  "home": "wagner",
+ "2026-12-18_florida-atlantic_loyola-chicago": {
+  "away": "florida-atlantic",
+  "date": "2026-12-18",
+  "home": "loyola-chicago",
   "lines": {
    "Bovada": {
     "open": -2.5,
-    "spread": -2.5,
-    "total": 135.5
-   },
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": -2.5,
-    "total": 135.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-17T23:50:06Z",
-  "start": "2026-12-18T00:00:00.000Z"
- },
- "2026-12-17_middle-tennessee_uab": {
-  "away": "middle-tennessee",
-  "date": "2026-12-17",
-  "home": "uab",
-  "lines": {
-   "Bovada": {
-    "open": -5.0,
-    "spread": -5.0,
+    "spread": -2.0,
     "total": 149.0
    },
    "Draft Kings": {
-    "open": -5.5,
-    "spread": -5.5,
+    "open": -2.5,
+    "spread": -1.5,
     "total": 149.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T00:20:28Z",
-  "start": "2026-12-18T00:30:00.000Z"
+  "savedAt": "2026-12-18T18:45:09Z",
+  "start": "2026-12-18T19:00:00.000Z"
  }
 }
