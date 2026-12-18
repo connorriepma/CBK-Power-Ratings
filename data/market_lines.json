@@ -31580,5 +31580,22 @@
     "total": 153.5
    }
   }
+ },
+ "2026-12-17_illinois-st_murray-st": {
+  "away": "illinois-st",
+  "date": "2026-12-17",
+  "home": "murray-st",
+  "lines": {
+   "Bovada": {
+    "open": -9.0,
+    "spread": -8.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -8.5,
+    "total": 151.5
+   }
+  }
  }
 }
