@@ -19,6 +19,26 @@
   "savedAt": "2026-12-18T21:21:40Z",
   "start": "2026-12-18T21:30:00.000Z"
  },
+ "2026-12-18_florida_grand-canyon": {
+  "away": "grand-canyon",
+  "date": "2026-12-18",
+  "home": "florida",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -12.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 148.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T22:29:47Z",
+  "start": "2026-12-18T23:00:00.000Z"
+ },
  "2026-12-18_indiana_missouri": {
   "away": "missouri",
   "date": "2026-12-18",
@@ -36,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T22:22:16Z",
+  "savedAt": "2026-12-18T22:29:47Z",
   "start": "2026-12-18T22:30:00.000Z"
  },
  "2026-12-18_southern-indiana_vanderbilt": {
