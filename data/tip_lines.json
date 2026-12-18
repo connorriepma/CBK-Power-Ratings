@@ -1,23 +1,23 @@
 {
- "2026-12-18_charlotte_illinois-chicago": {
-  "away": "charlotte",
+ "2026-12-18_colorado-st_nevada": {
+  "away": "nevada",
   "date": "2026-12-18",
-  "home": "illinois-chicago",
+  "home": "colorado-st",
   "lines": {
    "Bovada": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 138.5
+    "open": 4.5,
+    "spread": 4.5,
+    "total": 149.0
    },
    "Draft Kings": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 137.5
+    "open": 5.5,
+    "spread": 4.5,
+    "total": 148.5
    }
   },
-  "phase": "post",
-  "savedAt": "2026-12-18T18:45:09Z",
-  "start": "2026-12-18T17:00:00.000Z"
+  "phase": "pre",
+  "savedAt": "2026-12-18T21:06:21Z",
+  "start": "2026-12-18T21:30:00.000Z"
  },
  "2026-12-18_florida-atlantic_loyola-chicago": {
   "away": "florida-atlantic",
