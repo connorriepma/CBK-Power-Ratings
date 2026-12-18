@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T00:35:34Z",
+  "savedAt": "2026-12-18T00:50:41Z",
   "start": "2026-12-18T01:00:00.000Z"
  },
  "2026-12-17_green-bay_north-dakota": {
@@ -46,7 +46,7 @@
   "lines": {
    "Bovada": {
     "open": 1.0,
-    "spread": 1.0,
+    "spread": -1.0,
     "total": 151.0
    },
    "Draft Kings": {
@@ -56,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T00:35:34Z",
+  "savedAt": "2026-12-18T00:50:41Z",
   "start": "2026-12-18T01:00:00.000Z"
  },
  "2026-12-17_holy-cross_texas-a-m": {
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T00:35:34Z",
+  "savedAt": "2026-12-18T00:50:41Z",
   "start": "2026-12-18T01:00:00.000Z"
  },
  "2026-12-17_illinois-st_murray-st": {
