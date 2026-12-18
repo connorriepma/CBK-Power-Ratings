@@ -18,5 +18,25 @@
   "phase": "pre",
   "savedAt": "2026-12-18T21:21:40Z",
   "start": "2026-12-18T21:30:00.000Z"
+ },
+ "2026-12-18_southern-indiana_vanderbilt": {
+  "away": "southern-indiana",
+  "date": "2026-12-18",
+  "home": "vanderbilt",
+  "lines": {
+   "Bovada": {
+    "open": -38.5,
+    "spread": -38.5,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -38.5,
+    "spread": -38.5,
+    "total": 150.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T21:36:43Z",
+  "start": "2026-12-18T22:00:00.000Z"
  }
 }
