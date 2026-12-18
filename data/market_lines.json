@@ -31632,6 +31632,40 @@
    }
   }
  },
+ "2026-12-17_manhattan_wagner": {
+  "away": "manhattan",
+  "date": "2026-12-17",
+  "home": "wagner",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 135.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 135.5
+   }
+  }
+ },
+ "2026-12-17_middle-tennessee_uab": {
+  "away": "middle-tennessee",
+  "date": "2026-12-17",
+  "home": "uab",
+  "lines": {
+   "Bovada": {
+    "open": -5.0,
+    "spread": -5.0,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-17_mount-st-mary-s_nebraska": {
   "away": "mount-st-mary-s",
   "date": "2026-12-17",
