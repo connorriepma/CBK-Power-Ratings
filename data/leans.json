@@ -596,5 +596,18 @@
   "line": 4.5,
   "modelLine": 1,
   "ts": "2026-12-17T23:16:00.000Z"
+ },
+ {
+  "id": "2026-12-19_appalachian-st_louisiana-tech_appalachian-st",
+  "gameId": "2026-12-19_appalachian-st_louisiana-tech",
+  "date": "2026-12-19",
+  "home": "Louisiana Tech",
+  "away": "Appalachian St",
+  "neutral": false,
+  "pick": "Appalachian St",
+  "type": "spread",
+  "line": 3.5,
+  "modelLine": 0.5,
+  "ts": "2026-12-18T23:17:00.000Z"
  }
 ]
