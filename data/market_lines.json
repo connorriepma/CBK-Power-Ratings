@@ -31836,6 +31836,23 @@
    }
   }
  },
+ "2026-12-18_colorado-st_nevada": {
+  "away": "nevada",
+  "date": "2026-12-18",
+  "home": "colorado-st",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 4.5,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": 5.5,
+    "spread": 4.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-18_florida-atlantic_loyola-chicago": {
   "away": "florida-atlantic",
   "date": "2026-12-18",
