@@ -1,4 +1,24 @@
 {
+ "2026-12-17_bethune-cookman_iowa": {
+  "away": "bethune-cookman",
+  "date": "2026-12-17",
+  "home": "iowa",
+  "lines": {
+   "Bovada": {
+    "open": -25.0,
+    "spread": -25.0,
+    "total": 140.0
+   },
+   "Draft Kings": {
+    "open": -25.5,
+    "spread": -24.5,
+    "total": 140.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T01:36:04Z",
+  "start": "2026-12-18T02:00:00.000Z"
+ },
  "2026-12-17_coppin-st_liberty": {
   "away": "coppin-st",
   "date": "2026-12-17",
@@ -119,25 +139,45 @@
   "savedAt": "2026-12-18T00:50:50Z",
   "start": "2026-12-18T01:00:00.000Z"
  },
- "2026-12-17_illinois-st_murray-st": {
-  "away": "illinois-st",
+ "2026-12-17_idaho-st_uc-davis": {
+  "away": "idaho-st",
   "date": "2026-12-17",
-  "home": "murray-st",
+  "home": "uc-davis",
   "lines": {
    "Bovada": {
-    "open": -9.0,
-    "spread": -8.5,
-    "total": 152.5
+    "open": -5.5,
+    "spread": -5.0,
+    "total": 147.5
    },
    "Draft Kings": {
-    "open": -9.5,
-    "spread": -8.5,
-    "total": 152.5
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 146.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-17T22:49:35Z",
-  "start": "2026-12-17T23:00:00.000Z"
+  "savedAt": "2026-12-18T01:36:04Z",
+  "start": "2026-12-18T02:00:00.000Z"
+ },
+ "2026-12-17_jackson-st_oklahoma": {
+  "away": "jackson-st",
+  "date": "2026-12-17",
+  "home": "oklahoma",
+  "lines": {
+   "Bovada": {
+    "open": -25.5,
+    "spread": -25.0,
+    "total": 141.5
+   },
+   "Draft Kings": {
+    "open": -28.5,
+    "spread": -24.5,
+    "total": 141.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-18T01:36:04Z",
+  "start": "2026-12-18T02:00:00.000Z"
  },
  "2026-12-17_manhattan_wagner": {
   "away": "manhattan",
