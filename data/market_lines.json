@@ -31835,5 +31835,22 @@
     "total": 137.5
    }
   }
+ },
+ "2026-12-18_florida-atlantic_loyola-chicago": {
+  "away": "florida-atlantic",
+  "date": "2026-12-18",
+  "home": "loyola-chicago",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.0,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 149.5
+   }
+  }
  }
 }
