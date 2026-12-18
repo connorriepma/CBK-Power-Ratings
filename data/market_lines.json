@@ -31598,6 +31598,23 @@
    }
   }
  },
+ "2026-12-17_holy-cross_texas-a-m": {
+  "away": "holy-cross",
+  "date": "2026-12-17",
+  "home": "texas-a-m",
+  "lines": {
+   "Bovada": {
+    "open": -43.5,
+    "spread": -44.0,
+    "total": 164.5
+   },
+   "Draft Kings": {
+    "open": -41.5,
+    "spread": -44.5,
+    "total": 165.5
+   }
+  }
+ },
  "2026-12-17_illinois-st_murray-st": {
   "away": "illinois-st",
   "date": "2026-12-17",
