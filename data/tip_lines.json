@@ -27,7 +27,7 @@
    "Bovada": {
     "open": -10.5,
     "spread": -12.0,
-    "total": 149.5
+    "total": 149.0
    },
    "Draft Kings": {
     "open": -10.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T22:37:15Z",
+  "savedAt": "2026-12-18T22:52:18Z",
   "start": "2026-12-18T23:00:00.000Z"
  },
  "2026-12-18_indiana_missouri": {
