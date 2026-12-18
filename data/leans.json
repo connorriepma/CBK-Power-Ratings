@@ -572,19 +572,6 @@
   "ts": "2026-12-17T23:16:00.000Z"
  },
  {
-  "id": "2026-12-18_campbell_east-carolina_campbell",
-  "gameId": "2026-12-18_campbell_east-carolina",
-  "date": "2026-12-18",
-  "home": "East Carolina",
-  "away": "Campbell",
-  "neutral": false,
-  "pick": "Campbell",
-  "type": "spread",
-  "line": 1.5,
-  "modelLine": -1,
-  "ts": "2026-12-17T23:16:00.000Z"
- },
- {
   "id": "2026-12-18_uc-riverside_utah-tech_utah-tech",
   "gameId": "2026-12-18_uc-riverside_utah-tech",
   "date": "2026-12-18",
