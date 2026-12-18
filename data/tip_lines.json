@@ -26,7 +26,7 @@
   "lines": {
    "Bovada": {
     "open": -8.5,
-    "spread": -8.5,
+    "spread": -9.0,
     "total": 149.5
    },
    "Draft Kings": {
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-18T22:07:15Z",
+  "savedAt": "2026-12-18T22:22:00Z",
   "start": "2026-12-18T22:30:00.000Z"
  },
  "2026-12-18_southern-indiana_vanderbilt": {
