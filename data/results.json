@@ -2408,5 +2408,6 @@
 {"date":"2026-12-16","home":"west-virginia","away":"northern-arizona","neutral":false,"homeScore":82,"awayScore":65,"line":-28.0,"buy":4.0,"ts":"2026-12-17T02:15:44.000Z"},
 {"date":"2026-12-16","home":"western-kentucky","away":"lipscomb","neutral":false,"homeScore":97,"awayScore":81,"line":-13.5,"ts":"2026-12-17T02:30:50.000Z"},
 {"date":"2026-12-16","home":"wright-st","away":"stetson","neutral":false,"homeScore":94,"awayScore":79,"line":-17.0,"buy":1.3,"ts":"2026-12-17T02:15:44.000Z"},
-{"date":"2026-12-17","home":"iu-indy","away":"non-d1-opponent","neutral":false,"homeScore":122,"awayScore":61,"line":null,"ts":"2026-12-17T21:03:02.000Z"}
+{"date":"2026-12-17","home":"iu-indy","away":"non-d1-opponent","neutral":false,"homeScore":122,"awayScore":61,"line":null,"ts":"2026-12-17T21:03:02.000Z"},
+{"date":"2026-12-17","home":"murray-st","away":"illinois-st","neutral":false,"homeScore":95,"awayScore":69,"line":-7.5,"ts":"2026-12-18T01:20:46.000Z"}
 ]
