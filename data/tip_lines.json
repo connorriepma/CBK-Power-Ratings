@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:38:44Z",
+  "savedAt": "2026-12-19T00:53:47Z",
   "start": "2026-12-19T01:00:00.000Z"
  },
  "2026-12-18_binghamton_niagara": {
@@ -191,28 +191,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:38:44Z",
+  "savedAt": "2026-12-19T00:53:47Z",
   "start": "2026-12-19T01:00:00.000Z"
- },
- "2026-12-18_indiana_missouri": {
-  "away": "missouri",
-  "date": "2026-12-18",
-  "home": "indiana",
-  "lines": {
-   "Bovada": {
-    "open": -8.5,
-    "spread": -9.0,
-    "total": 149.5
-   },
-   "Draft Kings": {
-    "open": -9.5,
-    "spread": -9.5,
-    "total": 149.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T22:29:47Z",
-  "start": "2026-12-18T22:30:00.000Z"
  },
  "2026-12-18_kansas-st_little-rock": {
   "away": "little-rock",
@@ -231,7 +211,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:38:44Z",
+  "savedAt": "2026-12-19T00:53:47Z",
   "start": "2026-12-19T01:00:00.000Z"
  },
  "2026-12-18_le-moyne_saint-peter-s": {
@@ -311,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:38:44Z",
+  "savedAt": "2026-12-19T00:53:47Z",
   "start": "2026-12-19T01:00:00.000Z"
  },
  "2026-12-18_richmond_william-mary": {
@@ -391,7 +371,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:38:44Z",
+  "savedAt": "2026-12-19T00:53:47Z",
   "start": "2026-12-19T01:00:00.000Z"
  }
 }
