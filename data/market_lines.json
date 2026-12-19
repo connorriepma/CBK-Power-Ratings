@@ -32001,6 +32001,23 @@
    }
   }
  },
+ "2026-12-18_le-moyne_saint-peter-s": {
+  "away": "le-moyne",
+  "date": "2026-12-18",
+  "home": "saint-peter-s",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.0,
+    "total": 134.5
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -4.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-18_new-haven_stony-brook": {
   "away": "new-haven",
   "date": "2026-12-18",
@@ -32015,6 +32032,23 @@
     "open": -14.5,
     "spread": -15.5,
     "total": 127.5
+   }
+  }
+ },
+ "2026-12-18_siu-edwardsville_valparaiso": {
+  "away": "siu-edwardsville",
+  "date": "2026-12-18",
+  "home": "valparaiso",
+  "lines": {
+   "Bovada": {
+    "open": -12.5,
+    "spread": -11.5,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -11.5,
+    "total": 138.5
    }
   }
  },
