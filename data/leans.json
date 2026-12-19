@@ -749,5 +749,31 @@
   "modelLine": -17,
   "ts": "2026-11-28T20:50:00.000Z",
   "noClv": true
+ },
+ {
+  "id": "2026-12-19_nc-state_ole-miss_nc-state",
+  "gameId": "2026-12-19_nc-state_ole-miss",
+  "date": "2026-12-19",
+  "home": "NC State",
+  "away": "Ole Miss",
+  "neutral": true,
+  "pick": "NC State",
+  "type": "spread",
+  "line": 6.5,
+  "modelLine": 3.5,
+  "ts": "2026-12-19T05:04:00.000Z"
+ },
+ {
+  "id": "2026-12-19_drexel_ualbany_drexel",
+  "gameId": "2026-12-19_drexel_ualbany",
+  "date": "2026-12-19",
+  "home": "Drexel",
+  "away": "UAlbany",
+  "neutral": false,
+  "pick": "Drexel",
+  "type": "spread",
+  "line": -9.5,
+  "modelLine": -12.5,
+  "ts": "2026-12-19T05:04:00.000Z"
  }
 ]
