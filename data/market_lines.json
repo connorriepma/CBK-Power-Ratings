@@ -32069,6 +32069,23 @@
    }
   }
  },
+ "2026-12-18_iowa-st_missouri-st": {
+  "away": "iowa-st",
+  "date": "2026-12-18",
+  "home": "missouri-st",
+  "lines": {
+   "Bovada": {
+    "open": 31.0,
+    "spread": 30.0,
+    "total": 134.5
+   },
+   "Draft Kings": {
+    "open": 31.5,
+    "spread": 29.5,
+    "total": 132.5
+   }
+  }
+ },
  "2026-12-18_kansas-st_little-rock": {
   "away": "little-rock",
   "date": "2026-12-18",
