@@ -31819,6 +31819,23 @@
    }
   }
  },
+ "2026-12-18_binghamton_niagara": {
+  "away": "binghamton",
+  "date": "2026-12-18",
+  "home": "niagara",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -4.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-18_charlotte_illinois-chicago": {
   "away": "charlotte",
   "date": "2026-12-18",
@@ -31867,6 +31884,23 @@
     "open": -2.5,
     "spread": -1.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-18_florida_grand-canyon": {
+  "away": "grand-canyon",
+  "date": "2026-12-18",
+  "home": "florida",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -12.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 148.5
    }
   }
  },
