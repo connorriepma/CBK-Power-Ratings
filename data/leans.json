@@ -633,11 +633,10 @@
   "neutral": false,
   "pick": "Idaho",
   "type": "spread",
-  "line": 0,
+  "line": -1.5,
   "modelLine": -5.5,
   "ts": "2026-11-21T00:16:29.588Z",
-  "noClv": true,
-  "ml": true
+  "noClv": true
  },
  {
   "id": "2026-11-21_cornell_morgan-st_cornell",

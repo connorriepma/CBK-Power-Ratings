@@ -1,4 +1,4 @@
-// Suggested plays (bottom of the Plays tab): upcoming games where the model line is at least N points from the current market
+// Suggested plays (bottom of the Leans tab): upcoming games where the model line is at least N points from the current market
 // line (data/upcoming_lines.json, refreshed three times a day). Read-only. It never changes a rating, spread or simulation.
 (function () {
   'use strict';
@@ -61,7 +61,7 @@
   $('sg-gap').innerHTML = GAPS.map(function (n) { return '<option value="' + n + '">' + n + '+ points from the market</option>'; }).join('');
   $('sg-gap').addEventListener('change', function () { if (model) render(); });
 
-  Promise.all([C.load(), json('data/upcoming_lines.json'), json('data/plays.json')]).then(function (res) {
+  Promise.all([C.load(), json('data/upcoming_lines.json'), json('data/leans.json')]).then(function (res) {
     model = res[0];
     feed = res[1];
     (res[2] || []).forEach(function (p) { if (p && p.gameId) logged[p.gameId] = true; });

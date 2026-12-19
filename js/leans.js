@@ -171,7 +171,7 @@
     }))) + coverBox(list) + clvBoxes(list);
     var dogs = list.filter(function (e) { return e.dog && e.result; }), dogWins = dogs.filter(function (e) { return e.dogWin; }).length;
     $('pl-foot').textContent = list.length
-      ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'This is the one list of every bet and lean, including the bets from the old Plays tab: those have no CLV (taken at BetMGM) and the moneyline one wins if the team wins outright. No odds or units are tracked, only a record. ' +
+      ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'This is the one list of every bet and lean, including the bets from the old Plays tab: those have no CLV (taken at BetMGM). No odds or units are tracked, only a record. ' +
         'Entered is when you first saved the lean, in your local time; editing a lean does not change it. ' +
         'Edge (spread leans only) is your line minus the model’s line from the same side, saved when the lean was entered: positive means you got a better number than the model. ' +
         'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It shows the line at tip off as soon as a game starts, then the final closing line once it is saved.'

@@ -1,4 +1,4 @@
-// Pure helpers for Suggested plays on the Plays tab: upcoming games where the model line and the market line are far apart.
+// Pure helpers for Suggested plays on the Leans tab: upcoming games where the model line and the market line are far apart.
 // No DOM, so tests/suggested-math.test.js can load it in Node. Lines are shown from the side being taken:
 // negative means that team gives points (-7.5 = favored by 7.5).
 (function (root, factory) {
