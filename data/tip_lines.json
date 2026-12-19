@@ -56,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T19:55:32Z",
+  "savedAt": "2026-12-19T20:10:39Z",
   "start": "2026-12-19T20:30:00.000Z"
  },
  "2026-12-19_arkansas-st_georgia-southern": {
@@ -296,7 +296,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T19:55:32Z",
+  "savedAt": "2026-12-19T20:10:39Z",
   "start": "2026-12-19T20:30:00.000Z"
  },
  "2026-12-19_hampton_maryland-eastern-shore": {
@@ -586,28 +586,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T19:55:32Z",
+  "savedAt": "2026-12-19T20:10:39Z",
   "start": "2026-12-19T20:30:00.000Z"
- },
- "2026-12-19_stonehill_umass": {
-  "away": "stonehill",
-  "date": "2026-12-19",
-  "home": "umass",
-  "lines": {
-   "Bovada": {
-    "open": -13.5,
-    "spread": -13.5,
-    "total": 142.0
-   },
-   "Draft Kings": {
-    "open": -13.5,
-    "spread": -13.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T17:39:39Z",
-  "start": "2026-12-19T18:00:00.000Z"
  },
  "2026-12-19_temple_wright-st": {
   "away": "wright-st",
@@ -668,6 +648,26 @@
   "phase": "pre",
   "savedAt": "2026-12-19T19:25:27Z",
   "start": "2026-12-19T19:30:00.000Z"
+ },
+ "2026-12-19_wake-forest_west-virginia": {
+  "away": "west-virginia",
+  "date": "2026-12-19",
+  "home": "wake-forest",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 7.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 141.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-19T20:10:39Z",
+  "start": "2026-12-19T20:45:00.000Z"
  },
  "2026-12-19_west-florida_west-georgia": {
   "away": "west-florida",
