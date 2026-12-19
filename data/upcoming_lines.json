@@ -1,429 +1,19 @@
 {
  "games": {
-  "2026-12-18_air-force_alabama-st": {
-   "away": "alabama-st",
-   "date": "2026-12-18",
-   "home": "air-force",
-   "lines": {
-    "Bovada": {
-     "open": -9.5,
-     "spread": -10.0,
-     "total": 157.5
-    },
-    "Draft Kings": {
-     "open": -8.5,
-     "spread": -10.5,
-     "total": 157.5
-    }
-   }
-  },
-  "2026-12-18_belmont_bradley": {
-   "away": "belmont",
-   "date": "2026-12-18",
-   "home": "bradley",
+  "2026-12-19_abilene-christian_stetson": {
+   "away": "abilene-christian",
+   "date": "2026-12-19",
+   "home": "stetson",
    "lines": {
     "Bovada": {
      "open": 2.5,
      "spread": 2.5,
-     "total": 131.0
-    },
-    "Draft Kings": {
-     "open": 3.5,
-     "spread": 2.5,
-     "total": 130.5
-    }
-   }
-  },
-  "2026-12-18_binghamton_niagara": {
-   "away": "binghamton",
-   "date": "2026-12-18",
-   "home": "niagara",
-   "lines": {
-    "Bovada": {
-     "open": -2.5,
-     "spread": -3.5,
-     "total": 140.5
-    },
-    "Draft Kings": {
-     "open": -2.5,
-     "spread": -3.5,
-     "total": 140.5
-    }
-   }
-  },
-  "2026-12-18_campbell_east-carolina": {
-   "away": "campbell",
-   "date": "2026-12-18",
-   "home": "east-carolina",
-   "lines": {
-    "Bovada": {
-     "open": -1.5,
-     "spread": 2.0,
-     "total": 149.0
-    },
-    "Draft Kings": {
-     "open": 1.5,
-     "spread": 1.5,
-     "total": 148.5
-    }
-   }
-  },
-  "2026-12-18_charleston_northern-colorado": {
-   "away": "northern-colorado",
-   "date": "2026-12-18",
-   "home": "charleston",
-   "lines": {
-    "Draft Kings": {
-     "open": -11.5,
-     "spread": -12.5,
-     "total": 164.5
-    }
-   }
-  },
-  "2026-12-18_davidson_drake": {
-   "away": "drake",
-   "date": "2026-12-18",
-   "home": "davidson",
-   "lines": {
-    "Bovada": {
-     "open": -3.5,
-     "spread": -3.5,
-     "total": 137.5
-    },
-    "Draft Kings": {
-     "open": -4.5,
-     "spread": -3.5,
-     "total": 137.5
-    }
-   }
-  },
-  "2026-12-18_eastern-kentucky_south-dakota-st": {
-   "away": "south-dakota-st",
-   "date": "2026-12-18",
-   "home": "eastern-kentucky",
-   "lines": {
-    "Bovada": {
-     "open": 3.5,
-     "spread": 3.5,
-     "total": 151.5
-    },
-    "Draft Kings": {
-     "open": 3.5,
-     "spread": 3.5,
-     "total": 151.5
-    }
-   }
-  },
-  "2026-12-18_fairleigh-dickinson_loyola-md": {
-   "away": "fairleigh-dickinson",
-   "date": "2026-12-18",
-   "home": "loyola-md",
-   "lines": {
-    "Bovada": {
-     "open": 2.5,
-     "spread": 1.0,
-     "total": 144.0
-    },
-    "Draft Kings": {
-     "open": 2.5,
-     "spread": 1.5,
-     "total": 143.5
-    }
-   }
-  },
-  "2026-12-18_georgia-st_pittsburgh": {
-   "away": "georgia-st",
-   "date": "2026-12-18",
-   "home": "pittsburgh",
-   "lines": {
-    "Bovada": {
-     "open": -19.5,
-     "spread": -20.5,
-     "total": 148.5
-    },
-    "Draft Kings": {
-     "open": -19.5,
-     "spread": -20.5,
-     "total": 148.5
-    }
-   }
-  },
-  "2026-12-18_high-point_lsu": {
-   "away": "high-point",
-   "date": "2026-12-18",
-   "home": "lsu",
-   "lines": {
-    "Bovada": {
-     "open": -8.5,
-     "spread": -7.5,
-     "total": 154.5
-    },
-    "Draft Kings": {
-     "open": -9.5,
-     "spread": -7.5,
-     "total": 154.5
-    }
-   }
-  },
-  "2026-12-18_iona_saint-mary-s": {
-   "away": "iona",
-   "date": "2026-12-18",
-   "home": "saint-mary-s",
-   "lines": {
-    "Draft Kings": {
-     "open": -22.5,
-     "spread": -21.5,
-     "total": 143.5
-    }
-   }
-  },
-  "2026-12-18_iowa-st_missouri-st": {
-   "away": "iowa-st",
-   "date": "2026-12-18",
-   "home": "missouri-st",
-   "lines": {
-    "Bovada": {
-     "open": 31.0,
-     "spread": 30.0,
-     "total": 133.0
-    },
-    "Draft Kings": {
-     "open": 31.5,
-     "spread": 29.5,
-     "total": 132.5
-    }
-   }
-  },
-  "2026-12-18_kansas-st_little-rock": {
-   "away": "little-rock",
-   "date": "2026-12-18",
-   "home": "kansas-st",
-   "lines": {
-    "Bovada": {
-     "open": -13.5,
-     "spread": -13.5,
-     "total": 156.5
-    },
-    "Draft Kings": {
-     "open": -14.5,
-     "spread": -13.5,
-     "total": 156.5
-    }
-   }
-  },
-  "2026-12-18_le-moyne_saint-peter-s": {
-   "away": "le-moyne",
-   "date": "2026-12-18",
-   "home": "saint-peter-s",
-   "lines": {
-    "Bovada": {
-     "open": -5.5,
-     "spread": -5.0,
-     "total": 134.5
-    },
-    "Draft Kings": {
-     "open": -3.5,
-     "spread": -4.5,
-     "total": 134.5
-    }
-   }
-  },
-  "2026-12-18_mississippi-valley-st_tulane": {
-   "away": "mississippi-valley-st",
-   "date": "2026-12-18",
-   "home": "tulane",
-   "lines": {
-    "Bovada": {
-     "open": -14.5,
-     "spread": -12.0,
-     "total": 145.5
-    },
-    "Draft Kings": {
-     "open": -14.5,
-     "spread": -12.5,
-     "total": 146.5
-    }
-   }
-  },
-  "2026-12-18_montana_pepperdine": {
-   "away": "pepperdine",
-   "date": "2026-12-18",
-   "home": "montana",
-   "lines": {
-    "Bovada": {
-     "open": 4.0,
-     "spread": 2.5,
-     "total": 140.0
-    },
-    "Draft Kings": {
-     "open": 3.5,
-     "spread": 2.5,
-     "total": 140.5
-    }
-   }
-  },
-  "2026-12-18_new-haven_stony-brook": {
-   "away": "new-haven",
-   "date": "2026-12-18",
-   "home": "stony-brook",
-   "lines": {
-    "Bovada": {
-     "open": -15.5,
-     "spread": -15.5,
-     "total": 127.0
-    },
-    "Draft Kings": {
-     "open": -14.5,
-     "spread": -15.5,
-     "total": 127.5
-    }
-   }
-  },
-  "2026-12-18_new-mexico_uc-irvine": {
-   "away": "new-mexico",
-   "date": "2026-12-18",
-   "home": "uc-irvine",
-   "lines": {
-    "Draft Kings": {
-     "open": 4.5,
-     "spread": 4.5,
      "total": 149.5
-    }
-   }
-  },
-  "2026-12-18_northern-iowa_southern-illinois": {
-   "away": "northern-iowa",
-   "date": "2026-12-18",
-   "home": "southern-illinois",
-   "lines": {
-    "Bovada": {
-     "open": -7.5,
-     "spread": -8.0,
-     "total": 156.5
     },
     "Draft Kings": {
-     "open": -7.5,
-     "spread": -7.5,
-     "total": 155.5
-    }
-   }
-  },
-  "2026-12-18_pacific_southern": {
-   "away": "southern",
-   "date": "2026-12-18",
-   "home": "pacific",
-   "lines": {
-    "Bovada": {
-     "open": -14.5,
-     "spread": -14.5,
-     "total": 145.0
-    },
-    "Draft Kings": {
-     "open": -14.5,
-     "spread": -14.5,
-     "total": 144.5
-    }
-   }
-  },
-  "2026-12-18_richmond_william-mary": {
-   "away": "william-mary",
-   "date": "2026-12-18",
-   "home": "richmond",
-   "lines": {
-    "Bovada": {
-     "open": -6.5,
-     "spread": -6.0,
-     "total": 164.5
-    },
-    "Draft Kings": {
-     "open": -6.5,
-     "spread": -6.5,
-     "total": 164.5
-    }
-   }
-  },
-  "2026-12-18_san-jose-st_stanford": {
-   "away": "san-jose-st",
-   "date": "2026-12-18",
-   "home": "stanford",
-   "lines": {
-    "Bovada": {
-     "open": -11.0,
-     "spread": -11.5,
-     "total": 143.0
-    },
-    "Draft Kings": {
-     "open": -11.5,
-     "spread": -11.5,
-     "total": 142.5
-    }
-   }
-  },
-  "2026-12-18_siu-edwardsville_valparaiso": {
-   "away": "siu-edwardsville",
-   "date": "2026-12-18",
-   "home": "valparaiso",
-   "lines": {
-    "Bovada": {
-     "open": -12.5,
-     "spread": -12.0,
-     "total": 139.0
-    },
-    "Draft Kings": {
-     "open": -12.5,
-     "spread": -11.5,
-     "total": 138.5
-    }
-   }
-  },
-  "2026-12-18_south-carolina-st_wichita-st": {
-   "away": "south-carolina-st",
-   "date": "2026-12-18",
-   "home": "wichita-st",
-   "lines": {
-    "Bovada": {
-     "open": -26.5,
-     "spread": -24.5,
-     "total": 147.5
-    },
-    "Draft Kings": {
-     "open": -25.5,
-     "spread": -24.5,
-     "total": 146.5
-    }
-   }
-  },
-  "2026-12-18_uc-riverside_utah-tech": {
-   "away": "utah-tech",
-   "date": "2026-12-18",
-   "home": "uc-riverside",
-   "lines": {
-    "Bovada": {
-     "open": -4.5,
-     "spread": -4.5,
-     "total": 153.5
-    },
-    "Draft Kings": {
-     "open": -4.5,
-     "spread": -4.5,
-     "total": 153.5
-    }
-   }
-  },
-  "2026-12-18_uc-santa-barbara_weber-st": {
-   "away": "weber-st",
-   "date": "2026-12-18",
-   "home": "uc-santa-barbara",
-   "lines": {
-    "Bovada": {
-     "open": -19.5,
-     "spread": -19.5,
-     "total": 148.5
-    },
-    "Draft Kings": {
-     "open": -20.5,
-     "spread": -19.5,
-     "total": 148.5
+     "open": 3.5,
+     "spread": 2.5,
+     "total": 150.5
     }
    }
   },
@@ -434,13 +24,30 @@
    "lines": {
     "Bovada": {
      "open": -8.5,
-     "spread": -8.5,
-     "total": 149.5
+     "spread": -9.0,
+     "total": 149.0
     },
     "Draft Kings": {
      "open": -8.5,
      "spread": -8.5,
-     "total": 148.5
+     "total": 150.5
+    }
+   }
+  },
+  "2026-12-19_alabama-a-m_tennessee-st": {
+   "away": "alabama-a-m",
+   "date": "2026-12-19",
+   "home": "tennessee-st",
+   "lines": {
+    "Bovada": {
+     "open": -14.5,
+     "spread": -13.5,
+     "total": 146.5
+    },
+    "Draft Kings": {
+     "open": -14.5,
+     "spread": -13.5,
+     "total": 146.5
     }
    }
   },
@@ -449,10 +56,15 @@
    "date": "2026-12-19",
    "home": "louisiana-tech",
    "lines": {
-    "Draft Kings": {
+    "Bovada": {
      "open": -3.5,
      "spread": -3.5,
      "total": 130.5
+    },
+    "Draft Kings": {
+     "open": -3.5,
+     "spread": -3.5,
+     "total": 129.5
     }
    }
   },
@@ -461,10 +73,15 @@
    "date": "2026-12-19",
    "home": "arizona",
    "lines": {
+    "Bovada": {
+     "open": -7.0,
+     "spread": -7.0,
+     "total": 159.5
+    },
     "Draft Kings": {
      "open": -8.5,
      "spread": -7.5,
-     "total": 160.5
+     "total": 159.5
     }
    }
   },
@@ -475,13 +92,13 @@
    "lines": {
     "Bovada": {
      "open": -12.5,
-     "spread": -12.5,
-     "total": 176.5
+     "spread": -13.5,
+     "total": 177.5
     },
     "Draft Kings": {
      "open": -12.5,
-     "spread": -12.5,
-     "total": 176.5
+     "spread": -13.5,
+     "total": 177.5
     }
    }
   },
@@ -490,9 +107,31 @@
    "date": "2026-12-19",
    "home": "wisconsin",
    "lines": {
+    "Bovada": {
+     "open": 6.5,
+     "spread": 7.0,
+     "total": 144.5
+    },
     "Draft Kings": {
      "open": 6.5,
      "spread": 6.5,
+     "total": 145.5
+    }
+   }
+  },
+  "2026-12-19_austin-peay_bellarmine": {
+   "away": "bellarmine",
+   "date": "2026-12-19",
+   "home": "austin-peay",
+   "lines": {
+    "Bovada": {
+     "open": -6.5,
+     "spread": -6.5,
+     "total": 143.5
+    },
+    "Draft Kings": {
+     "open": -5.5,
+     "spread": -6.5,
      "total": 143.5
     }
    }
@@ -504,12 +143,12 @@
    "lines": {
     "Bovada": {
      "open": -11.5,
-     "spread": -11.5,
-     "total": 150.5
+     "spread": -12.0,
+     "total": 149.5
     },
     "Draft Kings": {
      "open": -11.5,
-     "spread": -11.5,
+     "spread": -12.5,
      "total": 150.5
     }
    }
@@ -522,7 +161,7 @@
     "Draft Kings": {
      "open": 8.5,
      "spread": 8.5,
-     "total": 146.5
+     "total": 147.5
     }
    }
   },
@@ -533,13 +172,13 @@
    "lines": {
     "Bovada": {
      "open": -5.5,
-     "spread": -5.5,
-     "total": 154.5
+     "spread": -6.0,
+     "total": 155.0
     },
     "Draft Kings": {
      "open": -5.5,
      "spread": -5.5,
-     "total": 155.5
+     "total": 154.5
     }
    }
   },
@@ -550,13 +189,13 @@
    "lines": {
     "Bovada": {
      "open": 9.5,
-     "spread": 9.5,
-     "total": 164.5
+     "spread": 8.5,
+     "total": 164.0
     },
     "Draft Kings": {
      "open": 9.5,
-     "spread": 9.5,
-     "total": 164.5
+     "spread": 8.5,
+     "total": 163.5
     }
    }
   },
@@ -579,8 +218,8 @@
    "lines": {
     "Draft Kings": {
      "open": -6.5,
-     "spread": -6.5,
-     "total": 151.5
+     "spread": -7.5,
+     "total": 150.5
     }
    }
   },
@@ -589,10 +228,15 @@
    "date": "2026-12-19",
    "home": "oral-roberts",
    "lines": {
+    "Bovada": {
+     "open": 1.5,
+     "spread": 1.5,
+     "total": null
+    },
     "Draft Kings": {
      "open": 2.5,
-     "spread": 2.5,
-     "total": 147.5
+     "spread": 1.5,
+     "total": 149.5
     }
    }
   },
@@ -603,13 +247,30 @@
    "lines": {
     "Bovada": {
      "open": -4.5,
-     "spread": -4.5,
-     "total": 159.5
+     "spread": -4.0,
+     "total": 159.0
     },
     "Draft Kings": {
      "open": -3.5,
-     "spread": -4.5,
+     "spread": -3.5,
      "total": 158.5
+    }
+   }
+  },
+  "2026-12-19_chicago-st_south-dakota": {
+   "away": "chicago-st",
+   "date": "2026-12-19",
+   "home": "south-dakota",
+   "lines": {
+    "Bovada": {
+     "open": -8.5,
+     "spread": -8.5,
+     "total": 138.5
+    },
+    "Draft Kings": {
+     "open": -8.5,
+     "spread": -8.5,
+     "total": 138.5
     }
    }
   },
@@ -630,6 +291,11 @@
    "date": "2026-12-19",
    "home": "troy",
    "lines": {
+    "Bovada": {
+     "open": -1.5,
+     "spread": -1.5,
+     "total": 139.5
+    },
     "Draft Kings": {
      "open": -2.5,
      "spread": -1.5,
@@ -642,10 +308,32 @@
    "date": "2026-12-19",
    "home": "purdue",
    "lines": {
+    "Bovada": {
+     "open": -5.5,
+     "spread": -8.5,
+     "total": 140.5
+    },
     "Draft Kings": {
      "open": -5.5,
-     "spread": -5.5,
+     "spread": -7.5,
      "total": 139.5
+    }
+   }
+  },
+  "2026-12-19_coppin-st_saint-joseph-s": {
+   "away": "coppin-st",
+   "date": "2026-12-19",
+   "home": "saint-joseph-s",
+   "lines": {
+    "Bovada": {
+     "open": -22.5,
+     "spread": -23.5,
+     "total": 136.5
+    },
+    "Draft Kings": {
+     "open": -22.5,
+     "spread": -23.5,
+     "total": 136.5
     }
    }
   },
@@ -654,10 +342,15 @@
    "date": "2026-12-19",
    "home": "creighton",
    "lines": {
+    "Bovada": {
+     "open": -5.5,
+     "spread": -5.5,
+     "total": 149.5
+    },
     "Draft Kings": {
      "open": -4.5,
      "spread": -5.5,
-     "total": 148.5
+     "total": 149.5
     }
    }
   },
@@ -666,6 +359,11 @@
    "date": "2026-12-19",
    "home": "liberty",
    "lines": {
+    "Bovada": {
+     "open": -1.5,
+     "spread": 1.5,
+     "total": 140.0
+    },
     "Draft Kings": {
      "open": 1.5,
      "spread": 1.5,
@@ -680,13 +378,13 @@
    "lines": {
     "Bovada": {
      "open": 1.5,
-     "spread": 1.5,
-     "total": 147.5
+     "spread": 1.0,
+     "total": 148.0
     },
     "Draft Kings": {
      "open": 1.5,
      "spread": 1.5,
-     "total": 147.5
+     "total": 148.5
     }
    }
   },
@@ -698,7 +396,19 @@
     "Draft Kings": {
      "open": -11.5,
      "spread": -11.5,
-     "total": 143.5
+     "total": 146.5
+    }
+   }
+  },
+  "2026-12-19_drexel_ualbany": {
+   "away": "ualbany",
+   "date": "2026-12-19",
+   "home": "drexel",
+   "lines": {
+    "Draft Kings": {
+     "open": -9.5,
+     "spread": -9.5,
+     "total": 138.5
     }
    }
   },
@@ -707,10 +417,27 @@
    "date": "2026-12-19",
    "home": "east-tennessee-st",
    "lines": {
+    "Bovada": {
+     "open": -8.5,
+     "spread": -9.0,
+     "total": 142.0
+    },
     "Draft Kings": {
      "open": -8.5,
-     "spread": -8.5,
-     "total": 140.5
+     "spread": -9.5,
+     "total": 142.5
+    }
+   }
+  },
+  "2026-12-19_east-texas-a-m_se-louisiana": {
+   "away": "se-louisiana",
+   "date": "2026-12-19",
+   "home": "east-texas-a-m",
+   "lines": {
+    "Draft Kings": {
+     "open": -1.5,
+     "spread": -1.5,
+     "total": 138.5
     }
    }
   },
@@ -722,12 +449,12 @@
     "Bovada": {
      "open": -13.5,
      "spread": -13.5,
-     "total": 138.5
+     "total": 137.0
     },
     "Draft Kings": {
      "open": -13.5,
      "spread": -13.5,
-     "total": 138.5
+     "total": 137.5
     }
    }
   },
@@ -738,13 +465,30 @@
    "lines": {
     "Bovada": {
      "open": -23.5,
-     "spread": -23.5,
-     "total": 140.5
+     "spread": -25.0,
+     "total": 140.0
     },
     "Draft Kings": {
      "open": -23.5,
-     "spread": -23.5,
-     "total": 140.5
+     "spread": -24.5,
+     "total": 139.5
+    }
+   }
+  },
+  "2026-12-19_florida-gulf-coast_tarleton-st": {
+   "away": "tarleton-st",
+   "date": "2026-12-19",
+   "home": "florida-gulf-coast",
+   "lines": {
+    "Bovada": {
+     "open": -1.5,
+     "spread": -2.5,
+     "total": 143.5
+    },
+    "Draft Kings": {
+     "open": -1.5,
+     "spread": -2.5,
+     "total": 143.5
     }
    }
   },
@@ -753,9 +497,14 @@
    "date": "2026-12-19",
    "home": "fresno-st",
    "lines": {
+    "Bovada": {
+     "open": -7.5,
+     "spread": -6.0,
+     "total": 154.5
+    },
     "Draft Kings": {
      "open": -7.5,
-     "spread": -7.5,
+     "spread": -5.5,
      "total": 153.5
     }
    }
@@ -765,6 +514,11 @@
    "date": "2026-12-19",
    "home": "furman",
    "lines": {
+    "Bovada": {
+     "open": -6.5,
+     "spread": -7.0,
+     "total": 149.5
+    },
     "Draft Kings": {
      "open": -6.5,
      "spread": -6.5,
@@ -779,13 +533,13 @@
    "lines": {
     "Bovada": {
      "open": -5.5,
-     "spread": -5.5,
-     "total": 129.5
+     "spread": -6.5,
+     "total": 130.5
     },
     "Draft Kings": {
      "open": -5.5,
-     "spread": -5.5,
-     "total": 129.5
+     "spread": -6.5,
+     "total": 130.5
     }
    }
   },
@@ -794,9 +548,14 @@
    "date": "2026-12-19",
    "home": "george-washington",
    "lines": {
+    "Bovada": {
+     "open": -6.5,
+     "spread": -7.0,
+     "total": 141.0
+    },
     "Draft Kings": {
      "open": -6.5,
-     "spread": -7.5,
+     "spread": -6.5,
      "total": 141.5
     }
    }
@@ -809,7 +568,7 @@
     "Bovada": {
      "open": -2.5,
      "spread": -2.5,
-     "total": 143.5
+     "total": 143.0
     },
     "Draft Kings": {
      "open": -2.5,
@@ -825,13 +584,76 @@
    "lines": {
     "Bovada": {
      "open": -1.5,
-     "spread": -1.5,
-     "total": 148.5
+     "spread": -1.0,
+     "total": 149.0
     },
     "Draft Kings": {
      "open": -2.5,
      "spread": -1.5,
-     "total": 148.5
+     "total": 149.5
+    }
+   }
+  },
+  "2026-12-19_hampton_maryland-eastern-shore": {
+   "away": "maryland-eastern-shore",
+   "date": "2026-12-19",
+   "home": "hampton",
+   "lines": {
+    "Draft Kings": {
+     "open": -14.5,
+     "spread": -14.5,
+     "total": 126.5
+    }
+   }
+  },
+  "2026-12-19_holy-cross_tcu": {
+   "away": "holy-cross",
+   "date": "2026-12-19",
+   "home": "tcu",
+   "lines": {
+    "Bovada": {
+     "open": -35.5,
+     "spread": -35.5,
+     "total": 150.5
+    },
+    "Draft Kings": {
+     "open": -35.5,
+     "spread": -35.5,
+     "total": 150.5
+    }
+   }
+  },
+  "2026-12-19_houston-christian_lsu-new-orleans": {
+   "away": "lsu-new-orleans",
+   "date": "2026-12-19",
+   "home": "houston-christian",
+   "lines": {
+    "Bovada": {
+     "open": -6.5,
+     "spread": -6.5,
+     "total": 151.5
+    },
+    "Draft Kings": {
+     "open": -8.5,
+     "spread": -6.5,
+     "total": 151.5
+    }
+   }
+  },
+  "2026-12-19_incarnate-word_nicholls": {
+   "away": "nicholls",
+   "date": "2026-12-19",
+   "home": "incarnate-word",
+   "lines": {
+    "Bovada": {
+     "open": -4.5,
+     "spread": -4.5,
+     "total": 138.5
+    },
+    "Draft Kings": {
+     "open": -4.5,
+     "spread": -4.5,
+     "total": 137.5
     }
    }
   },
@@ -843,12 +665,29 @@
     "Bovada": {
      "open": 15.5,
      "spread": 15.5,
-     "total": 154.5
+     "total": 154.0
     },
     "Draft Kings": {
      "open": 15.5,
-     "spread": 16.5,
+     "spread": 15.5,
      "total": 154.5
+    }
+   }
+  },
+  "2026-12-19_jacksonville_usc": {
+   "away": "jacksonville",
+   "date": "2026-12-19",
+   "home": "usc",
+   "lines": {
+    "Bovada": {
+     "open": -27.5,
+     "spread": -27.5,
+     "total": 149.5
+    },
+    "Draft Kings": {
+     "open": -27.5,
+     "spread": -27.5,
+     "total": 148.5
     }
    }
   },
@@ -859,13 +698,13 @@
    "lines": {
     "Bovada": {
      "open": 4.5,
-     "spread": 4.5,
+     "spread": 3.5,
      "total": 152.5
     },
     "Draft Kings": {
      "open": 4.5,
-     "spread": 4.5,
-     "total": 153.5
+     "spread": 3.5,
+     "total": 152.5
     }
    }
   },
@@ -888,13 +727,13 @@
    "lines": {
     "Bovada": {
      "open": 7.5,
-     "spread": 7.5,
-     "total": 158.5
+     "spread": 6.0,
+     "total": 159.0
     },
     "Draft Kings": {
      "open": 7.5,
-     "spread": 7.5,
-     "total": 158.5
+     "spread": 6.5,
+     "total": 159.5
     }
    }
   },
@@ -906,12 +745,12 @@
     "Bovada": {
      "open": -9.5,
      "spread": -9.5,
-     "total": 162.5
+     "total": 163.5
     },
     "Draft Kings": {
      "open": -9.5,
      "spread": -9.5,
-     "total": 162.5
+     "total": 163.5
     }
    }
   },
@@ -923,12 +762,75 @@
     "Bovada": {
      "open": -1.5,
      "spread": -1.5,
-     "total": 151.5
+     "total": 150.5
     },
     "Draft Kings": {
      "open": 1.5,
      "spread": -1.5,
      "total": 150.5
+    }
+   }
+  },
+  "2026-12-19_lafayette_penn-st": {
+   "away": "lafayette",
+   "date": "2026-12-19",
+   "home": "penn-st",
+   "lines": {
+    "Bovada": {
+     "open": -15.5,
+     "spread": -14.5,
+     "total": 152.5
+    },
+    "Draft Kings": {
+     "open": -16.5,
+     "spread": -14.5,
+     "total": 152.5
+    }
+   }
+  },
+  "2026-12-19_lamar_texas-a-m-cc": {
+   "away": "lamar",
+   "date": "2026-12-19",
+   "home": "texas-a-m-cc",
+   "lines": {
+    "Bovada": {
+     "open": -1.5,
+     "spread": -1.5,
+     "total": 158.5
+    },
+    "Draft Kings": {
+     "open": -2.5,
+     "spread": -1.5,
+     "total": 158.5
+    }
+   }
+  },
+  "2026-12-19_lipscomb_se-missouri-st": {
+   "away": "se-missouri-st",
+   "date": "2026-12-19",
+   "home": "lipscomb",
+   "lines": {
+    "Draft Kings": {
+     "open": -4.5,
+     "spread": -4.5,
+     "total": 156.5
+    }
+   }
+  },
+  "2026-12-19_longwood_morgan-st": {
+   "away": "morgan-st",
+   "date": "2026-12-19",
+   "home": "longwood",
+   "lines": {
+    "Bovada": {
+     "open": -13.5,
+     "spread": -13.5,
+     "total": 162.5
+    },
+    "Draft Kings": {
+     "open": -14.5,
+     "spread": -13.5,
+     "total": 162.5
     }
    }
   },
@@ -939,7 +841,7 @@
    "lines": {
     "Draft Kings": {
      "open": 3.5,
-     "spread": 3.5,
+     "spread": 2.5,
      "total": 134.5
     }
    }
@@ -949,9 +851,14 @@
    "date": "2026-12-19",
    "home": "marquette",
    "lines": {
+    "Bovada": {
+     "open": -6.5,
+     "spread": -8.5,
+     "total": 151.5
+    },
     "Draft Kings": {
      "open": -7.5,
-     "spread": -7.5,
+     "spread": -6.5,
      "total": 150.5
     }
    }
@@ -964,12 +871,29 @@
     "Bovada": {
      "open": -4.5,
      "spread": -5.5,
-     "total": 139.5
+     "total": 140.0
     },
     "Draft Kings": {
      "open": -4.5,
      "spread": -5.5,
      "total": 139.5
+    }
+   }
+  },
+  "2026-12-19_mcneese_northwestern-st": {
+   "away": "mcneese",
+   "date": "2026-12-19",
+   "home": "northwestern-st",
+   "lines": {
+    "Bovada": {
+     "open": 8.5,
+     "spread": 8.5,
+     "total": 135.5
+    },
+    "Draft Kings": {
+     "open": 8.5,
+     "spread": 8.5,
+     "total": 135.5
     }
    }
   },
@@ -981,12 +905,12 @@
     "Bovada": {
      "open": -15.5,
      "spread": -15.5,
-     "total": 134.5
+     "total": 135.5
     },
     "Draft Kings": {
      "open": -15.5,
      "spread": -15.5,
-     "total": 134.5
+     "total": 135.5
     }
    }
   },
@@ -998,12 +922,12 @@
     "Bovada": {
      "open": 1.5,
      "spread": 1.5,
-     "total": 145.5
+     "total": 144.5
     },
     "Draft Kings": {
      "open": 1.5,
      "spread": 1.5,
-     "total": 145.5
+     "total": 144.5
     }
    }
   },
@@ -1014,13 +938,47 @@
    "lines": {
     "Bovada": {
      "open": -8.5,
-     "spread": -9.5,
+     "spread": -8.5,
      "total": 152.5
     },
     "Draft Kings": {
      "open": -8.5,
-     "spread": -9.5,
+     "spread": -8.5,
      "total": 152.5
+    }
+   }
+  },
+  "2026-12-19_morehead-st_unc-asheville": {
+   "away": "morehead-st",
+   "date": "2026-12-19",
+   "home": "unc-asheville",
+   "lines": {
+    "Bovada": {
+     "open": -5.5,
+     "spread": -5.5,
+     "total": 143.5
+    },
+    "Draft Kings": {
+     "open": -5.5,
+     "spread": -5.5,
+     "total": 143.5
+    }
+   }
+  },
+  "2026-12-19_navy_presbyterian": {
+   "away": "presbyterian",
+   "date": "2026-12-19",
+   "home": "navy",
+   "lines": {
+    "Bovada": {
+     "open": 4.5,
+     "spread": 4.5,
+     "total": 134.5
+    },
+    "Draft Kings": {
+     "open": 4.5,
+     "spread": 4.5,
+     "total": 134.5
     }
    }
   },
@@ -1031,8 +989,32 @@
    "lines": {
     "Draft Kings": {
      "open": 4.5,
-     "spread": 5.5,
+     "spread": 6.5,
      "total": 147.5
+    }
+   }
+  },
+  "2026-12-19_north-alabama_queens": {
+   "away": "queens",
+   "date": "2026-12-19",
+   "home": "north-alabama",
+   "lines": {
+    "Draft Kings": {
+     "open": 6.5,
+     "spread": 5.5,
+     "total": 164.5
+    }
+   }
+  },
+  "2026-12-19_north-florida_ut-arlington": {
+   "away": "north-florida",
+   "date": "2026-12-19",
+   "home": "ut-arlington",
+   "lines": {
+    "Draft Kings": {
+     "open": -8.5,
+     "spread": -8.5,
+     "total": 165.5
     }
    }
   },
@@ -1043,12 +1025,12 @@
    "lines": {
     "Bovada": {
      "open": 4.5,
-     "spread": 4.5,
-     "total": 148.5
+     "spread": 4.0,
+     "total": 149.0
     },
     "Draft Kings": {
      "open": 4.5,
-     "spread": 4.5,
+     "spread": 3.5,
      "total": 148.5
     }
    }
@@ -1058,10 +1040,15 @@
    "date": "2026-12-19",
    "home": "south-alabama",
    "lines": {
+    "Bovada": {
+     "open": 1.5,
+     "spread": 1.0,
+     "total": 131.0
+    },
     "Draft Kings": {
      "open": 1.5,
      "spread": 1.5,
-     "total": 128.5
+     "total": 131.5
     }
    }
   },
@@ -1072,7 +1059,7 @@
    "lines": {
     "Draft Kings": {
      "open": 8.5,
-     "spread": 8.5,
+     "spread": 10.5,
      "total": 150.5
     }
    }
@@ -1085,12 +1072,12 @@
     "Bovada": {
      "open": 2.5,
      "spread": 2.5,
-     "total": 142.5
+     "total": 143.5
     },
     "Draft Kings": {
      "open": 2.5,
      "spread": 2.5,
-     "total": 142.5
+     "total": 143.5
     }
    }
   },
@@ -1099,10 +1086,32 @@
    "date": "2026-12-19",
    "home": "ucla",
    "lines": {
+    "Bovada": {
+     "open": -33.5,
+     "spread": -34.0,
+     "total": 146.5
+    },
     "Draft Kings": {
      "open": -33.5,
-     "spread": -33.5,
+     "spread": -34.5,
      "total": 146.5
+    }
+   }
+  },
+  "2026-12-19_radford_unc-wilmington": {
+   "away": "radford",
+   "date": "2026-12-19",
+   "home": "unc-wilmington",
+   "lines": {
+    "Bovada": {
+     "open": -10.5,
+     "spread": -10.5,
+     "total": 144.5
+    },
+    "Draft Kings": {
+     "open": -11.5,
+     "spread": -10.5,
+     "total": 144.5
     }
    }
   },
@@ -1111,6 +1120,11 @@
    "date": "2026-12-19",
    "home": "utah",
    "lines": {
+    "Bovada": {
+     "open": -5.5,
+     "spread": -5.5,
+     "total": 150.5
+    },
     "Draft Kings": {
      "open": -4.5,
      "spread": -4.5,
@@ -1123,10 +1137,15 @@
    "date": "2026-12-19",
    "home": "samford",
    "lines": {
+    "Bovada": {
+     "open": -4.5,
+     "spread": -4.5,
+     "total": 157.5
+    },
     "Draft Kings": {
      "open": -5.5,
-     "spread": -5.5,
-     "total": 156.5
+     "spread": -4.5,
+     "total": 157.5
     }
    }
   },
@@ -1138,7 +1157,7 @@
     "Draft Kings": {
      "open": 5.5,
      "spread": 5.5,
-     "total": 141.5
+     "total": 142.5
     }
    }
   },
@@ -1149,13 +1168,42 @@
    "lines": {
     "Bovada": {
      "open": -6.5,
-     "spread": -6.5,
-     "total": 157.5
+     "spread": -7.0,
+     "total": 156.0
     },
     "Draft Kings": {
      "open": -7.5,
      "spread": -7.5,
-     "total": 157.5
+     "total": 155.5
+    }
+   }
+  },
+  "2026-12-19_stephen-f-austin_ut-rio-grande-valley": {
+   "away": "stephen-f-austin",
+   "date": "2026-12-19",
+   "home": "ut-rio-grande-valley",
+   "lines": {
+    "Draft Kings": {
+     "open": 2.5,
+     "spread": 3.5,
+     "total": 141.5
+    }
+   }
+  },
+  "2026-12-19_stonehill_umass": {
+   "away": "stonehill",
+   "date": "2026-12-19",
+   "home": "umass",
+   "lines": {
+    "Bovada": {
+     "open": -13.5,
+     "spread": -13.5,
+     "total": 143.5
+    },
+    "Draft Kings": {
+     "open": -13.5,
+     "spread": -13.5,
+     "total": 144.5
     }
    }
   },
@@ -1166,13 +1214,13 @@
    "lines": {
     "Bovada": {
      "open": 1.5,
-     "spread": 1.5,
+     "spread": -1.0,
      "total": 149.5
     },
     "Draft Kings": {
      "open": 1.5,
-     "spread": 1.5,
-     "total": 149.5
+     "spread": -1.5,
+     "total": 150.5
     }
    }
   },
@@ -1183,13 +1231,30 @@
    "lines": {
     "Bovada": {
      "open": 11.5,
-     "spread": 11.5,
+     "spread": 12.5,
      "total": 162.5
     },
     "Draft Kings": {
      "open": 11.5,
-     "spread": 11.5,
+     "spread": 12.5,
      "total": 162.5
+    }
+   }
+  },
+  "2026-12-19_texas-southern_texas-st": {
+   "away": "texas-southern",
+   "date": "2026-12-19",
+   "home": "texas-st",
+   "lines": {
+    "Bovada": {
+     "open": -20.5,
+     "spread": -20.5,
+     "total": 144.5
+    },
+    "Draft Kings": {
+     "open": -20.5,
+     "spread": -20.5,
+     "total": 144.5
     }
    }
   },
@@ -1233,7 +1298,24 @@
      "total": 142.5
     }
    }
+  },
+  "2026-12-19_west-florida_west-georgia": {
+   "away": "west-florida",
+   "date": "2026-12-19",
+   "home": "west-georgia",
+   "lines": {
+    "Bovada": {
+     "open": -2.5,
+     "spread": -3.5,
+     "total": 148.5
+    },
+    "Draft Kings": {
+     "open": -2.5,
+     "spread": -3.5,
+     "total": 148.5
+    }
+   }
   }
  },
- "updated": "2026-12-18T23:17:47Z"
+ "updated": "2026-12-19T04:30:38Z"
 }
