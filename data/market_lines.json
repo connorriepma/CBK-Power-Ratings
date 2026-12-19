@@ -31870,6 +31870,23 @@
    }
   }
  },
+ "2026-12-18_indiana_missouri": {
+  "away": "missouri",
+  "date": "2026-12-18",
+  "home": "indiana",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -9.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-18_southern-indiana_vanderbilt": {
   "away": "southern-indiana",
   "date": "2026-12-18",
