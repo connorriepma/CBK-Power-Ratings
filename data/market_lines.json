@@ -32387,6 +32387,23 @@
    }
   }
  },
+ "2026-12-19_eastern-michigan_louisville": {
+  "away": "eastern-michigan",
+  "date": "2026-12-19",
+  "home": "louisville",
+  "lines": {
+   "Bovada": {
+    "open": -23.5,
+    "spread": -23.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -23.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-19_georgetown_seton-hall": {
   "away": "seton-hall",
   "date": "2026-12-19",
