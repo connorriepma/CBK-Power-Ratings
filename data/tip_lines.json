@@ -19,46 +19,6 @@
   "savedAt": "2026-12-19T01:29:17Z",
   "start": "2026-12-19T01:30:00.000Z"
  },
- "2026-12-18_belmont_bradley": {
-  "away": "belmont",
-  "date": "2026-12-18",
-  "home": "bradley",
-  "lines": {
-   "Bovada": {
-    "open": 2.5,
-    "spread": 1.5,
-    "total": 131.0
-   },
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 1.5,
-    "total": 131.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T00:54:10Z",
-  "start": "2026-12-19T01:00:00.000Z"
- },
- "2026-12-18_high-point_lsu": {
-  "away": "high-point",
-  "date": "2026-12-18",
-  "home": "lsu",
-  "lines": {
-   "Bovada": {
-    "open": -8.5,
-    "spread": -8.5,
-    "total": 154.5
-   },
-   "Draft Kings": {
-    "open": -9.5,
-    "spread": -8.5,
-    "total": 154.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T00:54:10Z",
-  "start": "2026-12-19T01:00:00.000Z"
- },
  "2026-12-18_iona_saint-mary-s": {
   "away": "iona",
   "date": "2026-12-18",
@@ -93,26 +53,6 @@
   "phase": "pre",
   "savedAt": "2026-12-19T02:24:27Z",
   "start": "2026-12-19T02:30:00.000Z"
- },
- "2026-12-18_kansas-st_little-rock": {
-  "away": "little-rock",
-  "date": "2026-12-18",
-  "home": "kansas-st",
-  "lines": {
-   "Bovada": {
-    "open": -13.5,
-    "spread": -13.5,
-    "total": 156.5
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 156.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T00:54:10Z",
-  "start": "2026-12-19T01:00:00.000Z"
  },
  "2026-12-18_montana_pepperdine": {
   "away": "pepperdine",
@@ -154,25 +94,25 @@
   "savedAt": "2026-12-19T02:54:36Z",
   "start": "2026-12-19T03:00:00.000Z"
  },
- "2026-12-18_northern-iowa_southern-illinois": {
-  "away": "northern-iowa",
+ "2026-12-18_pacific_southern": {
+  "away": "southern",
   "date": "2026-12-18",
-  "home": "southern-illinois",
+  "home": "pacific",
   "lines": {
    "Bovada": {
-    "open": -7.5,
-    "spread": -8.0,
-    "total": 155.5
+    "open": -14.5,
+    "spread": -14.0,
+    "total": 145.5
    },
    "Draft Kings": {
-    "open": -7.5,
-    "spread": -8.5,
-    "total": 155.5
+    "open": -14.5,
+    "spread": -14.5,
+    "total": 145.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:54:10Z",
-  "start": "2026-12-19T01:00:00.000Z"
+  "savedAt": "2026-12-19T03:39:49Z",
+  "start": "2026-12-19T04:00:00.000Z"
  },
  "2026-12-18_san-jose-st_stanford": {
   "away": "san-jose-st",
@@ -193,26 +133,6 @@
   "phase": "pre",
   "savedAt": "2026-12-19T02:54:36Z",
   "start": "2026-12-19T03:00:00.000Z"
- },
- "2026-12-18_uc-riverside_utah-tech": {
-  "away": "utah-tech",
-  "date": "2026-12-18",
-  "home": "uc-riverside",
-  "lines": {
-   "Bovada": {
-    "open": -4.5,
-    "spread": -4.5,
-    "total": 152.5
-   },
-   "Draft Kings": {
-    "open": -4.5,
-    "spread": -4.5,
-    "total": 153.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T00:54:10Z",
-  "start": "2026-12-19T01:00:00.000Z"
  },
  "2026-12-18_uc-santa-barbara_weber-st": {
   "away": "weber-st",
