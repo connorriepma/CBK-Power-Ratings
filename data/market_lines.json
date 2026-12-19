@@ -32387,6 +32387,23 @@
    }
   }
  },
+ "2026-12-19_appalachian-st_louisiana-tech": {
+  "away": "appalachian-st",
+  "date": "2026-12-19",
+  "home": "louisiana-tech",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -2.5,
+    "total": 131.0
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 131.5
+   }
+  }
+ },
  "2026-12-19_arkansas-st_georgia-southern": {
   "away": "georgia-southern",
   "date": "2026-12-19",
@@ -32401,6 +32418,23 @@
     "open": -12.5,
     "spread": -13.5,
     "total": 175.5
+   }
+  }
+ },
+ "2026-12-19_auburn_wisconsin": {
+  "away": "auburn",
+  "date": "2026-12-19",
+  "home": "wisconsin",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 7.0,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 146.5
    }
   }
  },
@@ -32588,6 +32622,23 @@
     "open": -1.5,
     "spread": -4.5,
     "total": 148.5
+   }
+  }
+ },
+ "2026-12-19_furman_western-carolina": {
+  "away": "western-carolina",
+  "date": "2026-12-19",
+  "home": "furman",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -5.0,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -4.5,
+    "total": 150.5
    }
   }
  },
@@ -32901,6 +32952,23 @@
     "open": -11.5,
     "spread": -10.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-19_smu_unlv": {
+  "away": "unlv",
+  "date": "2026-12-19",
+  "home": "smu",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 159.5
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 159.5
    }
   }
  },
