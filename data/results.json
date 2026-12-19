@@ -2432,6 +2432,7 @@
 {"date":"2026-12-18","home":"charleston","away":"northern-colorado","neutral":false,"homeScore":87,"awayScore":80,"line":-5,"ts":"2026-12-19T02:05:16.103Z"},
 {"date":"2026-12-18","home":"colorado-st","away":"nevada","neutral":true,"homeScore":83,"awayScore":96,"line":3,"ts":"2026-12-18T23:37:45.000Z"},
 {"date":"2026-12-18","home":"davidson","away":"drake","neutral":true,"homeScore":56,"awayScore":45,"line":-7.5,"ts":"2026-12-19T02:09:11.000Z"},
+{"date":"2026-12-18","home":"east-carolina","away":"campbell","neutral":false,"homeScore":80,"awayScore":89,"line":1.0,"ot":1,"ts":"2026-12-19T02:39:20.000Z"},
 {"date":"2026-12-18","home":"eastern-kentucky","away":"south-dakota-st","neutral":false,"homeScore":62,"awayScore":69,"line":4.5,"ts":"2026-12-19T02:09:11.000Z"},
 {"date":"2026-12-18","home":"florida","away":"grand-canyon","neutral":true,"homeScore":92,"awayScore":88,"line":-9.5,"ts":"2026-12-19T01:39:01.000Z"},
 {"date":"2026-12-18","home":"gardner-webb","away":"non-d1-opponent","neutral":false,"homeScore":100,"awayScore":68,"line":null,"ts":"2026-12-19T01:23:56.000Z"},
@@ -2443,10 +2444,13 @@
 {"date":"2026-12-18","home":"niagara","away":"binghamton","neutral":false,"homeScore":82,"awayScore":91,"line":-0.5,"ts":"2026-12-19T01:39:01.000Z"},
 {"date":"2026-12-18","home":"norfolk-st","away":"non-d1-opponent","neutral":false,"homeScore":124,"awayScore":72,"line":null,"ts":"2026-12-19T01:54:06.000Z"},
 {"date":"2026-12-18","home":"pittsburgh","away":"georgia-st","neutral":false,"homeScore":77,"awayScore":70,"line":-21.5,"buy":3.01,"ts":"2026-12-19T02:09:11.000Z"},
+{"date":"2026-12-18","home":"richmond","away":"william-mary","neutral":false,"homeScore":87,"awayScore":96,"line":-6.0,"ot":1,"ts":"2026-12-19T02:39:20.000Z"},
 {"date":"2026-12-18","home":"saint-peter-s","away":"le-moyne","neutral":false,"homeScore":67,"awayScore":77,"line":-4.5,"ot":1,"ts":"2026-12-19T02:24:16.000Z"},
 {"date":"2026-12-18","home":"stony-brook","away":"new-haven","neutral":false,"homeScore":86,"awayScore":53,"line":-13,"ts":"2026-12-19T01:23:56.000Z"},
+{"date":"2026-12-18","home":"tulane","away":"mississippi-valley-st","neutral":false,"homeScore":69,"awayScore":60,"line":-13.5,"ts":"2026-12-19T02:39:20.000Z"},
 {"date":"2026-12-18","home":"valparaiso","away":"siu-edwardsville","neutral":false,"homeScore":74,"awayScore":70,"line":-10.0,"ts":"2026-12-19T02:24:16.000Z"},
 {"date":"2026-12-18","home":"vanderbilt","away":"southern-indiana","neutral":false,"homeScore":93,"awayScore":66,"line":-37,"buy":4,"ts":"2026-12-19T00:08:08.000Z"},
 {"date":"2026-12-18","home":"western-michigan","away":"non-d1-opponent","neutral":false,"homeScore":94,"awayScore":50,"line":null,"ts":"2026-12-19T02:09:11.000Z"},
+{"date":"2026-12-18","home":"wichita-st","away":"south-carolina-st","neutral":false,"homeScore":91,"awayScore":65,"line":-30.5,"buy":4.0,"ts":"2026-12-19T02:39:20.000Z"},
 {"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"}
 ]
