@@ -32387,6 +32387,40 @@
    }
   }
  },
+ "2026-12-19_arkansas-st_georgia-southern": {
+  "away": "georgia-southern",
+  "date": "2026-12-19",
+  "home": "arkansas-st",
+  "lines": {
+   "Bovada": {
+    "open": -12.5,
+    "spread": -14.0,
+    "total": 175.5
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -13.5,
+    "total": 175.5
+   }
+  }
+ },
+ "2026-12-19_austin-peay_bellarmine": {
+  "away": "bellarmine",
+  "date": "2026-12-19",
+  "home": "austin-peay",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.0,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 141.5
+   }
+  }
+ },
  "2026-12-19_ball-st_miami-oh": {
   "away": "ball-st",
   "date": "2026-12-19",
@@ -32637,6 +32671,23 @@
    }
   }
  },
+ "2026-12-19_kentucky_north-carolina": {
+  "away": "kentucky",
+  "date": "2026-12-19",
+  "home": "north-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-19_lafayette_penn-st": {
   "away": "lafayette",
   "date": "2026-12-19",
@@ -32651,6 +32702,23 @@
     "open": -16.5,
     "spread": -14.5,
     "total": 151.5
+   }
+  }
+ },
+ "2026-12-19_longwood_morgan-st": {
+  "away": "morgan-st",
+  "date": "2026-12-19",
+  "home": "longwood",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 163.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -12.5,
+    "total": 164.5
    }
   }
  },
