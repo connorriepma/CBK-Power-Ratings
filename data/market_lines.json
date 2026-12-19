@@ -32591,6 +32591,23 @@
    }
   }
  },
+ "2026-12-19_george-mason_towson": {
+  "away": "towson",
+  "date": "2026-12-19",
+  "home": "george-mason",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 130.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -6.5,
+    "total": 131.5
+   }
+  }
+ },
  "2026-12-19_georgetown_seton-hall": {
   "away": "seton-hall",
   "date": "2026-12-19",
@@ -32952,6 +32969,23 @@
     "open": -20.5,
     "spread": -20.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-19_wake-forest_west-virginia": {
+  "away": "west-virginia",
+  "date": "2026-12-19",
+  "home": "wake-forest",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 7.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 142.5
    }
   }
  },
