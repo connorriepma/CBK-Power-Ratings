@@ -31870,6 +31870,23 @@
    }
   }
  },
+ "2026-12-18_fairleigh-dickinson_loyola-md": {
+  "away": "fairleigh-dickinson",
+  "date": "2026-12-18",
+  "home": "loyola-md",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 1.0,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 1.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-18_florida-atlantic_loyola-chicago": {
   "away": "florida-atlantic",
   "date": "2026-12-18",
