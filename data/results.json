@@ -2427,6 +2427,7 @@
 {"date":"2026-12-17","home":"uc-davis","away":"idaho-st","neutral":false,"homeScore":83,"awayScore":58,"line":-6.0,"ts":"2026-12-18T04:06:31.000Z"},
 {"date":"2026-12-17","home":"wagner","away":"manhattan","neutral":false,"homeScore":71,"awayScore":81,"line":-1.5,"ot":1,"ts":"2026-12-18T02:36:05.000Z"},
 {"date":"2026-12-18","home":"arkansas-pine-bluff","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"},
+{"date":"2026-12-18","home":"bucknell","away":"non-d1-opponent","neutral":false,"homeScore":101,"awayScore":45,"line":null,"ts":"2026-12-19T01:54:06.000Z"},
 {"date":"2026-12-18","home":"charleston-southern","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":65,"line":null,"ts":"2026-12-18T21:06:08.000Z"},
 {"date":"2026-12-18","home":"colorado-st","away":"nevada","neutral":true,"homeScore":83,"awayScore":96,"line":3.0,"ts":"2026-12-18T23:37:45.000Z"},
 {"date":"2026-12-18","home":"florida","away":"grand-canyon","neutral":true,"homeScore":92,"awayScore":88,"line":-9.5,"ts":"2026-12-19T01:39:01.000Z"},
@@ -2434,7 +2435,9 @@
 {"date":"2026-12-18","home":"illinois-chicago","away":"charlotte","neutral":false,"homeScore":63,"awayScore":67,"line":-1.5,"ts":"2026-12-18T19:50:21.000Z"},
 {"date":"2026-12-18","home":"indiana","away":"missouri","neutral":false,"homeScore":92,"awayScore":57,"line":-8.5,"ts":"2026-12-19T00:38:31.000Z"},
 {"date":"2026-12-18","home":"loyola-chicago","away":"florida-atlantic","neutral":true,"homeScore":72,"awayScore":50,"line":-1.0,"ts":"2026-12-18T21:06:08.000Z"},
+{"date":"2026-12-18","home":"loyola-md","away":"fairleigh-dickinson","neutral":false,"homeScore":60,"awayScore":68,"line":2.0,"ts":"2026-12-19T01:54:06.000Z"},
 {"date":"2026-12-18","home":"niagara","away":"binghamton","neutral":false,"homeScore":82,"awayScore":91,"line":-0.5,"ts":"2026-12-19T01:39:01.000Z"},
+{"date":"2026-12-18","home":"norfolk-st","away":"non-d1-opponent","neutral":false,"homeScore":124,"awayScore":72,"line":null,"ts":"2026-12-19T01:54:06.000Z"},
 {"date":"2026-12-18","home":"stony-brook","away":"new-haven","neutral":false,"homeScore":86,"awayScore":53,"line":-13.0,"ts":"2026-12-19T01:23:56.000Z"},
 {"date":"2026-12-18","home":"vanderbilt","away":"southern-indiana","neutral":false,"homeScore":93,"awayScore":66,"line":-37.0,"buy":4.0,"ts":"2026-12-19T00:08:08.000Z"},
 {"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"}
