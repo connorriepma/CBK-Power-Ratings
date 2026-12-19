@@ -32069,6 +32069,18 @@
    }
   }
  },
+ "2026-12-18_iona_saint-mary-s": {
+  "away": "iona",
+  "date": "2026-12-18",
+  "home": "saint-mary-s",
+  "lines": {
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-18_iowa-st_missouri-st": {
   "away": "iowa-st",
   "date": "2026-12-18",
