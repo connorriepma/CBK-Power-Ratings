@@ -31887,6 +31887,23 @@
    }
   }
  },
+ "2026-12-18_new-haven_stony-brook": {
+  "away": "new-haven",
+  "date": "2026-12-18",
+  "home": "stony-brook",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 127.0
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -15.5,
+    "total": 127.5
+   }
+  }
+ },
  "2026-12-18_southern-indiana_vanderbilt": {
   "away": "southern-indiana",
   "date": "2026-12-18",
