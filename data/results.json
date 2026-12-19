@@ -2469,9 +2469,13 @@
 {"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"},
 {"date":"2026-12-19","home":"delaware-st","away":"non-d1-opponent","neutral":false,"homeScore":77,"awayScore":68,"line":null,"ts":"2026-12-19T19:55:21.000Z"},
 {"date":"2026-12-19","home":"georgetown","away":"seton-hall","neutral":false,"homeScore":66,"awayScore":69,"line":-3.0,"ts":"2026-12-19T19:25:15.000Z"},
+{"date":"2026-12-19","home":"maryland","away":"south-carolina","neutral":true,"homeScore":66,"awayScore":75,"line":-2.0,"ts":"2026-12-19T20:10:26.000Z"},
+{"date":"2026-12-19","home":"miami-oh","away":"ball-st","neutral":false,"homeScore":85,"awayScore":54,"line":-11.5,"ts":"2026-12-19T20:10:26.000Z"},
 {"date":"2026-12-19","home":"ohio-st","away":"kansas","neutral":true,"homeScore":82,"awayScore":90,"line":6.5,"ts":"2026-12-19T19:25:15.000Z"},
+{"date":"2026-12-19","home":"penn","away":"monmouth","neutral":false,"homeScore":73,"awayScore":59,"line":-8.5,"ts":"2026-12-19T20:10:26.000Z"},
 {"date":"2026-12-19","home":"south-dakota","away":"chicago-st","neutral":false,"homeScore":71,"awayScore":53,"line":-6.5,"ts":"2026-12-19T19:10:10.000Z"},
 {"date":"2026-12-19","home":"st-bonaventure","away":"mercyhurst","neutral":false,"homeScore":64,"awayScore":67,"line":-18.0,"buy":1.55,"ts":"2026-12-19T19:10:10.000Z"},
 {"date":"2026-12-19","home":"syracuse","away":"providence","neutral":true,"homeScore":80,"awayScore":60,"line":2.5,"ts":"2026-12-19T19:25:15.000Z"},
+{"date":"2026-12-19","home":"the-citadel","away":"tennessee-tech","neutral":false,"homeScore":57,"awayScore":109,"line":10.5,"ts":"2026-12-19T20:10:26.000Z"},
 {"date":"2026-12-19","home":"umass","away":"stonehill","neutral":false,"homeScore":69,"awayScore":57,"line":-11.0,"ts":"2026-12-19T19:55:21.000Z"}
 ]
