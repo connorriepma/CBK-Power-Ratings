@@ -46,7 +46,8 @@
     return {
       id: String(d.id), gameId: String(d.gameId), date: String(d.date), home: String(d.home), away: String(d.away),
       neutral: !!d.neutral, pick: String(d.pick), type: 'spread', line: d.line,
-      modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : ''
+      modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : '',
+      noClv: !!d.noClv, ml: !!d.ml    // set on bets carried over from the old Plays tab
     };
   }
 
@@ -86,7 +87,8 @@
   // Closing line: only saved once the game is final.
   function closeOf(p) { var ln = dkLine(p, closes[p.gameId] || tipLines[p.gameId]); return ln ? sideOf(p, ln.spread) : null; }
   function atTipOnly(p) { return !closes[p.gameId] && !!tipLines[p.gameId]; }
-  function clvOf(p) { var c = closeOf(p); return c === null ? null : M.clv(p.line, c); }
+  // Bets carried over from the old Plays tab were taken at BetMGM (and one is a moneyline), so they have no like-for-like Draft Kings close.
+  function clvOf(p) { if (p.noClv) return null; var c = closeOf(p); return c === null ? null : M.clv(p.line, c); }
   // Average of the vs-spread margin (the pick's margin plus the line you took) across graded leans.
   function coverBox(list) {
     var g = list.filter(function (e) { return e.result; });
@@ -152,7 +154,7 @@
     return '<tr class="pl-row">' +
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
-      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + M.fmtLine(p.line) + '</span></span></td>' +
+      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span></span></td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
@@ -169,7 +171,7 @@
     }))) + coverBox(list) + clvBoxes(list);
     var dogs = list.filter(function (e) { return e.dog && e.result; }), dogWins = dogs.filter(function (e) { return e.dogWin; }).length;
     $('pl-foot').textContent = list.length
-      ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'Leans are lines you like but have no money on, so there are no odds or units: only a record. A moneyline lean wins if the team wins the game outright. ' +
+      ? (dogs.length ? 'Underdogs that won outright: ' + dogWins + ' of ' + dogs.length + ' underdog leans played. ' : '') + 'This is the one list of every bet and lean, including the bets from the old Plays tab: those have no CLV (taken at BetMGM) and the moneyline one wins if the team wins outright. No odds or units are tracked, only a record. ' +
         'Entered is when you first saved the lean, in your local time; editing a lean does not change it. ' +
         'Edge (spread leans only) is your line minus the model’s line from the same side, saved when the lean was entered: positive means you got a better number than the model. ' +
         'CLV (spread only) is your line minus the Draft Kings closing line from the same side, in points: positive means you beat the close. It shows the line at tip off as soon as a game starts, then the final closing line once it is saved.'
@@ -252,6 +254,8 @@
         modelLine: typeof snap === 'number' ? snap : null,
         ts: old && old.ts ? old.ts : new Date().toISOString()
       };
+      if (old && old.noClv) entry.noClv = true;   // keep the flags on bets carried over from the old Plays tab
+      if (old && old.ml) { entry.ml = true; entry.line = 0; }
       owner.setNote('Saving…', false);
       return coll.mutate(function (list) {
         var hit = false;
