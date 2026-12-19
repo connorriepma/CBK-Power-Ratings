@@ -32353,6 +32353,23 @@
    }
   }
  },
+ "2026-12-19_abilene-christian_stetson": {
+  "away": "abilene-christian",
+  "date": "2026-12-19",
+  "home": "stetson",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 2.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 1.5,
+    "total": 150.5
+   }
+  }
+ },
  "2026-12-19_akron_bowling-green": {
   "away": "bowling-green",
   "date": "2026-12-19",
@@ -32549,6 +32566,40 @@
     "open": 7.5,
     "spread": 5.5,
     "total": 161.5
+   }
+  }
+ },
+ "2026-12-19_kennesaw-st_south-florida": {
+  "away": "kennesaw-st",
+  "date": "2026-12-19",
+  "home": "south-florida",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -9.0,
+    "total": 164.0
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 164.5
+   }
+  }
+ },
+ "2026-12-19_lafayette_penn-st": {
+  "away": "lafayette",
+  "date": "2026-12-19",
+  "home": "penn-st",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -14.5,
+    "total": 153.0
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -14.5,
+    "total": 151.5
    }
   }
  },
