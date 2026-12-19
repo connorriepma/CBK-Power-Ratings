@@ -32120,6 +32120,23 @@
    }
   }
  },
+ "2026-12-18_montana_pepperdine": {
+  "away": "pepperdine",
+  "date": "2026-12-18",
+  "home": "montana",
+  "lines": {
+   "Bovada": {
+    "open": 4.0,
+    "spread": 2.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 2.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-18_new-haven_stony-brook": {
   "away": "new-haven",
   "date": "2026-12-18",
