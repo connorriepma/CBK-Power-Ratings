@@ -2431,5 +2431,6 @@
 {"date":"2026-12-18","home":"colorado-st","away":"nevada","neutral":true,"homeScore":83,"awayScore":96,"line":3.0,"ts":"2026-12-18T23:37:45.000Z"},
 {"date":"2026-12-18","home":"illinois-chicago","away":"charlotte","neutral":false,"homeScore":63,"awayScore":67,"line":-1.5,"ts":"2026-12-18T19:50:21.000Z"},
 {"date":"2026-12-18","home":"loyola-chicago","away":"florida-atlantic","neutral":true,"homeScore":72,"awayScore":50,"line":-1.0,"ts":"2026-12-18T21:06:08.000Z"},
+{"date":"2026-12-18","home":"vanderbilt","away":"southern-indiana","neutral":false,"homeScore":93,"awayScore":66,"line":-37.0,"buy":4.0,"ts":"2026-12-19T00:08:08.000Z"},
 {"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"}
 ]
