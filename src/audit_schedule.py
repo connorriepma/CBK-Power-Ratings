@@ -85,9 +85,10 @@ def bracket_pairs(brackets: dict) -> set:
     return out
 
 
-def plan(games, names, schedule, results, brackets, tbd=None):
+def plan(games, names, schedule, results, brackets, tbd=None, suppressed=None):
     """Return (changes, notes). changes: list of dicts {type, ...}; nothing is modified."""
     tbd = tbd or []
+    never = {(x["date"], frozenset(x["teams"])) for x in (suppressed or [])}
     tbd_site = {(x["team"], x["date"]): x.get("site") for x in tbd}
     done = {ing.result_id(r["date"], r["home"], r["away"]) for r in results}
     ev_teams = [set(t) for t in bracket_pairs(brackets)]
@@ -180,6 +181,9 @@ def plan(games, names, schedule, results, brackets, tbd=None):
                 continue
             if in_bracket_event(r["h"], r["a"]):
                 notes.append(f'bracket game left to the bracket automation: {r["date"]} {r["g"]["awayTeam"]} @ {r["g"]["homeTeam"]}')
+                continue
+            if (r["date"], frozenset((r["h"], r["a"]))) in never:
+                notes.append(f'not added, on your never-add list (data/suppressed_games.json): {r["date"]} {r["g"]["awayTeam"]} @ {r["g"]["homeTeam"]}')
                 continue
             row = {"date": r["date"], "home": r["h"], "away": r["a"],
                    "neutral": bool(r["g"].get("neutralSite")), "conf": bool(r["g"].get("conferenceGame", False))}
@@ -379,7 +383,9 @@ def main() -> int:
         print("\n".join(lines))
         return 0
     games = fetch_season(key, date.fromisoformat(args.start), date.fromisoformat(args.end))
-    changes, notes = plan(games, names, schedule, results, brackets, tbd)
+    sup_path = ing.DATA / "suppressed_games.json"
+    suppressed = json.loads(sup_path.read_text(encoding="utf-8")) if sup_path.exists() else []
+    changes, notes = plan(games, names, schedule, results, brackets, tbd, suppressed)
 
     out = [f"API games: {len(games)}", f"Mode: {'APPLY' if args.apply else 'dry run (nothing written)'}", ""]
     for t in ("add", "replace", "date", "neutral", "postpone"):

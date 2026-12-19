@@ -67,3 +67,5 @@ Preseason ratings are set. Score entry is built and ratings update from results 
 Connor Riepma
 
 Postponed games with no new date yet are listed in [`data/postponed.json`](data/postponed.json) and removed from the schedule. When the API reports a final score for one of those pairs, the score ingest adds the game to the schedule on the date it was played, saves the score and drops the pair from the list. If the new date is announced first, add the game to `data/schedule.json` as usual (and remove the pair from `postponed.json`).
+
+Games that were never played but that the API still lists (for example a non-D1 game that was cancelled) go in [`data/suppressed_games.json`](data/suppressed_games.json) as `{"date", "teams": [A, B], "note"}`. Remove the row from the schedule and add the entry here, and the schedule sync will not put the game back. Use `"Non D1 Opponent"` for a non-D1 team.

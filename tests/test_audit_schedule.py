@@ -170,3 +170,16 @@ class CancelledTests(unittest.TestCase):
         changes, notes = aud.plan([g], NAMES, [], [], BRACKETS)
         self.assertEqual(changes, [])
         self.assertTrue(any("cancelled" in n for n in notes))
+
+
+class SuppressedTests(unittest.TestCase):
+    def test_never_add_list_blocks_the_add(self):
+        g = {"season": ing.SEASON, "seasonLabel": ing.SEASON_LABEL, "status": "scheduled", "homeTeam": "USC Upstate",
+             "awayTeam": "Paine", "startDate": "2026-12-18T22:00:00.000Z", "neutralSite": False,
+             "homePoints": None, "awayPoints": None}
+        changes, _ = aud.plan([g], NAMES, [], [], BRACKETS)
+        self.assertEqual([c["type"] for c in changes], ["add"])
+        sup = [{"date": "2026-12-18", "teams": ["USC Upstate", "Non D1 Opponent"]}]
+        changes, notes = aud.plan([g], NAMES, [], [], BRACKETS, None, sup)
+        self.assertEqual(changes, [])
+        self.assertTrue(any("never-add" in n for n in notes))
