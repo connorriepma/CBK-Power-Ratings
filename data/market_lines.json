@@ -31836,6 +31836,18 @@
    }
   }
  },
+ "2026-12-18_charleston_northern-colorado": {
+  "away": "northern-colorado",
+  "date": "2026-12-18",
+  "home": "charleston",
+  "lines": {
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -12.5,
+    "total": 164.5
+   }
+  }
+ },
  "2026-12-18_charlotte_illinois-chicago": {
   "away": "charlotte",
   "date": "2026-12-18",
@@ -31867,6 +31879,40 @@
     "open": 5.5,
     "spread": 4.5,
     "total": 148.5
+   }
+  }
+ },
+ "2026-12-18_davidson_drake": {
+  "away": "drake",
+  "date": "2026-12-18",
+  "home": "davidson",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -3.5,
+    "total": 138.5
+   }
+  }
+ },
+ "2026-12-18_eastern-kentucky_south-dakota-st": {
+  "away": "south-dakota-st",
+  "date": "2026-12-18",
+  "home": "eastern-kentucky",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 150.5
    }
   }
  },
@@ -31917,6 +31963,23 @@
    "Draft Kings": {
     "open": -10.5,
     "spread": -11.5,
+    "total": 148.5
+   }
+  }
+ },
+ "2026-12-18_georgia-st_pittsburgh": {
+  "away": "georgia-st",
+  "date": "2026-12-18",
+  "home": "pittsburgh",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -21.0,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -21.5,
     "total": 148.5
    }
   }
