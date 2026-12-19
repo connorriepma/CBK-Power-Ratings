@@ -32353,6 +32353,23 @@
    }
   }
  },
+ "2026-12-19_ball-st_miami-oh": {
+  "away": "ball-st",
+  "date": "2026-12-19",
+  "home": "miami-oh",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -13.0,
+    "total": 153.0
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -13.5,
+    "total": 153.5
+   }
+  }
+ },
  "2026-12-19_chicago-st_south-dakota": {
   "away": "chicago-st",
   "date": "2026-12-19",
@@ -32404,6 +32421,23 @@
    }
   }
  },
+ "2026-12-19_maryland_south-carolina": {
+  "away": "south-carolina",
+  "date": "2026-12-19",
+  "home": "maryland",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 141.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 141.5
+   }
+  }
+ },
  "2026-12-19_mercyhurst_st-bonaventure": {
   "away": "mercyhurst",
   "date": "2026-12-19",
@@ -32418,6 +32452,23 @@
     "open": -15.5,
     "spread": -13.5,
     "total": 133.5
+   }
+  }
+ },
+ "2026-12-19_monmouth_penn": {
+  "away": "monmouth",
+  "date": "2026-12-19",
+  "home": "penn",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -8.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -7.5,
+    "total": 150.5
    }
   }
  },
@@ -32452,6 +32503,23 @@
     "open": -13.5,
     "spread": -13.5,
     "total": 142.5
+   }
+  }
+ },
+ "2026-12-19_tennessee-tech_the-citadel": {
+  "away": "tennessee-tech",
+  "date": "2026-12-19",
+  "home": "the-citadel",
+  "lines": {
+   "Bovada": {
+    "open": 11.5,
+    "spread": 14.5,
+    "total": 163.5
+   },
+   "Draft Kings": {
+    "open": 11.5,
+    "spread": 14.5,
+    "total": 163.5
    }
   }
  }
