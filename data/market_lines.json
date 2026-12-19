@@ -32255,5 +32255,22 @@
     "total": 153.5
    }
   }
+ },
+ "2026-12-18_uc-santa-barbara_weber-st": {
+  "away": "weber-st",
+  "date": "2026-12-18",
+  "home": "uc-santa-barbara",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -19.5,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -19.5,
+    "total": 148.5
+   }
+  }
  }
 }
