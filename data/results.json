@@ -2494,5 +2494,6 @@
 {"date":"2026-12-19","home":"the-citadel","away":"tennessee-tech","neutral":false,"homeScore":57,"awayScore":109,"line":10.5,"ts":"2026-12-19T20:10:26.000Z"},
 {"date":"2026-12-19","home":"umass","away":"stonehill","neutral":false,"homeScore":69,"awayScore":57,"line":-11.0,"ts":"2026-12-19T19:55:21.000Z"},
 {"date":"2026-12-19","home":"unc-wilmington","away":"radford","neutral":false,"homeScore":92,"awayScore":64,"line":-10.5,"ts":"2026-12-19T21:10:43.000Z"},
+{"date":"2026-12-19","home":"ut-martin","away":"non-d1-opponent","neutral":false,"homeScore":125,"awayScore":35,"line":null,"ts":"2026-12-19T21:40:54.000Z"},
 {"date":"2026-12-19","home":"west-georgia","away":"west-florida","neutral":false,"homeScore":74,"awayScore":66,"line":-2.0,"ts":"2026-12-19T21:10:43.000Z"}
 ]
