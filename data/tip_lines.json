@@ -211,7 +211,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:08:20Z",
+  "savedAt": "2026-12-19T00:23:25Z",
   "start": "2026-12-19T00:30:00.000Z"
  },
  "2026-12-18_new-haven_stony-brook": {
@@ -291,27 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T00:08:20Z",
+  "savedAt": "2026-12-19T00:23:25Z",
   "start": "2026-12-19T00:30:00.000Z"
- },
- "2026-12-18_southern-indiana_vanderbilt": {
-  "away": "southern-indiana",
-  "date": "2026-12-18",
-  "home": "vanderbilt",
-  "lines": {
-   "Bovada": {
-    "open": -38.5,
-    "spread": -38.5,
-    "total": 150.5
-   },
-   "Draft Kings": {
-    "open": -38.5,
-    "spread": -38.5,
-    "total": 148.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-18T21:51:57Z",
-  "start": "2026-12-18T22:00:00.000Z"
  }
 }
