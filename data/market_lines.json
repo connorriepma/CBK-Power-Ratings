@@ -32370,6 +32370,40 @@
    }
   }
  },
+ "2026-12-19_georgetown_seton-hall": {
+  "away": "seton-hall",
+  "date": "2026-12-19",
+  "home": "georgetown",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -3.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 141.5
+   }
+  }
+ },
+ "2026-12-19_kansas_ohio-st": {
+  "away": "kansas",
+  "date": "2026-12-19",
+  "home": "ohio-st",
+  "lines": {
+   "Bovada": {
+    "open": 7.5,
+    "spread": 6.0,
+    "total": 161.0
+   },
+   "Draft Kings": {
+    "open": 7.5,
+    "spread": 5.5,
+    "total": 161.5
+   }
+  }
+ },
  "2026-12-19_mercyhurst_st-bonaventure": {
   "away": "mercyhurst",
   "date": "2026-12-19",
@@ -32384,6 +32418,23 @@
     "open": -15.5,
     "spread": -13.5,
     "total": 133.5
+   }
+  }
+ },
+ "2026-12-19_providence_syracuse": {
+  "away": "providence",
+  "date": "2026-12-19",
+  "home": "syracuse",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 5.0,
+    "total": 141.5
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 4.5,
+    "total": 141.5
    }
   }
  }
