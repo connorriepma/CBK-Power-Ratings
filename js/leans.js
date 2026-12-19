@@ -118,7 +118,15 @@
   function summaryHTML(s) {
     function box(val, label, cls) { return '<div><b class="' + (cls || '') + '">' + val + '</b><span>' + label + '</span></div>'; }
     return box(s.w + '-' + s.l + '-' + s.p, 'ATS record (W-L-P)') +
-      box(s.winPct === null ? '&mdash;' : M.fmtPct(s.winPct, false), 'Win %');
+      box(s.winPct === null ? '&mdash;' : M.fmtPct(s.winPct, false), 'Win %') + roiBox(s);
+  }
+
+  // Leans carry no odds, so ROI assumes every lean was bet at -110 for the same stake. A win returns 100/110 of the stake, a loss costs it, a push is left out.
+  function roiBox(s) {
+    var n = s.w + s.l;
+    if (!n) return '';
+    var roi = (s.w * (100 / 110) - s.l) / n;
+    return '<div><b class="' + tone(roi) + '">' + M.fmtPct(roi, true) + '</b><span>ROI at -110 (flat)</span></div>';
   }
 
   function clvCell(p) {
