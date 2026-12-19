@@ -16845,7 +16845,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-19",
+  "date": "2027-01-20",
   "home": "New Mexico",
   "away": "San Jose St",
   "neutral": false,
@@ -17053,7 +17053,7 @@
   "conf": true
  },
  {
-  "date": "2027-02-02",
+  "date": "2027-02-03",
   "home": "UC Davis",
   "away": "Nevada",
   "neutral": false,
@@ -24512,7 +24512,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-11",
   "home": "Elon",
   "away": "UNC Wilmington",
   "neutral": false,
@@ -24898,7 +24898,7 @@
   "conf": true
  },
  {
-  "date": "2027-02-13",
+  "date": "2027-02-15",
   "home": "Monmouth",
   "away": "Hofstra",
   "neutral": false,
@@ -25200,7 +25200,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-23",
+  "date": "2027-01-25",
   "home": "Hampton",
   "away": "Campbell",
   "neutral": false,
@@ -25474,7 +25474,7 @@
   "conf": true
  },
  {
-  "date": "2027-02-06",
+  "date": "2027-02-08",
   "home": "Drexel",
   "away": "Monmouth",
   "neutral": false,
@@ -25769,7 +25769,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-30",
+  "date": "2027-02-01",
   "home": "Stony Brook",
   "away": "Drexel",
   "neutral": false,
@@ -29031,7 +29031,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-29",
+  "date": "2027-01-28",
   "home": "Purdue Fort Wayne",
   "away": "Northern Kentucky",
   "neutral": false,
@@ -30373,7 +30373,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "home": "Denver",
   "away": "Saint Mary's",
   "neutral": false,
@@ -30381,7 +30381,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "home": "Saint Mary's",
   "away": "Portland",
   "neutral": false,
@@ -30397,7 +30397,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-19",
+  "date": "2027-01-20",
   "home": "Saint Mary's",
   "away": "Pacific",
   "neutral": false,
@@ -30413,7 +30413,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-26",
+  "date": "2027-01-27",
   "home": "San Francisco",
   "away": "Saint Mary's",
   "neutral": false,
@@ -30429,7 +30429,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-02",
+  "date": "2027-02-03",
   "home": "Portland",
   "away": "Saint Mary's",
   "neutral": false,
@@ -30545,7 +30545,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "home": "San Diego",
   "away": "Santa Clara",
   "neutral": false,
@@ -30561,7 +30561,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-19",
+  "date": "2027-01-20",
   "home": "Santa Clara",
   "away": "Pepperdine",
   "neutral": false,
@@ -30577,7 +30577,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-26",
+  "date": "2027-01-27",
   "home": "Portland",
   "away": "Santa Clara",
   "neutral": false,
@@ -30585,7 +30585,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-02",
+  "date": "2027-02-03",
   "home": "Santa Clara",
   "away": "Seattle",
   "neutral": false,
@@ -30601,7 +30601,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-09",
+  "date": "2027-02-10",
   "home": "Santa Clara",
   "away": "Denver",
   "neutral": false,
@@ -30712,7 +30712,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "home": "Seattle",
   "away": "Pepperdine",
   "neutral": false,
@@ -30728,7 +30728,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "home": "Pepperdine",
   "away": "Denver",
   "neutral": false,
@@ -30744,7 +30744,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-26",
+  "date": "2027-01-27",
   "home": "Pepperdine",
   "away": "San Diego",
   "neutral": false,
@@ -30768,7 +30768,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-09",
+  "date": "2027-02-10",
   "home": "Pepperdine",
   "away": "Seattle",
   "neutral": false,
@@ -30829,7 +30829,7 @@
   "conf": false
  },
  {
-  "date": "2027-01-05",
+  "date": "2027-01-06",
   "home": "Portland",
   "away": "Pacific",
   "neutral": false,
@@ -30853,7 +30853,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-26",
+  "date": "2027-01-27",
   "home": "Pacific",
   "away": "Denver",
   "neutral": false,
@@ -30861,7 +30861,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-02",
+  "date": "2027-02-03",
   "home": "Pacific",
   "away": "San Diego",
   "neutral": false,
@@ -30877,7 +30877,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-09",
+  "date": "2027-02-10",
   "home": "Pacific",
   "away": "Portland",
   "neutral": false,
@@ -30970,7 +30970,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-26",
+  "date": "2027-01-27",
   "home": "Loyola Marymount",
   "away": "Seattle",
   "neutral": false,
@@ -31070,7 +31070,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-19",
+  "date": "2027-01-20",
   "home": "Seattle",
   "away": "San Diego",
   "neutral": false,
@@ -31146,7 +31146,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-19",
+  "date": "2027-01-20",
   "home": "Denver",
   "away": "Portland",
   "neutral": false,
@@ -31221,7 +31221,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-01-12",
+  "date": "2027-01-13",
   "home": "Seattle",
   "away": "San Francisco",
   "neutral": false,
@@ -31229,7 +31229,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-02",
+  "date": "2027-02-03",
   "home": "Denver",
   "away": "San Francisco",
   "neutral": false,
@@ -41141,7 +41141,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-23",
+  "date": "2027-01-24",
   "home": "Wofford",
   "away": "East Tennessee St",
   "neutral": false,
@@ -41155,7 +41155,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-30",
+  "date": "2027-01-31",
   "home": "Furman",
   "away": "East Tennessee St",
   "neutral": false,
@@ -41183,7 +41183,7 @@
   "conf": true
  },
  {
-  "date": "2027-02-13",
+  "date": "2027-02-14",
   "home": "East Tennessee St",
   "away": "Wofford",
   "neutral": false,
@@ -41260,7 +41260,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-13",
+  "date": "2027-01-11",
   "home": "Mercer",
   "away": "Samford",
   "neutral": false,
@@ -41442,7 +41442,7 @@
   "conf": true
  },
  {
-  "date": "2027-02-10",
+  "date": "2027-02-11",
   "home": "Furman",
   "away": "Chattanooga",
   "neutral": false,
@@ -41554,7 +41554,7 @@
   "conf": true
  },
  {
-  "date": "2027-01-18",
+  "date": "2027-01-19",
   "home": "Furman",
   "away": "Wofford",
   "neutral": false,
@@ -41687,7 +41687,7 @@
   "conf": true
  },
  {
-  "date": "2027-02-06",
+  "date": "2027-02-07",
   "home": "Samford",
   "away": "Western Carolina",
   "neutral": false,

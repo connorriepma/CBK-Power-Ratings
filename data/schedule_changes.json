@@ -493,5 +493,195 @@
   "at": "2026-12-18T13:26:05Z",
   "change": "ADD 2027-01-01 Non D1 Opponent @ Utah St",
   "type": "add"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-05 Saint Mary's @ Denver -> 2027-01-06",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-05 Pepperdine @ Seattle -> 2027-01-06",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-09 Seattle @ Pepperdine -> 2027-02-10",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-05 Pacific @ Portland -> 2027-01-06",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-09 Portland @ Pacific -> 2027-02-10",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-13 Samford @ Mercer -> 2027-01-11",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-09 UNC Wilmington @ Elon -> 2027-01-11",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-12 Denver @ Pepperdine -> 2027-01-13",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-12 Santa Clara @ San Diego -> 2027-01-13",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-12 Portland @ Saint Mary's -> 2027-01-13",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-02 Saint Mary's @ Portland -> 2027-02-03",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-12 San Francisco @ Seattle -> 2027-01-13",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-18 Wofford @ Furman -> 2027-01-19",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-19 Portland @ Denver -> 2027-01-20",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-19 San Diego @ Seattle -> 2027-01-20",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-19 Pepperdine @ Santa Clara -> 2027-01-20",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-19 San Jose St @ New Mexico -> 2027-01-20",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-19 Pacific @ Saint Mary's -> 2027-01-20",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-23 East Tennessee St @ Wofford -> 2027-01-24",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-13 Wofford @ East Tennessee St -> 2027-02-14",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-23 Campbell @ Hampton -> 2027-01-25",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-26 San Diego @ Pepperdine -> 2027-01-27",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-26 Seattle @ Loyola Marymount -> 2027-01-27",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-26 Denver @ Pacific -> 2027-01-27",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-26 Santa Clara @ Portland -> 2027-01-27",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-26 Saint Mary's @ San Francisco -> 2027-01-27",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-29 Northern Kentucky @ Purdue Fort Wayne -> 2027-01-28",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-30 East Tennessee St @ Furman -> 2027-01-31",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-01-30 Drexel @ Stony Brook -> 2027-02-01",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-02 San Francisco @ Denver -> 2027-02-03",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-02 San Diego @ Pacific -> 2027-02-03",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-02 Seattle @ Santa Clara -> 2027-02-03",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-02 Nevada @ UC Davis -> 2027-02-03",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-06 Western Carolina @ Samford -> 2027-02-07",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-06 Monmouth @ Drexel -> 2027-02-08",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-09 Denver @ Santa Clara -> 2027-02-10",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-10 Chattanooga @ Furman -> 2027-02-11",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-19T21:42:54Z",
+  "change": "DATE 2027-02-13 Hofstra @ Monmouth -> 2027-02-15",
+  "type": "date"
  }
 ]
