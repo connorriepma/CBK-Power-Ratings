@@ -46,17 +46,17 @@
   "lines": {
    "Bovada": {
     "open": -7.0,
-    "spread": -6.5,
-    "total": 158.0
+    "spread": -6.0,
+    "total": 157.5
    },
    "Draft Kings": {
     "open": -8.5,
     "spread": -6.5,
-    "total": 158.5
+    "total": 157.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T22:56:38Z",
+  "savedAt": "2026-12-19T23:11:33Z",
   "start": "2026-12-19T23:30:00.000Z"
  },
  "2026-12-19_auburn_wisconsin": {
@@ -412,7 +412,7 @@
    "Bovada": {
     "open": -6.5,
     "spread": -6.5,
-    "total": 147.5
+    "total": 148.0
    },
    "Draft Kings": {
     "open": -7.5,
@@ -421,7 +421,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T22:56:38Z",
+  "savedAt": "2026-12-19T23:11:33Z",
   "start": "2026-12-19T23:30:00.000Z"
  },
  "2026-12-19_mcneese_northwestern-st": {
