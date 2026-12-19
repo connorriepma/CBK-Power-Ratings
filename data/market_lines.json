@@ -31819,6 +31819,23 @@
    }
   }
  },
+ "2026-12-18_belmont_bradley": {
+  "away": "belmont",
+  "date": "2026-12-18",
+  "home": "bradley",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 1.5,
+    "total": 131.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 1.5,
+    "total": 131.5
+   }
+  }
+ },
  "2026-12-18_binghamton_niagara": {
   "away": "binghamton",
   "date": "2026-12-18",
@@ -32001,6 +32018,23 @@
    }
   }
  },
+ "2026-12-18_high-point_lsu": {
+  "away": "high-point",
+  "date": "2026-12-18",
+  "home": "lsu",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -8.5,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -8.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-18_indiana_missouri": {
   "away": "missouri",
   "date": "2026-12-18",
@@ -32015,6 +32049,23 @@
     "open": -9.5,
     "spread": -9.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-18_kansas-st_little-rock": {
+  "away": "little-rock",
+  "date": "2026-12-18",
+  "home": "kansas-st",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 156.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 156.5
    }
   }
  },
@@ -32066,6 +32117,23 @@
     "open": -14.5,
     "spread": -15.5,
     "total": 127.5
+   }
+  }
+ },
+ "2026-12-18_northern-iowa_southern-illinois": {
+  "away": "northern-iowa",
+  "date": "2026-12-18",
+  "home": "southern-illinois",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -8.0,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -8.5,
+    "total": 155.5
    }
   }
  },
