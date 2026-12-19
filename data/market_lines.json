@@ -32437,5 +32437,22 @@
     "total": 141.5
    }
   }
+ },
+ "2026-12-19_stonehill_umass": {
+  "away": "stonehill",
+  "date": "2026-12-19",
+  "home": "umass",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 142.5
+   }
+  }
  }
 }
