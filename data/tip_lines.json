@@ -99,41 +99,6 @@
   "savedAt": "2026-12-19T22:56:38Z",
   "start": "2026-12-19T23:00:00.000Z"
  },
- "2026-12-19_drexel_ualbany": {
-  "away": "ualbany",
-  "date": "2026-12-19",
-  "home": "drexel",
-  "lines": {
-   "Draft Kings": {
-    "open": -9.5,
-    "spread": -8.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T20:55:51Z",
-  "start": "2026-12-19T21:00:00.000Z"
- },
- "2026-12-19_east-tennessee-st_unc-greensboro": {
-  "away": "unc-greensboro",
-  "date": "2026-12-19",
-  "home": "east-tennessee-st",
-  "lines": {
-   "Bovada": {
-    "open": -8.5,
-    "spread": -9.0,
-    "total": 143.5
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -9.5,
-    "total": 144.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T20:55:51Z",
-  "start": "2026-12-19T21:00:00.000Z"
- },
  "2026-12-19_east-texas-a-m_se-louisiana": {
   "away": "se-louisiana",
   "date": "2026-12-19",
@@ -234,26 +199,6 @@
   "savedAt": "2026-12-19T21:56:11Z",
   "start": "2026-12-19T22:00:00.000Z"
  },
- "2026-12-19_houston-christian_lsu-new-orleans": {
-  "away": "lsu-new-orleans",
-  "date": "2026-12-19",
-  "home": "houston-christian",
-  "lines": {
-   "Bovada": {
-    "open": -6.5,
-    "spread": -7.0,
-    "total": 150.0
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -6.5,
-    "total": 150.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T21:26:04Z",
-  "start": "2026-12-19T21:30:00.000Z"
- },
  "2026-12-19_incarnate-word_nicholls": {
   "away": "nicholls",
   "date": "2026-12-19",
@@ -328,21 +273,6 @@
   "phase": "pre",
   "savedAt": "2026-12-19T21:56:11Z",
   "start": "2026-12-19T22:00:00.000Z"
- },
- "2026-12-19_louisiana_marshall": {
-  "away": "marshall",
-  "date": "2026-12-19",
-  "home": "louisiana",
-  "lines": {
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 2.5,
-    "total": 132.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T20:55:51Z",
-  "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_marquette_xavier": {
   "away": "xavier",
@@ -421,23 +351,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:26:38Z",
+  "savedAt": "2026-12-19T23:36:00Z",
   "start": "2026-12-20T00:00:00.000Z"
- },
- "2026-12-19_north-alabama_queens": {
-  "away": "queens",
-  "date": "2026-12-19",
-  "home": "north-alabama",
-  "lines": {
-   "Draft Kings": {
-    "open": 6.5,
-    "spread": 6.5,
-    "total": 165.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T20:55:51Z",
-  "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_north-florida_ut-arlington": {
   "away": "north-florida",
@@ -516,7 +431,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:26:38Z",
+  "savedAt": "2026-12-19T23:36:00Z",
   "start": "2026-12-20T00:00:00.000Z"
  },
  "2026-12-19_samford_wofford": {
