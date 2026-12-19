@@ -32387,6 +32387,23 @@
    }
   }
  },
+ "2026-12-19_alabama-a-m_tennessee-st": {
+  "away": "alabama-a-m",
+  "date": "2026-12-19",
+  "home": "tennessee-st",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-19_appalachian-st_louisiana-tech": {
   "away": "appalachian-st",
   "date": "2026-12-19",
@@ -32540,6 +32557,23 @@
    }
   }
  },
+ "2026-12-19_coastal-carolina_troy": {
+  "away": "coastal-carolina",
+  "date": "2026-12-19",
+  "home": "troy",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-19_coppin-st_saint-joseph-s": {
   "away": "coppin-st",
   "date": "2026-12-19",
@@ -32654,6 +32688,23 @@
    }
   }
  },
+ "2026-12-19_fresno-st_sacramento-st": {
+  "away": "sacramento-st",
+  "date": "2026-12-19",
+  "home": "fresno-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -5.5,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -5.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-19_furman_western-carolina": {
   "away": "western-carolina",
   "date": "2026-12-19",
@@ -32748,6 +32799,23 @@
     "open": 15.5,
     "spread": 16.5,
     "total": 154.5
+   }
+  }
+ },
+ "2026-12-19_jacksonville_usc": {
+  "away": "jacksonville",
+  "date": "2026-12-19",
+  "home": "usc",
+  "lines": {
+   "Bovada": {
+    "open": -27.5,
+    "spread": -27.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -26.5,
+    "total": 150.5
    }
   }
  },
@@ -33008,6 +33076,23 @@
    }
   }
  },
+ "2026-12-19_quinnipiac_ucla": {
+  "away": "quinnipiac",
+  "date": "2026-12-19",
+  "home": "ucla",
+  "lines": {
+   "Bovada": {
+    "open": -33.5,
+    "spread": -33.0,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -32.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-19_radford_unc-wilmington": {
   "away": "radford",
   "date": "2026-12-19",
@@ -33107,6 +33192,18 @@
     "open": -20.5,
     "spread": -20.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-19_ucf_virginia-tech": {
+  "away": "ucf",
+  "date": "2026-12-19",
+  "home": "virginia-tech",
+  "lines": {
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 151.5
    }
   }
  },
