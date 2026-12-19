@@ -1,24 +1,4 @@
 {
- "2026-12-19_alabama-a-m_tennessee-st": {
-  "away": "alabama-a-m",
-  "date": "2026-12-19",
-  "home": "tennessee-st",
-  "lines": {
-   "Bovada": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 146.5
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 145.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
-  "start": "2026-12-19T20:30:00.000Z"
- },
  "2026-12-19_arizona_arkansas": {
   "away": "arkansas",
   "date": "2026-12-19",
@@ -38,26 +18,6 @@
   "phase": "pre",
   "savedAt": "2026-12-19T23:26:38Z",
   "start": "2026-12-19T23:30:00.000Z"
- },
- "2026-12-19_coastal-carolina_troy": {
-  "away": "coastal-carolina",
-  "date": "2026-12-19",
-  "home": "troy",
-  "lines": {
-   "Bovada": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 138.5
-   },
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": -1.5,
-    "total": 138.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T21:26:04Z",
-  "start": "2026-12-19T21:30:00.000Z"
  },
  "2026-12-19_colorado_purdue": {
   "away": "colorado",
@@ -118,26 +78,6 @@
   "phase": "pre",
   "savedAt": "2026-12-19T22:56:38Z",
   "start": "2026-12-19T23:00:00.000Z"
- },
- "2026-12-19_fresno-st_sacramento-st": {
-  "away": "sacramento-st",
-  "date": "2026-12-19",
-  "home": "fresno-st",
-  "lines": {
-   "Bovada": {
-    "open": -7.5,
-    "spread": -6.0,
-    "total": 154.5
-   },
-   "Draft Kings": {
-    "open": -7.5,
-    "spread": -5.5,
-    "total": 154.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T21:26:04Z",
-  "start": "2026-12-19T21:30:00.000Z"
  },
  "2026-12-19_george-washington_san-francisco": {
   "away": "san-francisco",
@@ -218,26 +158,6 @@
   "phase": "pre",
   "savedAt": "2026-12-19T21:56:11Z",
   "start": "2026-12-19T22:00:00.000Z"
- },
- "2026-12-19_jacksonville_usc": {
-  "away": "jacksonville",
-  "date": "2026-12-19",
-  "home": "usc",
-  "lines": {
-   "Bovada": {
-    "open": -27.5,
-    "spread": -27.0,
-    "total": 150.0
-   },
-   "Draft Kings": {
-    "open": -27.5,
-    "spread": -26.5,
-    "total": 150.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T21:26:04Z",
-  "start": "2026-12-19T21:30:00.000Z"
  },
  "2026-12-19_lamar_texas-a-m-cc": {
   "away": "lamar",
@@ -347,11 +267,11 @@
    "Draft Kings": {
     "open": 4.5,
     "spread": 5.5,
-    "total": 143.5
+    "total": 142.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:41:42Z",
+  "savedAt": "2026-12-19T23:55:24Z",
   "start": "2026-12-20T00:00:00.000Z"
  },
  "2026-12-19_north-florida_ut-arlington": {
@@ -394,26 +314,6 @@
   "savedAt": "2026-12-19T22:26:22Z",
   "start": "2026-12-19T22:30:00.000Z"
  },
- "2026-12-19_quinnipiac_ucla": {
-  "away": "quinnipiac",
-  "date": "2026-12-19",
-  "home": "ucla",
-  "lines": {
-   "Bovada": {
-    "open": -33.5,
-    "spread": -33.0,
-    "total": 146.5
-   },
-   "Draft Kings": {
-    "open": -33.5,
-    "spread": -32.5,
-    "total": 146.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T21:26:04Z",
-  "start": "2026-12-19T21:30:00.000Z"
- },
  "2026-12-19_sam-houston-st_utah": {
   "away": "sam-houston-st",
   "date": "2026-12-19",
@@ -427,11 +327,11 @@
    "Draft Kings": {
     "open": -4.5,
     "spread": -5.5,
-    "total": 149.5
+    "total": 148.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:41:42Z",
+  "savedAt": "2026-12-19T23:55:24Z",
   "start": "2026-12-20T00:00:00.000Z"
  },
  "2026-12-19_samford_wofford": {
@@ -454,6 +354,21 @@
   "savedAt": "2026-12-19T21:56:11Z",
   "start": "2026-12-19T22:00:00.000Z"
  },
+ "2026-12-19_seattle_washington-st": {
+  "away": "seattle",
+  "date": "2026-12-19",
+  "home": "washington-st",
+  "lines": {
+   "Draft Kings": {
+    "open": 5.5,
+    "spread": 4.5,
+    "total": 142.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-19T23:55:24Z",
+  "start": "2026-12-20T00:30:00.000Z"
+ },
  "2026-12-19_stephen-f-austin_ut-rio-grande-valley": {
   "away": "stephen-f-austin",
   "date": "2026-12-19",
@@ -473,20 +388,5 @@
   "phase": "pre",
   "savedAt": "2026-12-19T22:26:22Z",
   "start": "2026-12-19T22:30:00.000Z"
- },
- "2026-12-19_ucf_virginia-tech": {
-  "away": "ucf",
-  "date": "2026-12-19",
-  "home": "virginia-tech",
-  "lines": {
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": -3.5,
-    "total": 151.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T21:26:04Z",
-  "start": "2026-12-19T21:30:00.000Z"
  }
 }
