@@ -32183,6 +32183,23 @@
    }
   }
  },
+ "2026-12-18_new-mexico_uc-irvine": {
+  "away": "new-mexico",
+  "date": "2026-12-18",
+  "home": "uc-irvine",
+  "lines": {
+   "Bovada": {
+    "open": 5.0,
+    "spread": 5.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 4.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-18_northern-iowa_southern-illinois": {
   "away": "northern-iowa",
   "date": "2026-12-18",
@@ -32214,6 +32231,23 @@
     "open": -6.5,
     "spread": -6.5,
     "total": 163.5
+   }
+  }
+ },
+ "2026-12-18_san-jose-st_stanford": {
+  "away": "san-jose-st",
+  "date": "2026-12-18",
+  "home": "stanford",
+  "lines": {
+   "Bovada": {
+    "open": -11.0,
+    "spread": -11.5,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -11.5,
+    "total": 142.5
    }
   }
  },
