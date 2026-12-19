@@ -1,24 +1,4 @@
 {
- "2026-12-18_air-force_alabama-st": {
-  "away": "alabama-st",
-  "date": "2026-12-18",
-  "home": "air-force",
-  "lines": {
-   "Bovada": {
-    "open": -9.5,
-    "spread": -11.0,
-    "total": 157.5
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -10.5,
-    "total": 157.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T01:29:17Z",
-  "start": "2026-12-19T01:30:00.000Z"
- },
  "2026-12-18_iona_saint-mary-s": {
   "away": "iona",
   "date": "2026-12-18",
@@ -111,7 +91,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T03:39:49Z",
+  "savedAt": "2026-12-19T03:55:10Z",
   "start": "2026-12-19T04:00:00.000Z"
  },
  "2026-12-18_san-jose-st_stanford": {
