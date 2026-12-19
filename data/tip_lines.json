@@ -67,7 +67,7 @@
    "Bovada": {
     "open": -3.5,
     "spread": -2.5,
-    "total": 131.0
+    "total": 130.5
    },
    "Draft Kings": {
     "open": -3.5,
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_arkansas-st_georgia-southern": {
@@ -116,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_austin-peay_bellarmine": {
@@ -251,7 +251,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_east-tennessee-st_unc-greensboro": {
@@ -271,7 +271,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_eastern-illinois_northern-illinois": {
@@ -351,7 +351,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_george-mason_towson": {
@@ -388,26 +388,6 @@
   "phase": "post",
   "savedAt": "2026-12-19T19:10:24Z",
   "start": "2026-12-19T19:00:00.000Z"
- },
- "2026-12-19_indiana-st_murray-st": {
-  "away": "murray-st",
-  "date": "2026-12-19",
-  "home": "indiana-st",
-  "lines": {
-   "Bovada": {
-    "open": 15.5,
-    "spread": 17.0,
-    "total": 155.0
-   },
-   "Draft Kings": {
-    "open": 15.5,
-    "spread": 16.5,
-    "total": 154.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T17:39:39Z",
-  "start": "2026-12-19T18:00:00.000Z"
  },
  "2026-12-19_james-madison_southern-miss": {
   "away": "james-madison",
@@ -536,7 +516,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
  },
  "2026-12-19_mississippi-st_vcu": {
@@ -591,28 +571,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T21:00:00.000Z"
- },
- "2026-12-19_northeastern_rhode-island": {
-  "away": "rhode-island",
-  "date": "2026-12-19",
-  "home": "northeastern",
-  "lines": {
-   "Bovada": {
-    "open": 4.5,
-    "spread": 3.0,
-    "total": 147.5
-   },
-   "Draft Kings": {
-    "open": 4.5,
-    "spread": 2.5,
-    "total": 147.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T17:39:39Z",
-  "start": "2026-12-19T18:00:00.000Z"
  },
  "2026-12-19_radford_unc-wilmington": {
   "away": "radford",
@@ -711,7 +671,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T20:25:44Z",
+  "savedAt": "2026-12-19T20:34:18Z",
   "start": "2026-12-19T20:45:00.000Z"
  },
  "2026-12-19_west-florida_west-georgia": {
