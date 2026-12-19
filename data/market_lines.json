@@ -32574,6 +32574,35 @@
    }
   }
  },
+ "2026-12-19_drexel_ualbany": {
+  "away": "ualbany",
+  "date": "2026-12-19",
+  "home": "drexel",
+  "lines": {
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -8.5,
+    "total": 140.5
+   }
+  }
+ },
+ "2026-12-19_east-tennessee-st_unc-greensboro": {
+  "away": "unc-greensboro",
+  "date": "2026-12-19",
+  "home": "east-tennessee-st",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -9.5,
+    "total": 144.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -9.5,
+    "total": 144.5
+   }
+  }
+ },
  "2026-12-19_eastern-illinois_northern-illinois": {
   "away": "eastern-illinois",
   "date": "2026-12-19",
@@ -32685,6 +32714,23 @@
     "open": -14.5,
     "spread": -13.5,
     "total": 126.5
+   }
+  }
+ },
+ "2026-12-19_houston-christian_lsu-new-orleans": {
+  "away": "lsu-new-orleans",
+  "date": "2026-12-19",
+  "home": "houston-christian",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -7.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -6.5,
+    "total": 150.5
    }
   }
  },
@@ -32819,6 +32865,18 @@
    }
   }
  },
+ "2026-12-19_louisiana_marshall": {
+  "away": "marshall",
+  "date": "2026-12-19",
+  "home": "louisiana",
+  "lines": {
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 2.5,
+    "total": 132.5
+   }
+  }
+ },
  "2026-12-19_maryland_south-carolina": {
   "away": "south-carolina",
   "date": "2026-12-19",
@@ -32901,6 +32959,18 @@
     "open": 4.5,
     "spread": 4.5,
     "total": 133.5
+   }
+  }
+ },
+ "2026-12-19_north-alabama_queens": {
+  "away": "queens",
+  "date": "2026-12-19",
+  "home": "north-alabama",
+  "lines": {
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 165.5
    }
   }
  },
