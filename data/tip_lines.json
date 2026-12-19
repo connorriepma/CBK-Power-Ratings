@@ -194,6 +194,26 @@
   "savedAt": "2026-12-18T23:53:18Z",
   "start": "2026-12-19T00:00:00.000Z"
  },
+ "2026-12-18_mississippi-valley-st_tulane": {
+  "away": "mississippi-valley-st",
+  "date": "2026-12-18",
+  "home": "tulane",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -12.0,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -12.5,
+    "total": 146.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-19T00:08:20Z",
+  "start": "2026-12-19T00:30:00.000Z"
+ },
  "2026-12-18_new-haven_stony-brook": {
   "away": "new-haven",
   "date": "2026-12-18",
@@ -253,6 +273,26 @@
   "phase": "pre",
   "savedAt": "2026-12-18T23:53:18Z",
   "start": "2026-12-19T00:00:00.000Z"
+ },
+ "2026-12-18_south-carolina-st_wichita-st": {
+  "away": "south-carolina-st",
+  "date": "2026-12-18",
+  "home": "wichita-st",
+  "lines": {
+   "Bovada": {
+    "open": -26.5,
+    "spread": -24.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -25.5,
+    "spread": -24.5,
+    "total": 146.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-19T00:08:20Z",
+  "start": "2026-12-19T00:30:00.000Z"
  },
  "2026-12-18_southern-indiana_vanderbilt": {
   "away": "southern-indiana",
