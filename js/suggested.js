@@ -59,6 +59,7 @@
   }
 
   $('sg-gap').innerHTML = GAPS.map(function (n) { return '<option value="' + n + '">' + n + '+ points from the market</option>'; }).join('');
+  $('sg-gap').value = '3';   // opens on 3+ points
   $('sg-gap').addEventListener('change', function () { if (model) render(); });
 
   Promise.all([C.load(), json('data/upcoming_lines.json'), json('data/leans.json')]).then(function (res) {
