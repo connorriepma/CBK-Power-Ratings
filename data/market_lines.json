@@ -32204,5 +32204,22 @@
     "total": 148.5
    }
   }
+ },
+ "2026-12-18_uc-riverside_utah-tech": {
+  "away": "utah-tech",
+  "date": "2026-12-18",
+  "home": "uc-riverside",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 153.5
+   }
+  }
  }
 }
