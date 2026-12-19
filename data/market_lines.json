@@ -32217,6 +32217,23 @@
    }
   }
  },
+ "2026-12-18_pacific_southern": {
+  "away": "southern",
+  "date": "2026-12-18",
+  "home": "pacific",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -14.0,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -14.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-18_richmond_william-mary": {
   "away": "william-mary",
   "date": "2026-12-18",
