@@ -342,16 +342,16 @@
    "Bovada": {
     "open": 6.5,
     "spread": 6.0,
-    "total": 144.0
+    "total": 143.0
    },
    "Draft Kings": {
     "open": 4.5,
     "spread": 5.5,
-    "total": 144.5
+    "total": 143.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:36:00Z",
+  "savedAt": "2026-12-19T23:41:42Z",
   "start": "2026-12-20T00:00:00.000Z"
  },
  "2026-12-19_north-florida_ut-arlington": {
@@ -431,7 +431,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:36:00Z",
+  "savedAt": "2026-12-19T23:41:42Z",
   "start": "2026-12-20T00:00:00.000Z"
  },
  "2026-12-19_samford_wofford": {
