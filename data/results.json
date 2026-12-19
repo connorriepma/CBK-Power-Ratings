@@ -2466,5 +2466,7 @@
 {"date":"2026-12-18","home":"vanderbilt","away":"southern-indiana","neutral":false,"homeScore":93,"awayScore":66,"line":-37,"buy":4,"ts":"2026-12-19T00:08:08.000Z"},
 {"date":"2026-12-18","home":"western-michigan","away":"non-d1-opponent","neutral":false,"homeScore":94,"awayScore":50,"line":null,"ts":"2026-12-19T02:09:11.000Z"},
 {"date":"2026-12-18","home":"wichita-st","away":"south-carolina-st","neutral":false,"homeScore":91,"awayScore":65,"line":-30.5,"buy":4,"ts":"2026-12-19T02:39:20.000Z"},
-{"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"}
+{"date":"2026-12-18","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":127,"awayScore":56,"line":null,"ts":"2026-12-18T19:50:21.000Z"},
+{"date":"2026-12-19","home":"south-dakota","away":"chicago-st","neutral":false,"homeScore":71,"awayScore":53,"line":-6.5,"ts":"2026-12-19T19:10:10.000Z"},
+{"date":"2026-12-19","home":"st-bonaventure","away":"mercyhurst","neutral":false,"homeScore":64,"awayScore":67,"line":-18.0,"buy":1.55,"ts":"2026-12-19T19:10:10.000Z"}
 ]
