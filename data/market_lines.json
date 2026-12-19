@@ -32404,6 +32404,23 @@
    }
   }
  },
+ "2026-12-19_indiana-st_murray-st": {
+  "away": "murray-st",
+  "date": "2026-12-19",
+  "home": "indiana-st",
+  "lines": {
+   "Bovada": {
+    "open": 15.5,
+    "spread": 17.0,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": 15.5,
+    "spread": 16.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-19_kansas_ohio-st": {
   "away": "kansas",
   "date": "2026-12-19",
@@ -32469,6 +32486,23 @@
     "open": -8.5,
     "spread": -7.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-19_northeastern_rhode-island": {
+  "away": "rhode-island",
+  "date": "2026-12-19",
+  "home": "northeastern",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 3.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 2.5,
+    "total": 147.5
    }
   }
  },
