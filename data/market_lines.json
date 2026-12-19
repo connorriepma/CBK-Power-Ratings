@@ -32352,5 +32352,39 @@
     "total": 148.5
    }
   }
+ },
+ "2026-12-19_chicago-st_south-dakota": {
+  "away": "chicago-st",
+  "date": "2026-12-19",
+  "home": "south-dakota",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -9.0,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -9.5,
+    "total": 142.5
+   }
+  }
+ },
+ "2026-12-19_mercyhurst_st-bonaventure": {
+  "away": "mercyhurst",
+  "date": "2026-12-19",
+  "home": "st-bonaventure",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -14.0,
+    "total": 133.0
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -13.5,
+    "total": 133.5
+   }
+  }
  }
 }
