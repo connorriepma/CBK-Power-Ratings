@@ -31,7 +31,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T21:25:38Z",
+  "savedAt": "2026-12-20T21:26:04Z",
   "start": "2026-12-20T22:00:00.000Z"
  },
  "2026-12-20_california_southern": {
@@ -53,26 +53,6 @@
   "phase": "pre",
   "savedAt": "2026-12-20T19:54:41Z",
   "start": "2026-12-20T20:00:00.000Z"
- },
- "2026-12-20_duquesne_niagara": {
-  "away": "niagara",
-  "date": "2026-12-20",
-  "home": "duquesne",
-  "lines": {
-   "Bovada": {
-    "open": -17.5,
-    "spread": -17.0,
-    "total": 141.5
-   },
-   "Draft Kings": {
-    "open": -17.5,
-    "spread": -16.5,
-    "total": 141.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-20T19:10:20Z",
-  "start": "2026-12-20T19:00:00.000Z"
  },
  "2026-12-20_fairleigh-dickinson_nebraska": {
   "away": "fairleigh-dickinson",
@@ -171,7 +151,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T21:25:38Z",
+  "savedAt": "2026-12-20T21:26:04Z",
   "start": "2026-12-20T21:30:00.000Z"
  },
  "2026-12-20_uconn_virginia": {
