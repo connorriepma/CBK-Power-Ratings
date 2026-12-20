@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:25Z",
+  "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_california_southern": {
@@ -116,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:25Z",
+  "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_fiu_lehigh": {
@@ -133,26 +133,6 @@
     "open": -11.5,
     "spread": -10.5,
     "total": 156.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-20T19:10:20Z",
-  "start": "2026-12-20T19:00:00.000Z"
- },
- "2026-12-20_gardner-webb_georgia": {
-  "away": "gardner-webb",
-  "date": "2026-12-20",
-  "home": "georgia",
-  "lines": {
-   "Bovada": {
-    "open": -31.5,
-    "spread": -29.0,
-    "total": 152.0
-   },
-   "Draft Kings": {
-    "open": -31.5,
-    "spread": -29.5,
-    "total": 151.5
    }
   },
   "phase": "post",
@@ -176,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:25Z",
+  "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_jackson-st_saint-louis": {
@@ -216,7 +196,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:25Z",
+  "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_oregon_portland-st": {
@@ -236,7 +216,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:25Z",
+  "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:30:00.000Z"
  },
  "2026-12-20_uconn_virginia": {
