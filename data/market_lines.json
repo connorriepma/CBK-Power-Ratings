@@ -32603,6 +32603,23 @@
    }
   }
  },
+ "2026-12-19_cincinnati_clemson": {
+  "away": "cincinnati",
+  "date": "2026-12-19",
+  "home": "clemson",
+  "lines": {
+   "Bovada": {
+    "open": 7.5,
+    "spread": 7.5,
+    "total": 140.0
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-19_coastal-carolina_troy": {
   "away": "coastal-carolina",
   "date": "2026-12-19",
