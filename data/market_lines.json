@@ -33622,6 +33622,23 @@
    }
   }
  },
+ "2026-12-19_tulsa_utah-st": {
+  "away": "tulsa",
+  "date": "2026-12-19",
+  "home": "utah-st",
+  "lines": {
+   "Bovada": {
+    "open": -12.0,
+    "spread": -11.5,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -11.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-19_ucf_virginia-tech": {
   "away": "ucf",
   "date": "2026-12-19",
