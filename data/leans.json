@@ -801,5 +801,44 @@
   "line": 3.5,
   "modelLine": -0.5,
   "ts": "2026-12-20T19:35:00.000Z"
+ },
+ {
+  "id": "2026-12-21_duke_texas-tech_duke",
+  "gameId": "2026-12-21_duke_texas-tech",
+  "date": "2026-12-21",
+  "home": "Duke",
+  "away": "Texas Tech",
+  "neutral": true,
+  "pick": "Duke",
+  "type": "spread",
+  "line": -3.5,
+  "modelLine": -6.5,
+  "ts": "2026-12-20T22:47:00.000Z"
+ },
+ {
+  "id": "2026-12-21_bradley_northern-iowa_northern-iowa",
+  "gameId": "2026-12-21_bradley_northern-iowa",
+  "date": "2026-12-21",
+  "home": "Northern Iowa",
+  "away": "Bradley",
+  "neutral": false,
+  "pick": "Northern Iowa",
+  "type": "spread",
+  "line": -4.5,
+  "modelLine": -7.5,
+  "ts": "2026-12-20T22:47:00.000Z"
+ },
+ {
+  "id": "2026-12-21_green-bay_south-dakota-st_green-bay",
+  "gameId": "2026-12-21_green-bay_south-dakota-st",
+  "date": "2026-12-21",
+  "home": "South Dakota St",
+  "away": "Green Bay",
+  "neutral": true,
+  "pick": "Green Bay",
+  "type": "spread",
+  "line": 7.5,
+  "modelLine": 4,
+  "ts": "2026-12-20T22:47:00.000Z"
  }
 ]
