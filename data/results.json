@@ -2557,6 +2557,7 @@
 {"date":"2026-12-19","home":"wisconsin","away":"auburn","neutral":true,"homeScore":74,"awayScore":60,"line":7.0,"ts":"2026-12-19T23:11:21.000Z"},
 {"date":"2026-12-19","home":"yale","away":"non-d1-opponent","neutral":false,"homeScore":100,"awayScore":50,"line":null,"ts":"2026-12-19T22:56:16.000Z"},
 {"date":"2026-12-20","home":"boston-college","away":"new-haven","neutral":false,"homeScore":82,"awayScore":46,"line":-25.5,"buy":4.0,"ts":"2026-12-20T19:23:45.000Z"},
+{"date":"2026-12-20","home":"bryant","away":"delaware","neutral":false,"homeScore":99,"awayScore":94,"line":6.0,"ot":2,"ts":"2026-12-20T20:39:55.000Z"},
 {"date":"2026-12-20","home":"colgate","away":"siena","neutral":false,"homeScore":102,"awayScore":82,"line":2.0,"ts":"2026-12-20T19:23:45.000Z"},
 {"date":"2026-12-20","home":"florida-st","away":"houston","neutral":true,"homeScore":70,"awayScore":81,"line":9.5,"ts":"2026-12-20T20:24:20.000Z"},
 {"date":"2026-12-20","home":"mount-st-mary-s","away":"non-d1-opponent","neutral":false,"homeScore":122,"awayScore":37,"line":null,"ts":"2026-12-20T19:23:45.000Z"},
