@@ -34,25 +34,25 @@
   "savedAt": "2026-12-20T21:56:33Z",
   "start": "2026-12-20T22:00:00.000Z"
  },
- "2026-12-20_california_southern": {
-  "away": "southern",
+ "2026-12-20_colorado-st_florida-atlantic": {
+  "away": "florida-atlantic",
   "date": "2026-12-20",
-  "home": "california",
+  "home": "colorado-st",
   "lines": {
    "Bovada": {
-    "open": -24.5,
-    "spread": -23.5,
-    "total": 155.5
+    "open": -5.5,
+    "spread": -5.0,
+    "total": 156.5
    },
    "Draft Kings": {
-    "open": -24.5,
-    "spread": -23.5,
-    "total": 155.5
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 156.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:54:41Z",
-  "start": "2026-12-20T20:00:00.000Z"
+  "savedAt": "2026-12-20T22:26:41Z",
+  "start": "2026-12-20T23:00:00.000Z"
  },
  "2026-12-20_fairleigh-dickinson_nebraska": {
   "away": "fairleigh-dickinson",
@@ -94,26 +94,6 @@
   "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
- "2026-12-20_jackson-st_saint-louis": {
-  "away": "jackson-st",
-  "date": "2026-12-20",
-  "home": "saint-louis",
-  "lines": {
-   "Bovada": {
-    "open": -30.5,
-    "spread": -29.5,
-    "total": 156.0
-   },
-   "Draft Kings": {
-    "open": -30.5,
-    "spread": -29.5,
-    "total": 156.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T19:54:41Z",
-  "start": "2026-12-20T20:00:00.000Z"
- },
  "2026-12-20_marist_tennessee": {
   "away": "marist",
   "date": "2026-12-20",
@@ -133,6 +113,26 @@
   "phase": "pre",
   "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
+ },
+ "2026-12-20_montana-st_north-dakota": {
+  "away": "north-dakota",
+  "date": "2026-12-20",
+  "home": "montana-st",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -10.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -10.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-20T22:26:41Z",
+  "start": "2026-12-20T23:00:00.000Z"
  },
  "2026-12-20_oregon_portland-st": {
   "away": "portland-st",
