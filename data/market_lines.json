@@ -33207,6 +33207,23 @@
    }
   }
  },
+ "2026-12-19_north-florida_ut-arlington": {
+  "away": "north-florida",
+  "date": "2026-12-19",
+  "home": "ut-arlington",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -9.0,
+    "total": 166.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -8.5,
+    "total": 167.5
+   }
+  }
+ },
  "2026-12-19_northeastern_rhode-island": {
   "away": "rhode-island",
   "date": "2026-12-19",
