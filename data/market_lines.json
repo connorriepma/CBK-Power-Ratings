@@ -33787,6 +33787,23 @@
    }
   }
  },
+ "2026-12-20_florida-st_houston": {
+  "away": "houston",
+  "date": "2026-12-20",
+  "home": "florida-st",
+  "lines": {
+   "Bovada": {
+    "open": 12.5,
+    "spread": 13.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": 11.5,
+    "spread": 13.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-20_manhattan_new-hampshire": {
   "away": "manhattan",
   "date": "2026-12-20",
