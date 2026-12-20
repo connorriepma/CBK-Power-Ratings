@@ -33855,6 +33855,23 @@
    }
   }
  },
+ "2026-12-20_duquesne_niagara": {
+  "away": "niagara",
+  "date": "2026-12-20",
+  "home": "duquesne",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -17.0,
+    "total": 141.5
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -16.5,
+    "total": 141.5
+   }
+  }
+ },
  "2026-12-20_fiu_lehigh": {
   "away": "lehigh",
   "date": "2026-12-20",
