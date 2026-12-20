@@ -32790,6 +32790,23 @@
    }
   }
  },
+ "2026-12-19_george-washington_san-francisco": {
+  "away": "san-francisco",
+  "date": "2026-12-19",
+  "home": "george-washington",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-19_georgetown_seton-hall": {
   "away": "seton-hall",
   "date": "2026-12-19",
