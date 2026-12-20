@@ -33804,6 +33804,23 @@
    }
   }
  },
+ "2026-12-20_california_southern": {
+  "away": "southern",
+  "date": "2026-12-20",
+  "home": "california",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 155.5
+   }
+  }
+ },
  "2026-12-20_central-connecticut_fordham": {
   "away": "central-connecticut",
   "date": "2026-12-20",
@@ -33937,6 +33954,23 @@
     "open": -7.5,
     "spread": -7.5,
     "total": 154.5
+   }
+  }
+ },
+ "2026-12-20_jackson-st_saint-louis": {
+  "away": "jackson-st",
+  "date": "2026-12-20",
+  "home": "saint-louis",
+  "lines": {
+   "Bovada": {
+    "open": -30.5,
+    "spread": -29.5,
+    "total": 156.0
+   },
+   "Draft Kings": {
+    "open": -30.5,
+    "spread": -29.5,
+    "total": 156.5
    }
   }
  },
