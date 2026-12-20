@@ -31,7 +31,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T01:35:57Z",
+  "savedAt": "2026-12-20T01:51:00Z",
   "start": "2026-12-20T02:00:00.000Z"
  },
  "2026-12-19_central-arkansas_oral-roberts": {
@@ -71,7 +71,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T01:35:57Z",
+  "savedAt": "2026-12-20T01:51:00Z",
   "start": "2026-12-20T02:00:00.000Z"
  },
  "2026-12-19_creighton_villanova": {
@@ -113,26 +113,6 @@
   "phase": "pre",
   "savedAt": "2026-12-20T01:21:06Z",
   "start": "2026-12-20T01:30:00.000Z"
- },
- "2026-12-19_george-washington_san-francisco": {
-  "away": "san-francisco",
-  "date": "2026-12-19",
-  "home": "george-washington",
-  "lines": {
-   "Bovada": {
-    "open": -6.5,
-    "spread": -6.5,
-    "total": 141.0
-   },
-   "Draft Kings": {
-    "open": -6.5,
-    "spread": -6.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T22:56:38Z",
-  "start": "2026-12-19T23:00:00.000Z"
  },
  "2026-12-19_marquette_xavier": {
   "away": "xavier",
@@ -246,7 +226,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T01:21:06Z",
-  "start": "2026-12-20T01:30:00.000Z"
+  "savedAt": "2026-12-20T01:51:00Z",
+  "start": "2026-12-20T02:00:00.000Z"
  }
 }
