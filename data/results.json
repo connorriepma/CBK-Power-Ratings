@@ -2522,6 +2522,7 @@
 {"date":"2026-12-19","home":"purdue","away":"colorado","neutral":true,"homeScore":77,"awayScore":70,"line":-4.5,"ts":"2026-12-20T01:05:35.000Z"},
 {"date":"2026-12-19","home":"saint-joseph-s","away":"coppin-st","neutral":false,"homeScore":72,"awayScore":56,"line":-22.5,"buy":3.41,"ts":"2026-12-19T21:10:43.000Z"},
 {"date":"2026-12-19","home":"samford","away":"wofford","neutral":false,"homeScore":72,"awayScore":74,"line":-4.0,"ts":"2026-12-20T00:11:40.000Z"},
+{"date":"2026-12-19","home":"san-diego-st","away":"byu","neutral":true,"homeScore":70,"awayScore":69,"line":3.5,"ts":"2026-12-20T05:23:49.000Z"},
 {"date":"2026-12-19","home":"smu","away":"unlv","neutral":true,"homeScore":73,"awayScore":68,"line":-4.0,"ts":"2026-12-19T23:11:21.000Z"},
 {"date":"2026-12-19","home":"south-alabama","away":"old-dominion","neutral":false,"homeScore":56,"awayScore":84,"line":1.5,"ts":"2026-12-20T00:26:47.000Z"},
 {"date":"2026-12-19","home":"south-dakota","away":"chicago-st","neutral":false,"homeScore":71,"awayScore":53,"line":-6.5,"ts":"2026-12-19T19:10:10.000Z"},
@@ -2551,6 +2552,7 @@
 {"date":"2026-12-19","home":"virginia-tech","away":"ucf","neutral":true,"homeScore":69,"awayScore":68,"line":-2.0,"ts":"2026-12-19T23:41:30.000Z"},
 {"date":"2026-12-19","home":"wake-forest","away":"west-virginia","neutral":true,"homeScore":69,"awayScore":83,"line":5.5,"ts":"2026-12-19T22:56:16.000Z"},
 {"date":"2026-12-19","home":"washington-st","away":"seattle","neutral":true,"homeScore":48,"awayScore":78,"line":7.0,"ts":"2026-12-20T03:53:27.000Z"},
+{"date":"2026-12-19","home":"washington","away":"baylor","neutral":true,"homeScore":70,"awayScore":79,"line":4.5,"ts":"2026-12-20T05:23:49.000Z"},
 {"date":"2026-12-19","home":"west-georgia","away":"west-florida","neutral":false,"homeScore":74,"awayScore":66,"line":-2.0,"ts":"2026-12-19T21:10:43.000Z"},
 {"date":"2026-12-19","home":"wisconsin","away":"auburn","neutral":true,"homeScore":74,"awayScore":60,"line":7.0,"ts":"2026-12-19T23:11:21.000Z"},
 {"date":"2026-12-19","home":"yale","away":"non-d1-opponent","neutral":false,"homeScore":100,"awayScore":50,"line":null,"ts":"2026-12-19T22:56:16.000Z"}
