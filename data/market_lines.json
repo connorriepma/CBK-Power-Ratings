@@ -32421,6 +32421,23 @@
    }
   }
  },
+ "2026-12-19_arizona_arkansas": {
+  "away": "arkansas",
+  "date": "2026-12-19",
+  "home": "arizona",
+  "lines": {
+   "Bovada": {
+    "open": -7.0,
+    "spread": -6.0,
+    "total": 157.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -6.5,
+    "total": 159.5
+   }
+  }
+ },
  "2026-12-19_arkansas-st_georgia-southern": {
   "away": "georgia-southern",
   "date": "2026-12-19",
@@ -33090,6 +33107,23 @@
     "open": 3.5,
     "spread": 2.5,
     "total": 132.5
+   }
+  }
+ },
+ "2026-12-19_marquette_xavier": {
+  "away": "xavier",
+  "date": "2026-12-19",
+  "home": "marquette",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 148.5
    }
   }
  },
