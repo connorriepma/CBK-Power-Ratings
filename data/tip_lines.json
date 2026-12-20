@@ -56,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:54:16Z",
+  "savedAt": "2026-12-20T19:54:41Z",
   "start": "2026-12-20T20:00:00.000Z"
  },
  "2026-12-20_central-connecticut_fordham": {
@@ -216,28 +216,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:54:16Z",
+  "savedAt": "2026-12-20T19:54:41Z",
   "start": "2026-12-20T20:00:00.000Z"
- },
- "2026-12-20_manhattan_new-hampshire": {
-  "away": "manhattan",
-  "date": "2026-12-20",
-  "home": "new-hampshire",
-  "lines": {
-   "Bovada": {
-    "open": -1.5,
-    "spread": -2.0,
-    "total": 142.0
-   },
-   "Draft Kings": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 142.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-20T19:10:20Z",
-  "start": "2026-12-20T18:00:00.000Z"
  },
  "2026-12-20_northwestern_oklahoma-st": {
   "away": "oklahoma-st",
@@ -296,7 +276,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:54:16Z",
+  "savedAt": "2026-12-20T19:54:41Z",
   "start": "2026-12-20T20:00:00.000Z"
  }
 }
