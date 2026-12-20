@@ -33360,6 +33360,23 @@
    }
   }
  },
+ "2026-12-19_sam-houston-st_utah": {
+  "away": "sam-houston-st",
+  "date": "2026-12-19",
+  "home": "utah",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -5.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-19_samford_wofford": {
   "away": "wofford",
   "date": "2026-12-19",
