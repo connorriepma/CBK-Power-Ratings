@@ -66,8 +66,8 @@
   "lines": {
    "Bovada": {
     "open": -24.5,
-    "spread": -24.0,
-    "total": 156.5
+    "spread": -23.5,
+    "total": 155.5
    },
    "Draft Kings": {
     "open": -24.5,
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:39:02Z",
+  "savedAt": "2026-12-20T19:54:05Z",
   "start": "2026-12-20T20:00:00.000Z"
  },
  "2026-12-20_central-connecticut_fordham": {
@@ -236,7 +236,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:39:02Z",
+  "savedAt": "2026-12-20T19:54:05Z",
   "start": "2026-12-20T20:00:00.000Z"
  },
  "2026-12-20_manhattan_new-hampshire": {
@@ -307,7 +307,7 @@
    "Bovada": {
     "open": 1.5,
     "spread": 3.5,
-    "total": 141.5
+    "total": 140.5
    },
    "Draft Kings": {
     "open": 2.5,
@@ -316,7 +316,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T19:39:02Z",
+  "savedAt": "2026-12-20T19:54:05Z",
   "start": "2026-12-20T20:00:00.000Z"
  }
 }
