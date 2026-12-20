@@ -33838,6 +33838,23 @@
    }
   }
  },
+ "2026-12-20_gardner-webb_georgia": {
+  "away": "gardner-webb",
+  "date": "2026-12-20",
+  "home": "georgia",
+  "lines": {
+   "Bovada": {
+    "open": -31.5,
+    "spread": -29.0,
+    "total": 152.0
+   },
+   "Draft Kings": {
+    "open": -31.5,
+    "spread": -29.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-20_idaho-st_north-dakota-st": {
   "away": "idaho-st",
   "date": "2026-12-20",
