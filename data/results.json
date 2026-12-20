@@ -2480,6 +2480,7 @@
 {"date":"2026-12-19","home":"fresno-st","away":"sacramento-st","neutral":false,"homeScore":68,"awayScore":88,"line":-9.0,"ts":"2026-12-19T23:41:30.000Z"},
 {"date":"2026-12-19","home":"furman","away":"western-carolina","neutral":false,"homeScore":78,"awayScore":60,"line":-6.0,"ts":"2026-12-19T23:11:21.000Z"},
 {"date":"2026-12-19","home":"george-mason","away":"towson","neutral":true,"homeScore":66,"awayScore":56,"line":-2.0,"ts":"2026-12-19T22:56:16.000Z"},
+{"date":"2026-12-19","home":"george-washington","away":"san-francisco","neutral":true,"homeScore":79,"awayScore":75,"line":-7.0,"ot":1,"ts":"2026-12-20T01:35:44.000Z"},
 {"date":"2026-12-19","home":"georgetown","away":"seton-hall","neutral":false,"homeScore":66,"awayScore":69,"line":-3.0,"ts":"2026-12-19T19:25:15.000Z"},
 {"date":"2026-12-19","home":"georgia-tech","away":"butler","neutral":true,"homeScore":68,"awayScore":76,"line":6.0,"ts":"2026-12-19T22:26:10.000Z"},
 {"date":"2026-12-19","home":"hampton","away":"maryland-eastern-shore","neutral":false,"homeScore":58,"awayScore":49,"line":-14.0,"ts":"2026-12-19T21:10:43.000Z"},
