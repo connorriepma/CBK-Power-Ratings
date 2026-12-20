@@ -33770,6 +33770,23 @@
    }
   }
  },
+ "2026-12-20_bryant_delaware": {
+  "away": "delaware",
+  "date": "2026-12-20",
+  "home": "bryant",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 3.0,
+    "total": 135.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 135.5
+   }
+  }
+ },
  "2026-12-20_colgate_siena": {
   "away": "siena",
   "date": "2026-12-20",
