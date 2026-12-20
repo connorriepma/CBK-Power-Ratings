@@ -1,23 +1,43 @@
 {
- "2026-12-19_arizona_arkansas": {
-  "away": "arkansas",
+ "2026-12-19_baylor_washington": {
+  "away": "baylor",
   "date": "2026-12-19",
-  "home": "arizona",
+  "home": "washington",
   "lines": {
    "Bovada": {
-    "open": -7.0,
-    "spread": -6.0,
-    "total": 157.5
+    "open": 8.0,
+    "spread": 7.5,
+    "total": 149.0
    },
    "Draft Kings": {
-    "open": -8.5,
-    "spread": -6.5,
-    "total": 159.5
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 148.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-19T23:26:38Z",
-  "start": "2026-12-19T23:30:00.000Z"
+  "savedAt": "2026-12-20T02:25:36Z",
+  "start": "2026-12-20T03:00:00.000Z"
+ },
+ "2026-12-19_byu_san-diego-st": {
+  "away": "byu",
+  "date": "2026-12-19",
+  "home": "san-diego-st",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 6.0,
+    "total": 157.5
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 6.5,
+    "total": 157.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-20T02:25:36Z",
+  "start": "2026-12-20T03:00:00.000Z"
  },
  "2026-12-19_cal-st-bakersfield_loyola-marymount": {
   "away": "cal-st-bakersfield",
@@ -114,46 +134,6 @@
   "savedAt": "2026-12-20T01:21:06Z",
   "start": "2026-12-20T01:30:00.000Z"
  },
- "2026-12-19_marquette_xavier": {
-  "away": "xavier",
-  "date": "2026-12-19",
-  "home": "marquette",
-  "lines": {
-   "Bovada": {
-    "open": -6.5,
-    "spread": -6.5,
-    "total": 148.0
-   },
-   "Draft Kings": {
-    "open": -7.5,
-    "spread": -6.5,
-    "total": 148.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T23:26:38Z",
-  "start": "2026-12-19T23:30:00.000Z"
- },
- "2026-12-19_nc-state_ole-miss": {
-  "away": "ole-miss",
-  "date": "2026-12-19",
-  "home": "nc-state",
-  "lines": {
-   "Bovada": {
-    "open": 6.5,
-    "spread": 6.0,
-    "total": 143.0
-   },
-   "Draft Kings": {
-    "open": 4.5,
-    "spread": 5.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T23:56:46Z",
-  "start": "2026-12-20T00:00:00.000Z"
- },
  "2026-12-19_portland_wyoming": {
   "away": "wyoming",
   "date": "2026-12-19",
@@ -173,26 +153,6 @@
   "phase": "pre",
   "savedAt": "2026-12-20T00:50:59Z",
   "start": "2026-12-20T01:00:00.000Z"
- },
- "2026-12-19_sam-houston-st_utah": {
-  "away": "sam-houston-st",
-  "date": "2026-12-19",
-  "home": "utah",
-  "lines": {
-   "Bovada": {
-    "open": -5.5,
-    "spread": -5.5,
-    "total": 149.5
-   },
-   "Draft Kings": {
-    "open": -4.5,
-    "spread": -5.5,
-    "total": 148.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-19T23:56:46Z",
-  "start": "2026-12-20T00:00:00.000Z"
  },
  "2026-12-19_seattle_washington-st": {
   "away": "seattle",
