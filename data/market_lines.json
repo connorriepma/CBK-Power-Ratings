@@ -33753,6 +33753,23 @@
    }
   }
  },
+ "2026-12-20_bethune-cookman_north-texas": {
+  "away": "bethune-cookman",
+  "date": "2026-12-20",
+  "home": "north-texas",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -9.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -9.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-20_boston-college_new-haven": {
   "away": "new-haven",
   "date": "2026-12-20",
@@ -33889,6 +33906,23 @@
    }
   }
  },
+ "2026-12-20_fairleigh-dickinson_nebraska": {
+  "away": "fairleigh-dickinson",
+  "date": "2026-12-20",
+  "home": "nebraska",
+  "lines": {
+   "Bovada": {
+    "open": -33.5,
+    "spread": -33.0,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -33.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-20_fiu_lehigh": {
   "away": "lehigh",
   "date": "2026-12-20",
@@ -33940,6 +33974,23 @@
    }
   }
  },
+ "2026-12-20_harvard_northern-kentucky": {
+  "away": "northern-kentucky",
+  "date": "2026-12-20",
+  "home": "harvard",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-20_idaho-st_north-dakota-st": {
   "away": "idaho-st",
   "date": "2026-12-20",
@@ -33988,6 +34039,23 @@
     "open": -1.5,
     "spread": -1.5,
     "total": 142.5
+   }
+  }
+ },
+ "2026-12-20_marist_tennessee": {
+  "away": "marist",
+  "date": "2026-12-20",
+  "home": "tennessee",
+  "lines": {
+   "Bovada": {
+    "open": -29.5,
+    "spread": -28.5,
+    "total": 131.5
+   },
+   "Draft Kings": {
+    "open": -29.5,
+    "spread": -28.5,
+    "total": 131.5
    }
   }
  },
