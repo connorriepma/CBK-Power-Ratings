@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T02:25:36Z",
+  "savedAt": "2026-12-20T02:52:47Z",
   "start": "2026-12-20T03:00:00.000Z"
  },
  "2026-12-19_byu_san-diego-st": {
@@ -27,7 +27,7 @@
    "Bovada": {
     "open": 4.5,
     "spread": 6.0,
-    "total": 157.5
+    "total": 158.0
    },
    "Draft Kings": {
     "open": 4.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T02:25:36Z",
+  "savedAt": "2026-12-20T02:52:47Z",
   "start": "2026-12-20T03:00:00.000Z"
  },
  "2026-12-19_cal-st-bakersfield_loyola-marymount": {
