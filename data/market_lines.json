@@ -33803,5 +33803,22 @@
     "total": 142.5
    }
   }
+ },
+ "2026-12-20_northwestern_oklahoma-st": {
+  "away": "oklahoma-st",
+  "date": "2026-12-20",
+  "home": "northwestern",
+  "lines": {
+   "Bovada": {
+    "open": 14.5,
+    "spread": 16.0,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": 13.5,
+    "spread": 16.5,
+    "total": 149.5
+   }
+  }
  }
 }
