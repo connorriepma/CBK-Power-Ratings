@@ -788,5 +788,18 @@
   "line": 8.5,
   "modelLine": 6,
   "ts": "2026-12-19T22:49:00.000Z"
+ },
+ {
+  "id": "2026-12-20_uconn_virginia_virginia",
+  "gameId": "2026-12-20_uconn_virginia",
+  "date": "2026-12-20",
+  "home": "Virginia",
+  "away": "UConn",
+  "neutral": true,
+  "pick": "Virginia",
+  "type": "spread",
+  "line": 3.5,
+  "modelLine": -0.5,
+  "ts": "2026-12-20T19:35:00.000Z"
  }
 ]
