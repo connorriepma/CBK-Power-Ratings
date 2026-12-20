@@ -683,5 +683,20 @@
   "at": "2026-12-19T21:42:54Z",
   "change": "DATE 2027-02-13 Hofstra @ Monmouth -> 2027-02-15",
   "type": "date"
+ },
+ {
+  "at": "2026-12-20T05:42:16Z",
+  "change": "POSTPONED 2027-01-06 Georgia St @ Troy: removed, added to postponed list",
+  "type": "postpone"
+ },
+ {
+  "at": "2026-12-20T05:42:16Z",
+  "change": "DATE 2027-02-16 Pepperdine @ San Diego -> 2027-02-17",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-20T05:42:16Z",
+  "change": "DATE 2027-02-16 San Francisco @ Loyola Marymount -> 2027-02-17",
+  "type": "date"
  }
 ]

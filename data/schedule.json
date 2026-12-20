@@ -30776,7 +30776,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-16",
+  "date": "2027-02-17",
   "home": "San Diego",
   "away": "Pepperdine",
   "neutral": false,
@@ -31002,7 +31002,7 @@
   "dateTbd": true
  },
  {
-  "date": "2027-02-16",
+  "date": "2027-02-17",
   "home": "Loyola Marymount",
   "away": "San Francisco",
   "neutral": false,
@@ -32948,13 +32948,6 @@
   "date": "2026-12-31",
   "home": "Appalachian St",
   "away": "Troy",
-  "neutral": false,
-  "conf": true
- },
- {
-  "date": "2027-01-06",
-  "home": "Troy",
-  "away": "Georgia St",
   "neutral": false,
   "conf": true
  },

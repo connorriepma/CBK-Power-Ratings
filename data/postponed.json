@@ -22,5 +22,13 @@
   ],
   "conf": false,
   "note": "Postponed from 2026-11-15 (travel issues). New date not set."
+ },
+ {
+  "teams": [
+   "Troy",
+   "Georgia St"
+  ],
+  "conf": true,
+  "note": "API status postponed (was 2027-01-06). New date not set."
  }
 ]
