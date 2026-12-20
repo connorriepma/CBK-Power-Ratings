@@ -47,11 +47,11 @@
    "Draft Kings": {
     "open": -4.5,
     "spread": -4.5,
-    "total": 156.5
+    "total": 157.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T22:42:01Z",
+  "savedAt": "2026-12-20T22:57:05Z",
   "start": "2026-12-20T23:00:00.000Z"
  },
  "2026-12-20_fairleigh-dickinson_nebraska": {
@@ -131,7 +131,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T22:42:01Z",
+  "savedAt": "2026-12-20T22:57:05Z",
   "start": "2026-12-20T23:00:00.000Z"
  },
  "2026-12-20_oregon_portland-st": {
@@ -153,25 +153,5 @@
   "phase": "pre",
   "savedAt": "2026-12-20T21:27:01Z",
   "start": "2026-12-20T21:30:00.000Z"
- },
- "2026-12-20_uconn_virginia": {
-  "away": "uconn",
-  "date": "2026-12-20",
-  "home": "virginia",
-  "lines": {
-   "Bovada": {
-    "open": 1.5,
-    "spread": 3.5,
-    "total": 140.5
-   },
-   "Draft Kings": {
-    "open": 2.5,
-    "spread": 3.5,
-    "total": 141.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T19:54:41Z",
-  "start": "2026-12-20T20:00:00.000Z"
  }
 }
