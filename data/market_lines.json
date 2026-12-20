@@ -32756,6 +32756,23 @@
    }
   }
  },
+ "2026-12-19_gonzaga_michigan-st": {
+  "away": "gonzaga",
+  "date": "2026-12-19",
+  "home": "michigan-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": 1.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": 1.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-19_hampton_maryland-eastern-shore": {
   "away": "maryland-eastern-shore",
   "date": "2026-12-19",
@@ -32967,6 +32984,18 @@
    }
   }
  },
+ "2026-12-19_lipscomb_se-missouri-st": {
+  "away": "se-missouri-st",
+  "date": "2026-12-19",
+  "home": "lipscomb",
+  "lines": {
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 158.5
+   }
+  }
+ },
  "2026-12-19_longwood_morgan-st": {
   "away": "morgan-st",
   "date": "2026-12-19",
@@ -33141,6 +33170,23 @@
     "open": 4.5,
     "spread": 2.5,
     "total": 147.5
+   }
+  }
+ },
+ "2026-12-19_old-dominion_south-alabama": {
+  "away": "old-dominion",
+  "date": "2026-12-19",
+  "home": "south-alabama",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 2.0,
+    "total": 131.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 131.5
    }
   }
  },
