@@ -99,6 +99,26 @@
   "savedAt": "2026-12-19T22:56:38Z",
   "start": "2026-12-19T23:00:00.000Z"
  },
+ "2026-12-19_depaul_st-johns": {
+  "away": "depaul",
+  "date": "2026-12-19",
+  "home": "st-johns",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -11.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -11.5,
+    "total": 146.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-20T01:05:54Z",
+  "start": "2026-12-20T01:30:00.000Z"
+ },
  "2026-12-19_east-texas-a-m_se-louisiana": {
   "away": "se-louisiana",
   "date": "2026-12-19",
@@ -273,5 +293,25 @@
   "phase": "pre",
   "savedAt": "2026-12-19T22:26:22Z",
   "start": "2026-12-19T22:30:00.000Z"
+ },
+ "2026-12-19_tulsa_utah-st": {
+  "away": "tulsa",
+  "date": "2026-12-19",
+  "home": "utah-st",
+  "lines": {
+   "Bovada": {
+    "open": -12.0,
+    "spread": -11.5,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -11.5,
+    "total": 154.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-20T01:05:54Z",
+  "start": "2026-12-20T01:30:00.000Z"
  }
 }
