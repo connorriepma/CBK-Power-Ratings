@@ -32506,6 +32506,23 @@
    }
   }
  },
+ "2026-12-19_baylor_washington": {
+  "away": "baylor",
+  "date": "2026-12-19",
+  "home": "washington",
+  "lines": {
+   "Bovada": {
+    "open": 8.0,
+    "spread": 7.5,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-19_buffalo_ohio": {
   "away": "buffalo",
   "date": "2026-12-19",
@@ -32537,6 +32554,23 @@
     "open": 9.5,
     "spread": 7.5,
     "total": 160.5
+   }
+  }
+ },
+ "2026-12-19_byu_san-diego-st": {
+  "away": "byu",
+  "date": "2026-12-19",
+  "home": "san-diego-st",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 6.0,
+    "total": 158.0
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 6.5,
+    "total": 157.5
    }
   }
  },
