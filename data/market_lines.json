@@ -33246,6 +33246,23 @@
    }
   }
  },
+ "2026-12-19_nc-state_ole-miss": {
+  "away": "ole-miss",
+  "date": "2026-12-19",
+  "home": "nc-state",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 6.0,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 5.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-19_north-alabama_queens": {
   "away": "queens",
   "date": "2026-12-19",
