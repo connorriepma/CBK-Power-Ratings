@@ -2559,6 +2559,7 @@
 {"date":"2026-12-20","home":"boston-college","away":"new-haven","neutral":false,"homeScore":82,"awayScore":46,"line":-25.5,"buy":4.0,"ts":"2026-12-20T19:23:45.000Z"},
 {"date":"2026-12-20","home":"colgate","away":"siena","neutral":false,"homeScore":102,"awayScore":82,"line":2.0,"ts":"2026-12-20T19:23:45.000Z"},
 {"date":"2026-12-20","home":"mount-st-mary-s","away":"non-d1-opponent","neutral":false,"homeScore":122,"awayScore":37,"line":null,"ts":"2026-12-20T19:23:45.000Z"},
+{"date":"2026-12-20","home":"new-hampshire","away":"manhattan","neutral":false,"homeScore":55,"awayScore":64,"line":-2.5,"ts":"2026-12-20T19:54:11.000Z"},
 {"date":"2026-12-20","home":"rutgers","away":"army","neutral":false,"homeScore":85,"awayScore":54,"line":-27.5,"buy":4.0,"ts":"2026-12-20T19:23:45.000Z"},
 {"date":"2026-12-20","home":"umass-lowell","away":"boston-u","neutral":false,"homeScore":61,"awayScore":84,"line":0.5,"ts":"2026-12-20T19:53:53.000Z"}
 ]
