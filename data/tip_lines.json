@@ -26,8 +26,8 @@
   "lines": {
    "Bovada": {
     "open": -11.5,
-    "spread": -10.0,
-    "total": 143.0
+    "spread": -9.5,
+    "total": 142.5
    },
    "Draft Kings": {
     "open": -11.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:25:03Z",
+  "savedAt": "2026-12-20T20:40:08Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_bryant_delaware": {
@@ -146,7 +146,7 @@
   "lines": {
    "Bovada": {
     "open": -33.5,
-    "spread": -33.5,
+    "spread": -33.0,
     "total": 149.0
    },
    "Draft Kings": {
@@ -156,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:25:03Z",
+  "savedAt": "2026-12-20T20:40:08Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_fiu_lehigh": {
@@ -216,7 +216,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:25:03Z",
+  "savedAt": "2026-12-20T20:40:08Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_idaho-st_north-dakota-st": {
@@ -276,7 +276,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:25:03Z",
+  "savedAt": "2026-12-20T20:40:08Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
  "2026-12-20_robert-morris_vermont": {
