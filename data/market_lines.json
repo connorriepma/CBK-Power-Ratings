@@ -33719,6 +33719,23 @@
    }
   }
  },
+ "2026-12-20_alcorn-st_minnesota": {
+  "away": "alcorn-st",
+  "date": "2026-12-20",
+  "home": "minnesota",
+  "lines": {
+   "Bovada": {
+    "open": -37.5,
+    "spread": -36.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -37.5,
+    "spread": -36.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-20_army_rutgers": {
   "away": "army",
   "date": "2026-12-20",
@@ -33818,6 +33835,40 @@
     "open": 4.5,
     "spread": 4.5,
     "total": 164.5
+   }
+  }
+ },
+ "2026-12-20_dartmouth_sacred-heart": {
+  "away": "sacred-heart",
+  "date": "2026-12-20",
+  "home": "dartmouth",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -3.0,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 154.5
+   }
+  }
+ },
+ "2026-12-20_fiu_lehigh": {
+  "away": "lehigh",
+  "date": "2026-12-20",
+  "home": "fiu",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -11.0,
+    "total": 156.0
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -10.5,
+    "total": 156.5
    }
   }
  },
