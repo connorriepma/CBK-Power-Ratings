@@ -1,24 +1,4 @@
 {
- "2026-12-20_alcorn-st_minnesota": {
-  "away": "alcorn-st",
-  "date": "2026-12-20",
-  "home": "minnesota",
-  "lines": {
-   "Bovada": {
-    "open": -37.5,
-    "spread": -36.0,
-    "total": 151.0
-   },
-   "Draft Kings": {
-    "open": -37.5,
-    "spread": -36.5,
-    "total": 149.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-20T19:10:20Z",
-  "start": "2026-12-20T19:00:00.000Z"
- },
  "2026-12-20_bethune-cookman_north-texas": {
   "away": "bethune-cookman",
   "date": "2026-12-20",
@@ -39,6 +19,21 @@
   "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
  },
+ "2026-12-20_cal-st-fullerton_utah-tech": {
+  "away": "utah-tech",
+  "date": "2026-12-20",
+  "home": "cal-st-fullerton",
+  "lines": {
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -8.5,
+    "total": 169.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-20T21:25:38Z",
+  "start": "2026-12-20T22:00:00.000Z"
+ },
  "2026-12-20_california_southern": {
   "away": "southern",
   "date": "2026-12-20",
@@ -58,26 +53,6 @@
   "phase": "pre",
   "savedAt": "2026-12-20T19:54:41Z",
   "start": "2026-12-20T20:00:00.000Z"
- },
- "2026-12-20_dartmouth_sacred-heart": {
-  "away": "sacred-heart",
-  "date": "2026-12-20",
-  "home": "dartmouth",
-  "lines": {
-   "Bovada": {
-    "open": -3.5,
-    "spread": -3.0,
-    "total": 155.0
-   },
-   "Draft Kings": {
-    "open": -3.5,
-    "spread": -3.5,
-    "total": 154.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-20T19:10:20Z",
-  "start": "2026-12-20T19:00:00.000Z"
  },
  "2026-12-20_duquesne_niagara": {
   "away": "niagara",
@@ -118,26 +93,6 @@
   "phase": "pre",
   "savedAt": "2026-12-20T20:55:37Z",
   "start": "2026-12-20T21:00:00.000Z"
- },
- "2026-12-20_fiu_lehigh": {
-  "away": "lehigh",
-  "date": "2026-12-20",
-  "home": "fiu",
-  "lines": {
-   "Bovada": {
-    "open": -11.5,
-    "spread": -11.0,
-    "total": 156.0
-   },
-   "Draft Kings": {
-    "open": -11.5,
-    "spread": -10.5,
-    "total": 156.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-20T19:10:20Z",
-  "start": "2026-12-20T19:00:00.000Z"
  },
  "2026-12-20_harvard_northern-kentucky": {
   "away": "northern-kentucky",
@@ -211,12 +166,12 @@
    },
    "Draft Kings": {
     "open": -14.5,
-    "spread": -13.5,
+    "spread": -14.5,
     "total": 155.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T21:10:34Z",
+  "savedAt": "2026-12-20T21:25:38Z",
   "start": "2026-12-20T21:30:00.000Z"
  },
  "2026-12-20_uconn_virginia": {
