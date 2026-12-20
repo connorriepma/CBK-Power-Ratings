@@ -33787,6 +33787,23 @@
    }
   }
  },
+ "2026-12-20_central-connecticut_fordham": {
+  "away": "central-connecticut",
+  "date": "2026-12-20",
+  "home": "fordham",
+  "lines": {
+   "Bovada": {
+    "open": -16.5,
+    "spread": -19.0,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -18.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-20_colgate_siena": {
   "away": "siena",
   "date": "2026-12-20",
@@ -33821,6 +33838,23 @@
    }
   }
  },
+ "2026-12-20_idaho-st_north-dakota-st": {
+  "away": "idaho-st",
+  "date": "2026-12-20",
+  "home": "north-dakota-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -7.0,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -7.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-20_manhattan_new-hampshire": {
   "away": "manhattan",
   "date": "2026-12-20",
@@ -33852,6 +33886,23 @@
     "open": 13.5,
     "spread": 16.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-20_robert-morris_vermont": {
+  "away": "vermont",
+  "date": "2026-12-20",
+  "home": "robert-morris",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 1.0,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 135.5
    }
   }
  }
