@@ -777,19 +777,6 @@
   "ts": "2026-12-19T05:04:00.000Z"
  },
  {
-  "id": "2026-12-20_northwestern_oklahoma-st_northwestern",
-  "gameId": "2026-12-20_northwestern_oklahoma-st",
-  "date": "2026-12-20",
-  "home": "Northwestern",
-  "away": "Oklahoma St",
-  "neutral": true,
-  "pick": "Northwestern",
-  "type": "spread",
-  "line": 14.5,
-  "modelLine": 10,
-  "ts": "2026-12-19T22:49:00.000Z"
- },
- {
   "id": "2026-12-20_loyola-chicago_nevada_loyola-chicago",
   "gameId": "2026-12-20_loyola-chicago_nevada",
   "date": "2026-12-20",
