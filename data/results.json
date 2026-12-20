@@ -2545,6 +2545,7 @@
 {"date":"2026-12-19","home":"ut-arlington","away":"north-florida","neutral":false,"homeScore":79,"awayScore":100,"line":-9.0,"ts":"2026-12-20T01:20:40.000Z"},
 {"date":"2026-12-19","home":"ut-martin","away":"non-d1-opponent","neutral":false,"homeScore":125,"awayScore":35,"line":null,"ts":"2026-12-19T21:40:54.000Z"},
 {"date":"2026-12-19","home":"ut-rio-grande-valley","away":"stephen-f-austin","neutral":false,"homeScore":74,"awayScore":70,"line":2.0,"ts":"2026-12-20T01:05:35.000Z"},
+{"date":"2026-12-19","home":"utah-st","away":"tulsa","neutral":true,"homeScore":80,"awayScore":69,"line":-11.0,"ts":"2026-12-20T04:23:36.000Z"},
 {"date":"2026-12-19","home":"utah","away":"sam-houston-st","neutral":false,"homeScore":68,"awayScore":79,"line":-3.0,"ts":"2026-12-20T02:05:53.000Z"},
 {"date":"2026-12-19","home":"virginia-tech","away":"ucf","neutral":true,"homeScore":69,"awayScore":68,"line":-2.0,"ts":"2026-12-19T23:41:30.000Z"},
 {"date":"2026-12-19","home":"wake-forest","away":"west-virginia","neutral":true,"homeScore":69,"awayScore":83,"line":5.5,"ts":"2026-12-19T22:56:16.000Z"},
