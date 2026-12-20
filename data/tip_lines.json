@@ -1,23 +1,23 @@
 {
- "2026-12-20_bethune-cookman_north-texas": {
-  "away": "bethune-cookman",
+ "2026-12-20_arizona-st_san-diego": {
+  "away": "san-diego",
   "date": "2026-12-20",
-  "home": "north-texas",
+  "home": "arizona-st",
   "lines": {
    "Bovada": {
-    "open": -11.5,
-    "spread": -9.5,
-    "total": 142.5
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 141.0
    },
    "Draft Kings": {
-    "open": -11.5,
-    "spread": -9.5,
-    "total": 142.5
+    "open": -12.5,
+    "spread": -13.5,
+    "total": 140.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:37Z",
-  "start": "2026-12-20T21:00:00.000Z"
+  "savedAt": "2026-12-20T23:27:31Z",
+  "start": "2026-12-21T00:00:00.000Z"
  },
  "2026-12-20_cal-st-fullerton_utah-tech": {
   "away": "utah-tech",
@@ -54,65 +54,25 @@
   "savedAt": "2026-12-20T22:57:21Z",
   "start": "2026-12-20T23:00:00.000Z"
  },
- "2026-12-20_fairleigh-dickinson_nebraska": {
-  "away": "fairleigh-dickinson",
+ "2026-12-20_kent-st_omaha": {
+  "away": "omaha",
   "date": "2026-12-20",
-  "home": "nebraska",
+  "home": "kent-st",
   "lines": {
    "Bovada": {
-    "open": -33.5,
-    "spread": -33.0,
-    "total": 149.0
+    "open": -10.0,
+    "spread": -9.5,
+    "total": 144.5
    },
    "Draft Kings": {
-    "open": -33.5,
-    "spread": -33.5,
-    "total": 148.5
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 144.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T20:55:37Z",
-  "start": "2026-12-20T21:00:00.000Z"
- },
- "2026-12-20_harvard_northern-kentucky": {
-  "away": "northern-kentucky",
-  "date": "2026-12-20",
-  "home": "harvard",
-  "lines": {
-   "Bovada": {
-    "open": -6.5,
-    "spread": -7.5,
-    "total": 140.5
-   },
-   "Draft Kings": {
-    "open": -6.5,
-    "spread": -7.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T20:55:37Z",
-  "start": "2026-12-20T21:00:00.000Z"
- },
- "2026-12-20_marist_tennessee": {
-  "away": "marist",
-  "date": "2026-12-20",
-  "home": "tennessee",
-  "lines": {
-   "Bovada": {
-    "open": -29.5,
-    "spread": -28.5,
-    "total": 131.5
-   },
-   "Draft Kings": {
-    "open": -29.5,
-    "spread": -28.5,
-    "total": 131.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T20:55:37Z",
-  "start": "2026-12-20T21:00:00.000Z"
+  "savedAt": "2026-12-20T23:27:31Z",
+  "start": "2026-12-21T00:00:00.000Z"
  },
  "2026-12-20_montana-st_north-dakota": {
   "away": "north-dakota",
