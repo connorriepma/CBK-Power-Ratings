@@ -32768,6 +32768,23 @@
    }
   }
  },
+ "2026-12-19_holy-cross_tcu": {
+  "away": "holy-cross",
+  "date": "2026-12-19",
+  "home": "tcu",
+  "lines": {
+   "Bovada": {
+    "open": -35.5,
+    "spread": -36.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -35.5,
+    "spread": -36.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-19_houston-christian_lsu-new-orleans": {
   "away": "lsu-new-orleans",
   "date": "2026-12-19",
@@ -32782,6 +32799,23 @@
     "open": -8.5,
     "spread": -6.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-19_incarnate-word_nicholls": {
+  "away": "nicholls",
+  "date": "2026-12-19",
+  "home": "incarnate-word",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 139.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 139.5
    }
   }
  },
@@ -33158,6 +33192,23 @@
     "open": -11.5,
     "spread": -10.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-19_samford_wofford": {
+  "away": "wofford",
+  "date": "2026-12-19",
+  "home": "samford",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.0,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 154.5
    }
   }
  },
