@@ -34054,6 +34054,23 @@
    }
   }
  },
+ "2026-12-20_illinois_missouri": {
+  "away": "missouri",
+  "date": "2026-12-20",
+  "home": "illinois",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -19.0,
+    "total": 169.5
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -19.5,
+    "total": 168.5
+   }
+  }
+ },
  "2026-12-20_jackson-st_saint-louis": {
   "away": "jackson-st",
   "date": "2026-12-20",
