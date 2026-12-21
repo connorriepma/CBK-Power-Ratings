@@ -1,82 +1,42 @@
 {
- "2026-12-20_hawaii_uc-irvine": {
-  "away": "uc-irvine",
-  "date": "2026-12-20",
-  "home": "hawaii",
+ "2026-12-21_incarnate-word_lsu-new-orleans": {
+  "away": "lsu-new-orleans",
+  "date": "2026-12-21",
+  "home": "incarnate-word",
   "lines": {
    "Bovada": {
-    "open": 1.0,
-    "spread": -2.0,
-    "total": 141.0
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.0
    },
    "Draft Kings": {
-    "open": 1.5,
-    "spread": -1.5,
-    "total": 140.5
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.5
    }
   },
-  "phase": "pre",
-  "savedAt": "2026-12-21T02:52:58Z",
-  "start": "2026-12-21T03:00:00.000Z"
+  "phase": "post",
+  "savedAt": "2026-12-21T17:48:04Z",
+  "start": "2026-12-21T17:00:00.000Z"
  },
- "2026-12-20_howard_utep": {
-  "away": "howard",
-  "date": "2026-12-20",
-  "home": "utep",
+ "2026-12-21_miami_usc-upstate": {
+  "away": "usc-upstate",
+  "date": "2026-12-21",
+  "home": "miami",
   "lines": {
    "Bovada": {
-    "open": -6.5,
-    "spread": -6.5,
-    "total": 141.5
+    "open": -41.5,
+    "spread": -40.5,
+    "total": 151.5
    },
    "Draft Kings": {
-    "open": -7.5,
-    "spread": -6.5,
-    "total": 140.5
+    "open": -41.5,
+    "spread": -40.5,
+    "total": 151.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T01:52:49Z",
-  "start": "2026-12-21T02:00:00.000Z"
- },
- "2026-12-20_illinois_missouri": {
-  "away": "missouri",
-  "date": "2026-12-20",
-  "home": "illinois",
-  "lines": {
-   "Bovada": {
-    "open": -19.5,
-    "spread": -19.0,
-    "total": 169.5
-   },
-   "Draft Kings": {
-    "open": -19.5,
-    "spread": -19.5,
-    "total": 168.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-21T00:22:11Z",
-  "start": "2026-12-21T00:30:00.000Z"
- },
- "2026-12-20_loyola-chicago_nevada": {
-  "away": "nevada",
-  "date": "2026-12-20",
-  "home": "loyola-chicago",
-  "lines": {
-   "Bovada": {
-    "open": 8.0,
-    "spread": 7.0,
-    "total": 142.0
-   },
-   "Draft Kings": {
-    "open": 8.5,
-    "spread": 6.5,
-    "total": 141.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-21T01:22:43Z",
-  "start": "2026-12-21T01:30:00.000Z"
+  "savedAt": "2026-12-21T17:48:04Z",
+  "start": "2026-12-21T18:00:00.000Z"
  }
 }
