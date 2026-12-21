@@ -34037,6 +34037,23 @@
    }
   }
  },
+ "2026-12-20_howard_utep": {
+  "away": "howard",
+  "date": "2026-12-20",
+  "home": "utep",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 141.5
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-20_idaho-st_north-dakota-st": {
   "away": "idaho-st",
   "date": "2026-12-20",
