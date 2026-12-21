@@ -6,7 +6,7 @@
   "lines": {
    "Bovada": {
     "open": -4.5,
-    "spread": -4.0,
+    "spread": -4.5,
     "total": 149.5
    },
    "Draft Kings": {
@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_alabama_iowa": {
@@ -26,17 +26,17 @@
   "lines": {
    "Bovada": {
     "open": 2.0,
-    "spread": 2.0,
+    "spread": 2.5,
     "total": 154.0
    },
    "Draft Kings": {
     "open": 2.5,
-    "spread": 1.5,
-    "total": 153.5
+    "spread": 2.5,
+    "total": 154.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_boise-st_santa-clara": {
@@ -67,7 +67,7 @@
    "Bovada": {
     "open": -5.0,
     "spread": -3.5,
-    "total": 138.0
+    "total": 139.0
    },
    "Draft Kings": {
     "open": -5.5,
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_bucknell_hofstra": {
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_cal-baptist_purdue": {
@@ -136,7 +136,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_cornell_monmouth": {
@@ -156,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_duke_texas-tech": {
@@ -167,7 +167,7 @@
    "Bovada": {
     "open": -3.5,
     "spread": -3.5,
-    "total": 139.5
+    "total": 138.5
    },
    "Draft Kings": {
     "open": -2.5,
@@ -176,7 +176,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_florida_florida-a-m": {
@@ -191,12 +191,12 @@
    },
    "Draft Kings": {
     "open": -47.5,
-    "spread": -47.5,
+    "spread": -48.5,
     "total": 147.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_george-washington_utah-st": {
@@ -236,7 +236,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_howard_omaha": {
@@ -251,7 +251,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_iowa-st_northern-arizona": {
@@ -291,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_lafayette_richmond": {
@@ -311,7 +311,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_milwaukee_vanderbilt": {
@@ -342,7 +342,7 @@
    "Bovada": {
     "open": -4.5,
     "spread": -3.0,
-    "total": 145.5
+    "total": 145.0
    },
    "Draft Kings": {
     "open": -4.5,
@@ -351,7 +351,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_pepperdine_quinnipiac": {
@@ -362,7 +362,7 @@
    "Bovada": {
     "open": -15.0,
     "spread": -14.5,
-    "total": 147.0
+    "total": 147.5
    },
    "Draft Kings": {
     "open": -15.5,
@@ -371,7 +371,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_queens_west-georgia": {
@@ -386,7 +386,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_south-carolina-st_west-virginia": {
@@ -396,8 +396,8 @@
   "lines": {
    "Bovada": {
     "open": -36.5,
-    "spread": -35.0,
-    "total": 137.0
+    "spread": -34.5,
+    "total": 136.5
    },
    "Draft Kings": {
     "open": -34.5,
@@ -406,7 +406,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_stetson_tarleton-st": {
@@ -426,7 +426,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T23:32:13Z",
+  "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
  "2026-12-21_virginia-tech_vmi": {
