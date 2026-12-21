@@ -891,7 +891,8 @@
   "type": "spread",
   "line": -8.5,
   "modelLine": -11,
-  "ts": "2026-12-21T23:05:00.000Z"
+  "ts": "2026-12-21T23:05:00.000Z",
+  "watch": true
  },
  {
   "id": "2026-12-22_indiana-st_kansas_kansas",
@@ -943,7 +944,8 @@
   "type": "spread",
   "line": 16.5,
   "modelLine": 14,
-  "ts": "2026-12-21T23:05:00.000Z"
+  "ts": "2026-12-21T23:05:00.000Z",
+  "watch": true
  },
  {
   "id": "2026-12-22_seattle_uc-davis_uc-davis",
@@ -956,6 +958,7 @@
   "type": "spread",
   "line": 15.5,
   "modelLine": 11.5,
-  "ts": "2026-12-21T23:05:00.000Z"
+  "ts": "2026-12-21T23:05:00.000Z",
+  "watch": true
  }
 ]
