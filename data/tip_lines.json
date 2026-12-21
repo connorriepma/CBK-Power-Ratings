@@ -19,21 +19,6 @@
   "savedAt": "2026-12-20T23:27:31Z",
   "start": "2026-12-21T00:00:00.000Z"
  },
- "2026-12-20_cal-st-fullerton_utah-tech": {
-  "away": "utah-tech",
-  "date": "2026-12-20",
-  "home": "cal-st-fullerton",
-  "lines": {
-   "Draft Kings": {
-    "open": -7.5,
-    "spread": -9.5,
-    "total": 169.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T21:56:33Z",
-  "start": "2026-12-20T22:00:00.000Z"
- },
  "2026-12-20_colorado-st_florida-atlantic": {
   "away": "florida-atlantic",
   "date": "2026-12-20",
@@ -53,6 +38,26 @@
   "phase": "pre",
   "savedAt": "2026-12-20T22:57:21Z",
   "start": "2026-12-20T23:00:00.000Z"
+ },
+ "2026-12-20_illinois_missouri": {
+  "away": "missouri",
+  "date": "2026-12-20",
+  "home": "illinois",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -19.0,
+    "total": 169.5
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -19.5,
+    "total": 168.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-21T00:06:59Z",
+  "start": "2026-12-21T00:30:00.000Z"
  },
  "2026-12-20_kent-st_omaha": {
   "away": "omaha",
@@ -93,25 +98,5 @@
   "phase": "pre",
   "savedAt": "2026-12-20T22:57:21Z",
   "start": "2026-12-20T23:00:00.000Z"
- },
- "2026-12-20_oregon_portland-st": {
-  "away": "portland-st",
-  "date": "2026-12-20",
-  "home": "oregon",
-  "lines": {
-   "Bovada": {
-    "open": -14.5,
-    "spread": -14.0,
-    "total": 155.5
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -14.5,
-    "total": 155.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T21:27:01Z",
-  "start": "2026-12-20T21:30:00.000Z"
  }
 }
