@@ -34037,6 +34037,23 @@
    }
   }
  },
+ "2026-12-20_hawaii_uc-irvine": {
+  "away": "uc-irvine",
+  "date": "2026-12-20",
+  "home": "hawaii",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": -2.0,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-20_howard_utep": {
   "away": "howard",
   "date": "2026-12-20",
