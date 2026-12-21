@@ -79,24 +79,24 @@
   "savedAt": "2026-12-20T23:27:31Z",
   "start": "2026-12-21T00:00:00.000Z"
  },
- "2026-12-20_montana-st_north-dakota": {
-  "away": "north-dakota",
+ "2026-12-20_loyola-chicago_nevada": {
+  "away": "nevada",
   "date": "2026-12-20",
-  "home": "montana-st",
+  "home": "loyola-chicago",
   "lines": {
    "Bovada": {
-    "open": -11.5,
-    "spread": -10.5,
-    "total": 149.5
+    "open": 8.0,
+    "spread": 7.0,
+    "total": 142.0
    },
    "Draft Kings": {
-    "open": -10.5,
-    "spread": -10.5,
-    "total": 149.5
+    "open": 8.5,
+    "spread": 6.5,
+    "total": 141.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T22:57:21Z",
-  "start": "2026-12-20T23:00:00.000Z"
+  "savedAt": "2026-12-21T01:07:27Z",
+  "start": "2026-12-21T01:30:00.000Z"
  }
 }
