@@ -34275,6 +34275,23 @@
    }
   }
  },
+ "2026-12-21_air-force_eastern-kentucky": {
+  "away": "eastern-kentucky",
+  "date": "2026-12-21",
+  "home": "air-force",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.0,
+    "total": 169.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -6.5,
+    "total": 171.5
+   }
+  }
+ },
  "2026-12-21_appalachian-st_grambling-st": {
   "away": "appalachian-st",
   "date": "2026-12-21",
@@ -34323,6 +34340,18 @@
     "open": -2.5,
     "spread": -2.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-21_kansas-city_siu-edwardsville": {
+  "away": "siu-edwardsville",
+  "date": "2026-12-21",
+  "home": "kansas-city",
+  "lines": {
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 141.5
    }
   }
  },
