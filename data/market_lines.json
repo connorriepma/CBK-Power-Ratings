@@ -34423,6 +34423,23 @@
    }
   }
  },
+ "2026-12-21_san-francisco_tulsa": {
+  "away": "san-francisco",
+  "date": "2026-12-21",
+  "home": "tulsa",
+  "lines": {
+   "Bovada": {
+    "open": -4.0,
+    "spread": -4.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-21_uab_unc-asheville": {
   "away": "unc-asheville",
   "date": "2026-12-21",
