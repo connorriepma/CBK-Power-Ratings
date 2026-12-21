@@ -34105,6 +34105,23 @@
    }
   }
  },
+ "2026-12-20_loyola-chicago_nevada": {
+  "away": "nevada",
+  "date": "2026-12-20",
+  "home": "loyola-chicago",
+  "lines": {
+   "Bovada": {
+    "open": 8.0,
+    "spread": 7.0,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 6.5,
+    "total": 141.5
+   }
+  }
+ },
  "2026-12-20_manhattan_new-hampshire": {
   "away": "manhattan",
   "date": "2026-12-20",
