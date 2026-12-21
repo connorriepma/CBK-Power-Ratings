@@ -2572,6 +2572,7 @@
 {"date":"2026-12-20","home":"harvard","away":"northern-kentucky","neutral":false,"homeScore":58,"awayScore":66,"line":-5.0,"ts":"2026-12-20T23:12:13.000Z"},
 {"date":"2026-12-20","home":"illinois","away":"missouri","neutral":true,"homeScore":103,"awayScore":91,"line":-15.5,"ts":"2026-12-21T03:07:50.000Z"},
 {"date":"2026-12-20","home":"kent-st","away":"omaha","neutral":true,"homeScore":63,"awayScore":56,"line":-7.0,"ts":"2026-12-21T02:07:39.000Z"},
+{"date":"2026-12-20","home":"loyola-chicago","away":"nevada","neutral":true,"homeScore":86,"awayScore":89,"line":6,"ts":"2026-12-21T04:02:26.000Z","ot":1},
 {"date":"2026-12-20","home":"middle-tennessee","away":"non-d1-opponent","neutral":false,"homeScore":97,"awayScore":49,"line":null,"ts":"2026-12-20T21:55:48.000Z"},
 {"date":"2026-12-20","home":"minnesota","away":"alcorn-st","neutral":false,"homeScore":113,"awayScore":59,"line":-33.5,"buy":4,"ts":"2026-12-20T21:10:21.000Z"},
 {"date":"2026-12-20","home":"montana-st","away":"north-dakota","neutral":false,"homeScore":82,"awayScore":55,"line":-9.0,"ts":"2026-12-21T00:52:08.000Z"},
@@ -2589,6 +2590,5 @@
 {"date":"2026-12-20","home":"tennessee","away":"marist","neutral":false,"homeScore":62,"awayScore":33,"line":-30.0,"buy":4.0,"ts":"2026-12-20T23:12:13.000Z"},
 {"date":"2026-12-20","home":"umass-lowell","away":"boston-u","neutral":false,"homeScore":61,"awayScore":84,"line":0.5,"ts":"2026-12-20T19:53:53.000Z"},
 {"date":"2026-12-20","home":"virginia","away":"uconn","neutral":true,"homeScore":70,"awayScore":59,"line":-0.5,"ts":"2026-12-20T22:20:01.296Z"},
-{"date":"2026-12-20","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":104,"awayScore":71,"line":null,"ts":"2026-12-20T20:54:59.000Z"},
-{"date":"2026-12-20","home":"loyola-chicago","away":"nevada","neutral":true,"homeScore":86,"awayScore":89,"line":6,"ts":"2026-12-21T04:02:26.000Z"}
+{"date":"2026-12-20","home":"youngstown-st","away":"non-d1-opponent","neutral":false,"homeScore":104,"awayScore":71,"line":null,"ts":"2026-12-20T20:54:59.000Z"}
 ]
