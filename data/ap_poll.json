@@ -1,6 +1,6 @@
 {
-  "label": "Week 7",
-  "date": "2026-12-14",
-  "teams": ["Illinois", "Texas", "Houston", "Michigan St", "LSU", "Duke", "Florida", "Vanderbilt", "UCLA", "Virginia", "Arizona", "Kansas", "Indiana", "St Johns", "USC", "UConn", "Texas Tech", "Utah St", "Miami", "Ole Miss", "Nebraska", "West Virginia", "Texas A&M", "BYU", "Tennessee"],
-  "rank_overrides": {}
+  "label": "Week 8",
+  "date": "2026-12-21",
+  "teams": ["Illinois", "Texas", "Houston", "LSU", "Michigan St", "Duke", "Virginia", "Vanderbilt", "Florida", "UCLA", "Arizona", "Kansas", "Indiana", "St Johns", "USC", "Texas Tech", "Utah St", "Miami", "Ole Miss", "Nebraska", "UConn", "West Virginia", "Texas A&M", "Tennessee", "Kentucky"],
+  "rank_overrides": {"Florida": 8}
 }
