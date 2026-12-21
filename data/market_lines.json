@@ -34071,6 +34071,23 @@
    }
   }
  },
+ "2026-12-20_montana-st_north-dakota": {
+  "away": "north-dakota",
+  "date": "2026-12-20",
+  "home": "montana-st",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -10.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -10.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-20_northwestern_oklahoma-st": {
   "away": "oklahoma-st",
   "date": "2026-12-20",
