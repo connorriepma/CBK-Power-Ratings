@@ -33821,6 +33821,18 @@
    }
   }
  },
+ "2026-12-20_cal-st-fullerton_utah-tech": {
+  "away": "utah-tech",
+  "date": "2026-12-20",
+  "home": "cal-st-fullerton",
+  "lines": {
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -9.5,
+    "total": 169.5
+   }
+  }
+ },
  "2026-12-20_california_southern": {
   "away": "southern",
   "date": "2026-12-20",
@@ -34073,6 +34085,23 @@
     "open": 13.5,
     "spread": 16.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-20_oregon_portland-st": {
+  "away": "portland-st",
+  "date": "2026-12-20",
+  "home": "oregon",
+  "lines": {
+   "Bovada": {
+    "open": -14.5,
+    "spread": -14.0,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -14.5,
+    "total": 155.5
    }
   }
  },
