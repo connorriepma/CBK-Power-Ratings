@@ -59,6 +59,26 @@
   "savedAt": "2026-12-21T22:01:18Z",
   "start": "2026-12-21T21:00:00.000Z"
  },
+ "2026-12-21_george-washington_utah-st": {
+  "away": "george-washington",
+  "date": "2026-12-21",
+  "home": "utah-st",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -10.0,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -9.5,
+    "total": 155.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-21T23:01:53Z",
+  "start": "2026-12-21T23:30:00.000Z"
+ },
  "2026-12-21_iowa-st_northern-arizona": {
   "away": "northern-arizona",
   "date": "2026-12-21",
@@ -98,26 +118,6 @@
   "phase": "post",
   "savedAt": "2026-12-21T22:01:18Z",
   "start": "2026-12-21T22:00:00.000Z"
- },
- "2026-12-21_san-francisco_tulsa": {
-  "away": "san-francisco",
-  "date": "2026-12-21",
-  "home": "tulsa",
-  "lines": {
-   "Bovada": {
-    "open": -4.0,
-    "spread": -4.0,
-    "total": 138.5
-   },
-   "Draft Kings": {
-    "open": -3.5,
-    "spread": -3.5,
-    "total": 138.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-21T22:01:18Z",
-  "start": "2026-12-21T21:00:00.000Z"
  },
  "2026-12-21_virginia-tech_vmi": {
   "away": "vmi",
