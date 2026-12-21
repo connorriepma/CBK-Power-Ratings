@@ -19,26 +19,6 @@
   "savedAt": "2026-12-20T23:27:31Z",
   "start": "2026-12-21T00:00:00.000Z"
  },
- "2026-12-20_colorado-st_florida-atlantic": {
-  "away": "florida-atlantic",
-  "date": "2026-12-20",
-  "home": "colorado-st",
-  "lines": {
-   "Bovada": {
-    "open": -5.5,
-    "spread": -5.0,
-    "total": 156.5
-   },
-   "Draft Kings": {
-    "open": -4.5,
-    "spread": -4.5,
-    "total": 157.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T22:57:21Z",
-  "start": "2026-12-20T23:00:00.000Z"
- },
  "2026-12-20_illinois_missouri": {
   "away": "missouri",
   "date": "2026-12-20",
@@ -96,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-21T01:07:27Z",
+  "savedAt": "2026-12-21T01:07:42Z",
   "start": "2026-12-21T01:30:00.000Z"
  }
 }
