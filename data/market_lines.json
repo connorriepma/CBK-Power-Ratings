@@ -34274,5 +34274,141 @@
     "total": 141.5
    }
   }
+ },
+ "2026-12-21_appalachian-st_grambling-st": {
+  "away": "appalachian-st",
+  "date": "2026-12-21",
+  "home": "grambling-st",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 4.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 4.5,
+    "total": 137.5
+   }
+  }
+ },
+ "2026-12-21_illinois-chicago_missouri-st": {
+  "away": "illinois-chicago",
+  "date": "2026-12-21",
+  "home": "missouri-st",
+  "lines": {
+   "Bovada": {
+    "open": 9.0,
+    "spread": 9.5,
+    "total": 134.5
+   },
+   "Draft Kings": {
+    "open": 9.5,
+    "spread": 9.5,
+    "total": 134.5
+   }
+  }
+ },
+ "2026-12-21_incarnate-word_lsu-new-orleans": {
+  "away": "lsu-new-orleans",
+  "date": "2026-12-21",
+  "home": "incarnate-word",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.5
+   }
+  }
+ },
+ "2026-12-21_le-moyne_notre-dame": {
+  "away": "le-moyne",
+  "date": "2026-12-21",
+  "home": "notre-dame",
+  "lines": {
+   "Bovada": {
+    "open": -27.5,
+    "spread": -26.5,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -26.5,
+    "total": 148.5
+   }
+  }
+ },
+ "2026-12-21_maine_merrimack": {
+  "away": "merrimack",
+  "date": "2026-12-21",
+  "home": "maine",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 7.0,
+    "total": 128.0
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 128.5
+   }
+  }
+ },
+ "2026-12-21_miami_usc-upstate": {
+  "away": "usc-upstate",
+  "date": "2026-12-21",
+  "home": "miami",
+  "lines": {
+   "Bovada": {
+    "open": -41.5,
+    "spread": -41.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -41.5,
+    "spread": -40.5,
+    "total": 151.5
+   }
+  }
+ },
+ "2026-12-21_north-florida_texas-a-m": {
+  "away": "north-florida",
+  "date": "2026-12-21",
+  "home": "texas-a-m",
+  "lines": {
+   "Bovada": {
+    "open": -32.5,
+    "spread": -32.0,
+    "total": 181.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -31.5,
+    "total": 181.5
+   }
+  }
+ },
+ "2026-12-21_uab_unc-asheville": {
+  "away": "unc-asheville",
+  "date": "2026-12-21",
+  "home": "uab",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -10.5,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -10.5,
+    "total": 148.5
+   }
+  }
  }
 }
