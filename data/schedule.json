@@ -43448,5 +43448,21 @@
   "away": "Non D1 Opponent",
   "neutral": false,
   "conf": false
+ },
+ {
+  "date": "2026-12-21",
+  "home": "Howard",
+  "away": "Omaha",
+  "neutral": true,
+  "conf": false,
+  "site": "El Paso, TX"
+ },
+ {
+  "date": "2026-12-21",
+  "home": "UTEP",
+  "away": "Kent St",
+  "neutral": false,
+  "conf": false,
+  "site": "El Paso, Texas"
  }
 ]

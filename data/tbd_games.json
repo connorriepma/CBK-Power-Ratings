@@ -1,11 +1,5 @@
 [
  {
-  "team": "UTEP",
-  "date": "2026-12-21",
-  "event": "El Paso event bracket game (Kent St or Omaha)",
-  "site": "El Paso, Texas"
- },
- {
   "team": "Saint Mary's",
   "date": "2026-11-27",
   "event": "Rady Children's Invitational (Georgetown or Texas)",
@@ -34,12 +28,6 @@
   "date": "2027-02-06",
   "event": "MAC-SBC Challenge (Sun Belt opponent TBA)",
   "site": "Bowling Green, Ohio"
- },
- {
-  "team": "Kent St",
-  "date": "2026-12-21",
-  "event": "Sun Bowl Invitational (UTEP or Howard)",
-  "site": "El Paso, Texas"
  },
  {
   "team": "Kent St",
@@ -148,17 +136,5 @@
   "date": "2027-02-06",
   "event": "MAC-SBC Challenge (away at MAC team, opponent TBA)",
   "site": "TBD"
- },
- {
-  "team": "Omaha",
-  "date": "2026-12-21",
-  "event": "Sun Bowl Invitational (Howard or UTEP)",
-  "site": "El Paso, Texas"
- },
- {
-  "team": "Howard",
-  "date": "2026-12-21",
-  "event": "UTEP event: Omaha/Kent St",
-  "site": "El Paso, TX"
  }
 ]

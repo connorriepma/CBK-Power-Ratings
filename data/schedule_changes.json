@@ -698,5 +698,15 @@
   "at": "2026-12-20T05:42:16Z",
   "change": "DATE 2027-02-16 San Francisco @ Loyola Marymount -> 2027-02-17",
   "type": "date"
+ },
+ {
+  "at": "2026-12-21T06:24:23Z",
+  "change": "ADD 2026-12-21 Omaha @ Howard (neutral)",
+  "type": "add"
+ },
+ {
+  "at": "2026-12-21T06:24:23Z",
+  "change": "ADD 2026-12-21 Kent St @ UTEP",
+  "type": "add"
  }
 ]
