@@ -33736,6 +33736,23 @@
    }
   }
  },
+ "2026-12-20_arizona-st_san-diego": {
+  "away": "san-diego",
+  "date": "2026-12-20",
+  "home": "arizona-st",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -13.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-20_army_rutgers": {
   "away": "army",
   "date": "2026-12-20",
@@ -34051,6 +34068,23 @@
     "open": -30.5,
     "spread": -29.5,
     "total": 156.5
+   }
+  }
+ },
+ "2026-12-20_kent-st_omaha": {
+  "away": "omaha",
+  "date": "2026-12-20",
+  "home": "kent-st",
+  "lines": {
+   "Bovada": {
+    "open": -10.0,
+    "spread": -10.0,
+    "total": 144.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -10.5,
+    "total": 144.5
    }
   }
  },
