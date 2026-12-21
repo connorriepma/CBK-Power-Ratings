@@ -1,23 +1,23 @@
 {
- "2026-12-20_arizona-st_san-diego": {
-  "away": "san-diego",
+ "2026-12-20_hawaii_uc-irvine": {
+  "away": "uc-irvine",
   "date": "2026-12-20",
-  "home": "arizona-st",
+  "home": "hawaii",
   "lines": {
    "Bovada": {
-    "open": -13.5,
-    "spread": -13.5,
+    "open": 1.0,
+    "spread": -2.0,
     "total": 141.0
    },
    "Draft Kings": {
-    "open": -12.5,
-    "spread": -13.5,
+    "open": 1.5,
+    "spread": -1.5,
     "total": 140.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-20T23:27:31Z",
-  "start": "2026-12-21T00:00:00.000Z"
+  "savedAt": "2026-12-21T02:37:57Z",
+  "start": "2026-12-21T03:00:00.000Z"
  },
  "2026-12-20_howard_utep": {
   "away": "howard",
@@ -58,26 +58,6 @@
   "phase": "pre",
   "savedAt": "2026-12-21T00:22:11Z",
   "start": "2026-12-21T00:30:00.000Z"
- },
- "2026-12-20_kent-st_omaha": {
-  "away": "omaha",
-  "date": "2026-12-20",
-  "home": "kent-st",
-  "lines": {
-   "Bovada": {
-    "open": -10.0,
-    "spread": -9.5,
-    "total": 144.5
-   },
-   "Draft Kings": {
-    "open": -9.5,
-    "spread": -9.5,
-    "total": 144.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-20T23:27:31Z",
-  "start": "2026-12-21T00:00:00.000Z"
  },
  "2026-12-20_loyola-chicago_nevada": {
   "away": "nevada",
