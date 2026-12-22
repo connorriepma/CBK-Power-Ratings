@@ -39,6 +39,26 @@
   "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
+ "2026-12-21_austin-peay_lipscomb": {
+  "away": "lipscomb",
+  "date": "2026-12-21",
+  "home": "austin-peay",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 160.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
+ },
  "2026-12-21_boise-st_santa-clara": {
   "away": "santa-clara",
   "date": "2026-12-21",
@@ -239,6 +259,26 @@
   "savedAt": "2026-12-21T23:16:53Z",
   "start": "2026-12-21T23:30:00.000Z"
  },
+ "2026-12-21_green-bay_south-dakota-st": {
+  "away": "green-bay",
+  "date": "2026-12-21",
+  "home": "south-dakota-st",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 146.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -5.5,
+    "total": 144.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
+ },
  "2026-12-21_high-point_loyola-md": {
   "away": "loyola-md",
   "date": "2026-12-21",
@@ -314,6 +354,26 @@
   "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
+ "2026-12-21_kansas-st_lindenwood": {
+  "away": "lindenwood",
+  "date": "2026-12-21",
+  "home": "kansas-st",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -18.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -18.5,
+    "spread": -18.5,
+    "total": 152.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
+ },
  "2026-12-21_lafayette_richmond": {
   "away": "lafayette",
   "date": "2026-12-21",
@@ -354,6 +414,26 @@
   "savedAt": "2026-12-22T00:18:16Z",
   "start": "2026-12-22T00:30:00.000Z"
  },
+ "2026-12-21_new-mexico_oregon-st": {
+  "away": "new-mexico",
+  "date": "2026-12-21",
+  "home": "oregon-st",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": 2.5,
+    "total": 166.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 165.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
+ },
  "2026-12-21_north-alabama_west-florida": {
   "away": "west-florida",
   "date": "2026-12-21",
@@ -373,6 +453,26 @@
   "phase": "pre",
   "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
+ },
+ "2026-12-21_north-carolina_the-citadel": {
+  "away": "the-citadel",
+  "date": "2026-12-21",
+  "home": "north-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -27.0,
+    "spread": -26.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -26.5,
+    "total": 151.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
  },
  "2026-12-21_northwestern-st_se-louisiana": {
   "away": "se-louisiana",
@@ -414,6 +514,26 @@
   "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
  },
+ "2026-12-21_prairie-view-a-m_texas": {
+  "away": "prairie-view-a-m",
+  "date": "2026-12-21",
+  "home": "texas",
+  "lines": {
+   "Bovada": {
+    "open": -38.5,
+    "spread": -39.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -39.5,
+    "spread": -39.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
+ },
  "2026-12-21_queens_west-georgia": {
   "away": "queens",
   "date": "2026-12-21",
@@ -448,6 +568,26 @@
   "phase": "pre",
   "savedAt": "2026-12-21T23:47:13Z",
   "start": "2026-12-22T00:00:00.000Z"
+ },
+ "2026-12-21_stephen-f-austin_texas-a-m-cc": {
+  "away": "stephen-f-austin",
+  "date": "2026-12-21",
+  "home": "texas-a-m-cc",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 1.0,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 143.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T00:33:19Z",
+  "start": "2026-12-22T01:00:00.000Z"
  },
  "2026-12-21_stetson_tarleton-st": {
   "away": "tarleton-st",
