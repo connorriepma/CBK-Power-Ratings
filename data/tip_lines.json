@@ -54,26 +54,6 @@
   "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
- "2026-12-22_clemson_colgate": {
-  "away": "colgate",
-  "date": "2026-12-22",
-  "home": "clemson",
-  "lines": {
-   "Bovada": {
-    "open": -13.5,
-    "spread": -14.5,
-    "total": 137.5
-   },
-   "Draft Kings": {
-    "open": -13.5,
-    "spread": -14.5,
-    "total": 137.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-22T20:10:53Z",
-  "start": "2026-12-22T19:00:00.000Z"
- },
  "2026-12-22_colorado_north-dakota": {
   "away": "north-dakota",
   "date": "2026-12-22",
@@ -114,26 +94,6 @@
   "savedAt": "2026-12-22T20:10:53Z",
   "start": "2026-12-22T20:00:00.000Z"
  },
- "2026-12-22_davidson_ut-martin": {
-  "away": "ut-martin",
-  "date": "2026-12-22",
-  "home": "davidson",
-  "lines": {
-   "Bovada": {
-    "open": -8.5,
-    "spread": -9.0,
-    "total": 135.0
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -8.5,
-    "total": 135.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-22T20:10:53Z",
-  "start": "2026-12-22T19:00:00.000Z"
- },
  "2026-12-22_jackson-st_louisiana-tech": {
   "away": "jackson-st",
   "date": "2026-12-22",
@@ -168,6 +128,26 @@
   "phase": "pre",
   "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
+ },
+ "2026-12-22_long-beach-st_portland": {
+  "away": "portland",
+  "date": "2026-12-22",
+  "home": "long-beach-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 145.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T21:39:37Z",
+  "start": "2026-12-22T22:00:00.000Z"
  },
  "2026-12-22_mississippi-valley-st_ohio-st": {
   "away": "mississippi-valley-st",
