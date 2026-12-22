@@ -34423,6 +34423,23 @@
    }
   }
  },
+ "2026-12-21_milwaukee_vanderbilt": {
+  "away": "milwaukee",
+  "date": "2026-12-21",
+  "home": "vanderbilt",
+  "lines": {
+   "Bovada": {
+    "open": -32.0,
+    "spread": -32.5,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -31.5,
+    "total": 153.5
+   }
+  }
+ },
  "2026-12-21_north-florida_texas-a-m": {
   "away": "north-florida",
   "date": "2026-12-21",
