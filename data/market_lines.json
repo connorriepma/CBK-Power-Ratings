@@ -35093,6 +35093,23 @@
    }
   }
  },
+ "2026-12-22_binghamton_syracuse": {
+  "away": "binghamton",
+  "date": "2026-12-22",
+  "home": "syracuse",
+  "lines": {
+   "Bovada": {
+    "open": -29.5,
+    "spread": -28.0,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -28.5,
+    "spread": -28.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-22_charleston-southern_iu-indy": {
   "away": "charleston-southern",
   "date": "2026-12-22",
@@ -35292,6 +35309,23 @@
    }
   }
  },
+ "2026-12-22_ole-miss_southern-miss": {
+  "away": "southern-miss",
+  "date": "2026-12-22",
+  "home": "ole-miss",
+  "lines": {
+   "Bovada": {
+    "open": -27.5,
+    "spread": -28.5,
+    "total": 146.0
+   },
+   "Draft Kings": {
+    "open": -28.5,
+    "spread": -28.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-22_rice_texas-southern": {
   "away": "texas-southern",
   "date": "2026-12-22",
@@ -35335,6 +35369,23 @@
     "open": 9.5,
     "spread": 9.5,
     "total": 154.5
+   }
+  }
+ },
+ "2026-12-22_uc-riverside_ucla": {
+  "away": "uc-riverside",
+  "date": "2026-12-22",
+  "home": "ucla",
+  "lines": {
+   "Bovada": {
+    "open": -29.5,
+    "spread": -28.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -29.5,
+    "spread": -28.5,
+    "total": 152.5
    }
   }
  }
