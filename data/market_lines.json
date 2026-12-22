@@ -34639,6 +34639,23 @@
    }
   }
  },
+ "2026-12-21_kansas-st_lindenwood": {
+  "away": "lindenwood",
+  "date": "2026-12-21",
+  "home": "kansas-st",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -18.5,
+    "total": 152.0
+   },
+   "Draft Kings": {
+    "open": -18.5,
+    "spread": -18.5,
+    "total": 152.5
+   }
+  }
+ },
  "2026-12-21_lafayette_richmond": {
   "away": "lafayette",
   "date": "2026-12-21",
@@ -34653,6 +34670,23 @@
     "open": -13.5,
     "spread": -13.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-21_lamar_ut-rio-grande-valley": {
+  "away": "lamar",
+  "date": "2026-12-21",
+  "home": "ut-rio-grande-valley",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 154.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 154.5
    }
   }
  },
@@ -34789,6 +34823,23 @@
     "open": -15.5,
     "spread": -14.5,
     "total": 147.5
+   }
+  }
+ },
+ "2026-12-21_prairie-view-a-m_texas": {
+  "away": "prairie-view-a-m",
+  "date": "2026-12-21",
+  "home": "texas",
+  "lines": {
+   "Bovada": {
+    "open": -38.5,
+    "spread": -39.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -39.5,
+    "spread": -39.5,
+    "total": 149.5
    }
   }
  },
