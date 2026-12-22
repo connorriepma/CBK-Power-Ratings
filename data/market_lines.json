@@ -35212,6 +35212,23 @@
    }
   }
  },
+ "2026-12-22_jackson-st_louisiana-tech": {
+  "away": "jackson-st",
+  "date": "2026-12-22",
+  "home": "louisiana-tech",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -12.0,
+    "total": 133.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -12.5,
+    "total": 132.5
+   }
+  }
+ },
  "2026-12-22_kentucky_sacred-heart": {
   "away": "sacred-heart",
   "date": "2026-12-22",
