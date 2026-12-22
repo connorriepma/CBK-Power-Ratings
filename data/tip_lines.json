@@ -39,26 +39,6 @@
   "savedAt": "2026-12-22T22:55:41Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
- "2026-12-22_binghamton_syracuse": {
-  "away": "binghamton",
-  "date": "2026-12-22",
-  "home": "syracuse",
-  "lines": {
-   "Bovada": {
-    "open": -29.5,
-    "spread": -28.0,
-    "total": 142.5
-   },
-   "Draft Kings": {
-    "open": -28.5,
-    "spread": -28.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
- },
  "2026-12-22_brown_stony-brook": {
   "away": "stony-brook",
   "date": "2026-12-22",
@@ -289,26 +269,6 @@
   "savedAt": "2026-12-22T22:55:41Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
- "2026-12-22_ole-miss_southern-miss": {
-  "away": "southern-miss",
-  "date": "2026-12-22",
-  "home": "ole-miss",
-  "lines": {
-   "Bovada": {
-    "open": -27.5,
-    "spread": -28.5,
-    "total": 146.0
-   },
-   "Draft Kings": {
-    "open": -28.5,
-    "spread": -27.5,
-    "total": 147.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
- },
  "2026-12-22_presbyterian_wake-forest": {
   "away": "presbyterian",
   "date": "2026-12-22",
@@ -337,7 +297,7 @@
    "Bovada": {
     "open": -1.5,
     "spread": -1.5,
-    "total": 145.5
+    "total": 144.5
    },
    "Draft Kings": {
     "open": -2.5,
@@ -346,28 +306,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:55:41Z",
+  "savedAt": "2026-12-22T23:11:01Z",
   "start": "2026-12-22T23:30:00.000Z"
- },
- "2026-12-22_uc-riverside_ucla": {
-  "away": "uc-riverside",
-  "date": "2026-12-22",
-  "home": "ucla",
-  "lines": {
-   "Bovada": {
-    "open": -29.5,
-    "spread": -28.5,
-    "total": 152.5
-   },
-   "Draft Kings": {
-    "open": -29.5,
-    "spread": -28.5,
-    "total": 152.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_western-carolina_wofford": {
   "away": "western-carolina",
