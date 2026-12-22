@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_bethune-cookman_florida-st": {
@@ -27,7 +27,7 @@
    "Bovada": {
     "open": -22.5,
     "spread": -21.5,
-    "total": 157.0
+    "total": 156.0
    },
    "Draft Kings": {
     "open": -22.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_binghamton_syracuse": {
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_cal-st-bakersfield_san-diego": {
@@ -131,7 +131,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_charlotte_north-carolina-a-t": {
@@ -151,7 +151,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_drexel_norfolk-st": {
@@ -162,7 +162,7 @@
    "Bovada": {
     "open": -7.5,
     "spread": -7.0,
-    "total": 141.0
+    "total": 139.5
    },
    "Draft Kings": {
     "open": -8.5,
@@ -171,7 +171,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_indiana-st_kansas": {
@@ -191,7 +191,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_liberty_maryland-eastern-shore": {
@@ -246,7 +246,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_louisiana_lsu": {
@@ -261,7 +261,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_loyola-marymount_wyoming": {
@@ -281,7 +281,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_michigan-st_oakland": {
@@ -301,7 +301,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_mississippi-valley-st_ohio-st": {
@@ -421,7 +421,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:25:24Z",
+  "savedAt": "2026-12-22T22:40:21Z",
   "start": "2026-12-22T23:00:00.000Z"
  }
 }
