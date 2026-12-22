@@ -196,7 +196,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T00:17:19Z",
+  "savedAt": "2026-12-22T00:18:16Z",
   "start": "2026-12-22T00:30:00.000Z"
  },
  "2026-12-21_florida_florida-a-m": {
@@ -351,28 +351,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T00:17:19Z",
+  "savedAt": "2026-12-22T00:18:16Z",
   "start": "2026-12-22T00:30:00.000Z"
- },
- "2026-12-21_milwaukee_vanderbilt": {
-  "away": "milwaukee",
-  "date": "2026-12-21",
-  "home": "vanderbilt",
-  "lines": {
-   "Bovada": {
-    "open": -32.0,
-    "spread": -32.5,
-    "total": 153.5
-   },
-   "Draft Kings": {
-    "open": -32.5,
-    "spread": -31.5,
-    "total": 153.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-21T22:01:18Z",
-  "start": "2026-12-21T22:00:00.000Z"
  },
  "2026-12-21_north-alabama_west-florida": {
   "away": "west-florida",
@@ -411,7 +391,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T00:17:19Z",
+  "savedAt": "2026-12-22T00:18:16Z",
   "start": "2026-12-22T00:30:00.000Z"
  },
  "2026-12-21_pepperdine_quinnipiac": {
