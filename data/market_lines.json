@@ -34326,6 +34326,23 @@
    }
   }
  },
+ "2026-12-21_cal-baptist_purdue": {
+  "away": "cal-baptist",
+  "date": "2026-12-21",
+  "home": "purdue",
+  "lines": {
+   "Bovada": {
+    "open": -23.5,
+    "spread": -23.0,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -22.5,
+    "total": 137.5
+   }
+  }
+ },
  "2026-12-21_detroit-mercy_michigan": {
   "away": "detroit-mercy",
   "date": "2026-12-21",
@@ -34374,6 +34391,23 @@
     "open": -2.5,
     "spread": -2.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-21_iowa-st_northern-arizona": {
+  "away": "northern-arizona",
+  "date": "2026-12-21",
+  "home": "iowa-st",
+  "lines": {
+   "Bovada": {
+    "open": -28.5,
+    "spread": -27.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -28.5,
+    "spread": -27.5,
+    "total": 137.5
    }
   }
  },
