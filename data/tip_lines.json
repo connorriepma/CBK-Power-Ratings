@@ -7,7 +7,7 @@
    "Bovada": {
     "open": -29.5,
     "spread": -28.0,
-    "total": 142.0
+    "total": 142.5
    },
    "Draft Kings": {
     "open": -28.5,
@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_brown_stony-brook": {
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_cal-st-bakersfield_san-diego": {
@@ -51,7 +51,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_clemson_colgate": {
@@ -166,7 +166,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_mississippi-valley-st_ohio-st": {
@@ -186,7 +186,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_north-carolina-central_south-carolina": {
@@ -206,7 +206,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_ole-miss_southern-miss": {
@@ -216,8 +216,8 @@
   "lines": {
    "Bovada": {
     "open": -27.5,
-    "spread": -28.0,
-    "total": 147.0
+    "spread": -28.5,
+    "total": 146.0
    },
    "Draft Kings": {
     "open": -28.5,
@@ -226,7 +226,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_presbyterian_wake-forest": {
@@ -237,7 +237,7 @@
    "Bovada": {
     "open": -18.5,
     "spread": -18.0,
-    "total": 145.0
+    "total": 145.5
    },
    "Draft Kings": {
     "open": -17.5,
@@ -246,7 +246,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_rice_texas-southern": {
@@ -286,7 +286,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T20:44:29Z",
+  "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  }
 }
