@@ -34275,6 +34275,23 @@
    }
   }
  },
+ "2026-12-21_abilene-christian_florida-gulf-coast": {
+  "away": "abilene-christian",
+  "date": "2026-12-21",
+  "home": "florida-gulf-coast",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-21_air-force_eastern-kentucky": {
   "away": "eastern-kentucky",
   "date": "2026-12-21",
@@ -34289,6 +34306,23 @@
     "open": -5.5,
     "spread": -6.5,
     "total": 171.5
+   }
+  }
+ },
+ "2026-12-21_alabama_iowa": {
+  "away": "alabama",
+  "date": "2026-12-21",
+  "home": "iowa",
+  "lines": {
+   "Bovada": {
+    "open": 2.0,
+    "spread": 2.5,
+    "total": 154.0
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 2.5,
+    "total": 154.5
    }
   }
  },
@@ -34323,6 +34357,23 @@
     "open": -4.5,
     "spread": -4.5,
     "total": 168.5
+   }
+  }
+ },
+ "2026-12-21_bradley_northern-iowa": {
+  "away": "bradley",
+  "date": "2026-12-21",
+  "home": "northern-iowa",
+  "lines": {
+   "Bovada": {
+    "open": -5.0,
+    "spread": -3.5,
+    "total": 139.0
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -3.5,
+    "total": 138.5
    }
   }
  },
@@ -34377,6 +34428,23 @@
    }
   }
  },
+ "2026-12-21_cornell_monmouth": {
+  "away": "cornell",
+  "date": "2026-12-21",
+  "home": "monmouth",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": 1.0,
+    "total": 156.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 156.5
+   }
+  }
+ },
  "2026-12-21_detroit-mercy_michigan": {
   "away": "detroit-mercy",
   "date": "2026-12-21",
@@ -34391,6 +34459,23 @@
     "open": -37.5,
     "spread": -35.5,
     "total": 162.5
+   }
+  }
+ },
+ "2026-12-21_duke_texas-tech": {
+  "away": "texas-tech",
+  "date": "2026-12-21",
+  "home": "duke",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 139.5
    }
   }
  },
@@ -34445,6 +34530,18 @@
    }
   }
  },
+ "2026-12-21_howard_omaha": {
+  "away": "omaha",
+  "date": "2026-12-21",
+  "home": "howard",
+  "lines": {
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-21_illinois-chicago_missouri-st": {
   "away": "illinois-chicago",
   "date": "2026-12-21",
@@ -34493,6 +34590,23 @@
     "open": -28.5,
     "spread": -27.5,
     "total": 137.5
+   }
+  }
+ },
+ "2026-12-21_jacksonville-st_wichita-st": {
+  "away": "jacksonville-st",
+  "date": "2026-12-21",
+  "home": "wichita-st",
+  "lines": {
+   "Bovada": {
+    "open": -17.0,
+    "spread": -15.0,
+    "total": 144.5
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -14.5,
+    "total": 144.5
    }
   }
  },
@@ -34593,6 +34707,23 @@
    }
   }
  },
+ "2026-12-21_north-alabama_west-florida": {
+  "away": "west-florida",
+  "date": "2026-12-21",
+  "home": "north-alabama",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -3.0,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -3.5,
+    "total": 144.5
+   }
+  }
+ },
  "2026-12-21_north-florida_texas-a-m": {
   "away": "north-florida",
   "date": "2026-12-21",
@@ -34610,6 +34741,35 @@
    }
   }
  },
+ "2026-12-21_pepperdine_quinnipiac": {
+  "away": "quinnipiac",
+  "date": "2026-12-21",
+  "home": "pepperdine",
+  "lines": {
+   "Bovada": {
+    "open": -15.0,
+    "spread": -14.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -14.5,
+    "total": 147.5
+   }
+  }
+ },
+ "2026-12-21_queens_west-georgia": {
+  "away": "queens",
+  "date": "2026-12-21",
+  "home": "west-georgia",
+  "lines": {
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 6.5,
+    "total": 163.5
+   }
+  }
+ },
  "2026-12-21_san-francisco_tulsa": {
   "away": "san-francisco",
   "date": "2026-12-21",
@@ -34624,6 +34784,23 @@
     "open": -3.5,
     "spread": -3.5,
     "total": 138.5
+   }
+  }
+ },
+ "2026-12-21_south-carolina-st_west-virginia": {
+  "away": "south-carolina-st",
+  "date": "2026-12-21",
+  "home": "west-virginia",
+  "lines": {
+   "Bovada": {
+    "open": -36.5,
+    "spread": -34.5,
+    "total": 136.5
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -34.5,
+    "total": 136.5
    }
   }
  },
