@@ -34724,6 +34724,23 @@
    }
   }
  },
+ "2026-12-21_kent-st_utep": {
+  "away": "kent-st",
+  "date": "2026-12-21",
+  "home": "utep",
+  "lines": {
+   "Bovada": {
+    "open": -4.0,
+    "spread": -3.5,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-21_lafayette_richmond": {
   "away": "lafayette",
   "date": "2026-12-21",
