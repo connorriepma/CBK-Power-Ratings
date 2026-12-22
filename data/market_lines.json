@@ -34479,6 +34479,23 @@
    }
   }
  },
+ "2026-12-21_east-texas-a-m_mcneese": {
+  "away": "mcneese",
+  "date": "2026-12-21",
+  "home": "east-texas-a-m",
+  "lines": {
+   "Bovada": {
+    "open": 10.5,
+    "spread": 11.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": 10.5,
+    "spread": 11.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-21_florida_florida-a-m": {
   "away": "florida-a-m",
   "date": "2026-12-21",
