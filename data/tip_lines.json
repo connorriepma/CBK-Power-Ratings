@@ -6,17 +6,17 @@
   "lines": {
    "Bovada": {
     "open": -4.5,
-    "spread": -5.0,
-    "total": 150.5
+    "spread": -6.0,
+    "total": 149.5
    },
    "Draft Kings": {
     "open": -3.5,
     "spread": -5.5,
-    "total": 150.5
+    "total": 149.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_bethune-cookman_florida-st": {
@@ -27,7 +27,7 @@
    "Bovada": {
     "open": -22.5,
     "spread": -21.5,
-    "total": 156.0
+    "total": 155.5
    },
    "Draft Kings": {
     "open": -22.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_binghamton_syracuse": {
@@ -86,7 +86,7 @@
   "lines": {
    "Bovada": {
     "open": -7.5,
-    "spread": -6.0,
+    "spread": -7.0,
     "total": 144.0
    },
    "Draft Kings": {
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_cal-st-bakersfield_san-diego": {
@@ -127,11 +127,11 @@
    "Draft Kings": {
     "open": -15.5,
     "spread": -16.5,
-    "total": 151.5
+    "total": 152.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_charlotte_north-carolina-a-t": {
@@ -146,12 +146,12 @@
    },
    "Draft Kings": {
     "open": -16.5,
-    "spread": -14.5,
+    "spread": -15.5,
     "total": 143.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_drexel_norfolk-st": {
@@ -166,12 +166,12 @@
    },
    "Draft Kings": {
     "open": -8.5,
-    "spread": -7.5,
-    "total": 139.5
+    "spread": -6.5,
+    "total": 140.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_indiana-st_kansas": {
@@ -182,7 +182,7 @@
    "Bovada": {
     "open": -30.5,
     "spread": -32.5,
-    "total": 153.5
+    "total": 154.0
    },
    "Draft Kings": {
     "open": -30.5,
@@ -191,23 +191,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
- },
- "2026-12-22_liberty_maryland-eastern-shore": {
-  "away": "maryland-eastern-shore",
-  "date": "2026-12-22",
-  "home": "liberty",
-  "lines": {
-   "Draft Kings": {
-    "open": -25.5,
-    "spread": -25.5,
-    "total": 130.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_long-beach-st_portland": {
   "away": "portland",
@@ -236,17 +221,17 @@
   "lines": {
    "Bovada": {
     "open": -28.5,
-    "spread": -27.5,
-    "total": 144.5
+    "spread": -29.5,
+    "total": 145.5
    },
    "Draft Kings": {
     "open": -27.5,
-    "spread": -27.5,
+    "spread": -29.5,
     "total": 144.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_louisiana_lsu": {
@@ -261,7 +246,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_loyola-marymount_wyoming": {
@@ -281,7 +266,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
  "2026-12-22_michigan-st_oakland": {
@@ -291,58 +276,18 @@
   "lines": {
    "Bovada": {
     "open": -27.5,
-    "spread": -27.5,
-    "total": 144.5
+    "spread": -28.5,
+    "total": 145.0
    },
    "Draft Kings": {
     "open": -27.5,
-    "spread": -27.5,
-    "total": 144.5
+    "spread": -28.5,
+    "total": 145.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
- },
- "2026-12-22_mississippi-valley-st_ohio-st": {
-  "away": "mississippi-valley-st",
-  "date": "2026-12-22",
-  "home": "ohio-st",
-  "lines": {
-   "Bovada": {
-    "open": -35.5,
-    "spread": -32.5,
-    "total": 152.0
-   },
-   "Draft Kings": {
-    "open": -35.5,
-    "spread": -32.5,
-    "total": 152.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
- },
- "2026-12-22_north-carolina-central_south-carolina": {
-  "away": "north-carolina-central",
-  "date": "2026-12-22",
-  "home": "south-carolina",
-  "lines": {
-   "Bovada": {
-    "open": -27.5,
-    "spread": -27.5,
-    "total": 138.0
-   },
-   "Draft Kings": {
-    "open": -26.5,
-    "spread": -27.5,
-    "total": 137.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_ole-miss_southern-miss": {
   "away": "southern-miss",
@@ -384,6 +329,26 @@
   "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
+ "2026-12-22_providence_villanova": {
+  "away": "providence",
+  "date": "2026-12-22",
+  "home": "villanova",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -1.5,
+    "total": 144.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-22T22:55:29Z",
+  "start": "2026-12-22T23:30:00.000Z"
+ },
  "2026-12-22_uc-riverside_ucla": {
   "away": "uc-riverside",
   "date": "2026-12-22",
@@ -411,17 +376,17 @@
   "lines": {
    "Bovada": {
     "open": 1.5,
-    "spread": 1.5,
-    "total": 151.5
+    "spread": 1.0,
+    "total": 152.5
    },
    "Draft Kings": {
     "open": -1.5,
     "spread": 1.5,
-    "total": 151.5
+    "total": 152.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T22:40:21Z",
+  "savedAt": "2026-12-22T22:55:29Z",
   "start": "2026-12-22T23:00:00.000Z"
  }
 }
