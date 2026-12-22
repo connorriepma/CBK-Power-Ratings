@@ -54,46 +54,6 @@
   "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
  },
- "2026-12-22_colorado_north-dakota": {
-  "away": "north-dakota",
-  "date": "2026-12-22",
-  "home": "colorado",
-  "lines": {
-   "Bovada": {
-    "open": -19.5,
-    "spread": -20.0,
-    "total": 152.0
-   },
-   "Draft Kings": {
-    "open": -19.5,
-    "spread": -20.5,
-    "total": 151.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-22T20:10:53Z",
-  "start": "2026-12-22T20:00:00.000Z"
- },
- "2026-12-22_coppin-st_james-madison": {
-  "away": "coppin-st",
-  "date": "2026-12-22",
-  "home": "james-madison",
-  "lines": {
-   "Bovada": {
-    "open": -18.5,
-    "spread": -19.5,
-    "total": 138.0
-   },
-   "Draft Kings": {
-    "open": -18.5,
-    "spread": -19.5,
-    "total": 137.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-22T20:10:53Z",
-  "start": "2026-12-22T20:00:00.000Z"
- },
  "2026-12-22_jackson-st_louisiana-tech": {
   "away": "jackson-st",
   "date": "2026-12-22",
@@ -146,7 +106,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T21:54:26Z",
+  "savedAt": "2026-12-22T21:54:53Z",
   "start": "2026-12-22T22:00:00.000Z"
  },
  "2026-12-22_mississippi-valley-st_ohio-st": {
@@ -228,26 +188,6 @@
   "phase": "pre",
   "savedAt": "2026-12-22T20:53:47Z",
   "start": "2026-12-22T21:00:00.000Z"
- },
- "2026-12-22_rice_texas-southern": {
-  "away": "texas-southern",
-  "date": "2026-12-22",
-  "home": "rice",
-  "lines": {
-   "Bovada": {
-    "open": -15.5,
-    "spread": -12.5,
-    "total": 154.0
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 153.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-22T20:10:53Z",
-  "start": "2026-12-22T19:00:00.000Z"
  },
  "2026-12-22_uc-riverside_ucla": {
   "away": "uc-riverside",
