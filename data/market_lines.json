@@ -34343,6 +34343,23 @@
    }
   }
  },
+ "2026-12-21_arizona_northern-illinois": {
+  "away": "northern-illinois",
+  "date": "2026-12-21",
+  "home": "arizona",
+  "lines": {
+   "Bovada": {
+    "open": -26.5,
+    "spread": -25.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -28.5,
+    "spread": -25.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-21_austin-peay_lipscomb": {
   "away": "lipscomb",
   "date": "2026-12-21",
@@ -34357,6 +34374,23 @@
     "open": -5.5,
     "spread": -4.5,
     "total": 160.5
+   }
+  }
+ },
+ "2026-12-21_belmont_illinois-st": {
+  "away": "belmont",
+  "date": "2026-12-21",
+  "home": "illinois-st",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -7.5,
+    "total": 140.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 140.5
    }
   }
  },
