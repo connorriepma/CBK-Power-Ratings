@@ -34343,6 +34343,23 @@
    }
   }
  },
+ "2026-12-21_austin-peay_lipscomb": {
+  "away": "lipscomb",
+  "date": "2026-12-21",
+  "home": "austin-peay",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 162.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 160.5
+   }
+  }
+ },
  "2026-12-21_boise-st_santa-clara": {
   "away": "santa-clara",
   "date": "2026-12-21",
@@ -34527,6 +34544,23 @@
     "open": -8.5,
     "spread": -9.5,
     "total": 156.5
+   }
+  }
+ },
+ "2026-12-21_green-bay_south-dakota-st": {
+  "away": "green-bay",
+  "date": "2026-12-21",
+  "home": "south-dakota-st",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -5.5,
+    "total": 144.5
    }
   }
  },
@@ -34758,6 +34792,23 @@
    }
   }
  },
+ "2026-12-21_new-mexico_oregon-st": {
+  "away": "new-mexico",
+  "date": "2026-12-21",
+  "home": "oregon-st",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": 2.5,
+    "total": 165.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 165.5
+   }
+  }
+ },
  "2026-12-21_north-alabama_west-florida": {
   "away": "west-florida",
   "date": "2026-12-21",
@@ -34772,6 +34823,23 @@
     "open": -4.5,
     "spread": -3.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-21_north-carolina_the-citadel": {
+  "away": "the-citadel",
+  "date": "2026-12-21",
+  "home": "north-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -27.0,
+    "spread": -25.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -26.5,
+    "total": 151.5
    }
   }
  },
