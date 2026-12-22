@@ -34309,6 +34309,23 @@
    }
   }
  },
+ "2026-12-21_boise-st_santa-clara": {
+  "away": "santa-clara",
+  "date": "2026-12-21",
+  "home": "boise-st",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 168.0
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 168.5
+   }
+  }
+ },
  "2026-12-21_detroit-mercy_michigan": {
   "away": "detroit-mercy",
   "date": "2026-12-21",
