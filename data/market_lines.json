@@ -34326,6 +34326,23 @@
    }
   }
  },
+ "2026-12-21_bucknell_hofstra": {
+  "away": "bucknell",
+  "date": "2026-12-21",
+  "home": "hofstra",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 129.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 128.5
+   }
+  }
+ },
  "2026-12-21_cal-baptist_purdue": {
   "away": "cal-baptist",
   "date": "2026-12-21",
@@ -34340,6 +34357,23 @@
     "open": -23.5,
     "spread": -22.5,
     "total": 137.5
+   }
+  }
+ },
+ "2026-12-21_cleveland-st_pittsburgh": {
+  "away": "cleveland-st",
+  "date": "2026-12-21",
+  "home": "pittsburgh",
+  "lines": {
+   "Bovada": {
+    "open": -25.5,
+    "spread": -25.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -25.5,
+    "spread": -25.5,
+    "total": 149.5
    }
   }
  },
@@ -34360,6 +34394,23 @@
    }
   }
  },
+ "2026-12-21_florida_florida-a-m": {
+  "away": "florida-a-m",
+  "date": "2026-12-21",
+  "home": "florida",
+  "lines": {
+   "Bovada": {
+    "open": -48.5,
+    "spread": -47.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -47.5,
+    "spread": -48.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-21_george-washington_utah-st": {
   "away": "george-washington",
   "date": "2026-12-21",
@@ -34374,6 +34425,23 @@
     "open": -8.5,
     "spread": -9.5,
     "total": 156.5
+   }
+  }
+ },
+ "2026-12-21_high-point_loyola-md": {
+  "away": "loyola-md",
+  "date": "2026-12-21",
+  "home": "high-point",
+  "lines": {
+   "Bovada": {
+    "open": -31.5,
+    "spread": -29.5,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -31.5,
+    "spread": -29.5,
+    "total": 148.5
    }
   }
  },
@@ -34437,6 +34505,23 @@
     "open": -2.5,
     "spread": -3.5,
     "total": 141.5
+   }
+  }
+ },
+ "2026-12-21_lafayette_richmond": {
+  "away": "lafayette",
+  "date": "2026-12-21",
+  "home": "richmond",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -13.0,
+    "total": 147.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 146.5
    }
   }
  },
@@ -34539,6 +34624,23 @@
     "open": -3.5,
     "spread": -3.5,
     "total": 138.5
+   }
+  }
+ },
+ "2026-12-21_stetson_tarleton-st": {
+  "away": "tarleton-st",
+  "date": "2026-12-21",
+  "home": "stetson",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": -1.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 149.5
    }
   }
  },
