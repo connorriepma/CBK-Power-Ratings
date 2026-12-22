@@ -35246,6 +35246,52 @@
    }
   }
  },
+ "2026-12-22_liberty_maryland-eastern-shore": {
+  "away": "maryland-eastern-shore",
+  "date": "2026-12-22",
+  "home": "liberty",
+  "lines": {
+   "Draft Kings": {
+    "open": -25.5,
+    "spread": -25.5,
+    "total": 130.5
+   }
+  }
+ },
+ "2026-12-22_mississippi-valley-st_ohio-st": {
+  "away": "mississippi-valley-st",
+  "date": "2026-12-22",
+  "home": "ohio-st",
+  "lines": {
+   "Bovada": {
+    "open": -35.5,
+    "spread": -32.5,
+    "total": 152.0
+   },
+   "Draft Kings": {
+    "open": -35.5,
+    "spread": -32.5,
+    "total": 152.5
+   }
+  }
+ },
+ "2026-12-22_north-carolina-central_south-carolina": {
+  "away": "north-carolina-central",
+  "date": "2026-12-22",
+  "home": "south-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -27.5,
+    "spread": -27.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -26.5,
+    "spread": -27.5,
+    "total": 137.5
+   }
+  }
+ },
  "2026-12-22_rice_texas-southern": {
   "away": "texas-southern",
   "date": "2026-12-22",
