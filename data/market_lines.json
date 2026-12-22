@@ -34758,6 +34758,23 @@
    }
   }
  },
+ "2026-12-21_northwestern-st_se-louisiana": {
+  "away": "se-louisiana",
+  "date": "2026-12-21",
+  "home": "northwestern-st",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -4.0,
+    "total": 133.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 133.5
+   }
+  }
+ },
  "2026-12-21_pepperdine_quinnipiac": {
   "away": "quinnipiac",
   "date": "2026-12-21",
