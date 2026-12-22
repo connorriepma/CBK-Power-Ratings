@@ -35144,6 +35144,40 @@
    }
   }
  },
+ "2026-12-22_colorado_north-dakota": {
+  "away": "north-dakota",
+  "date": "2026-12-22",
+  "home": "colorado",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -20.0,
+    "total": 152.0
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -20.5,
+    "total": 151.5
+   }
+  }
+ },
+ "2026-12-22_coppin-st_james-madison": {
+  "away": "coppin-st",
+  "date": "2026-12-22",
+  "home": "james-madison",
+  "lines": {
+   "Bovada": {
+    "open": -18.5,
+    "spread": -19.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -18.5,
+    "spread": -19.5,
+    "total": 137.5
+   }
+  }
+ },
  "2026-12-22_davidson_ut-martin": {
   "away": "ut-martin",
   "date": "2026-12-22",
@@ -35192,6 +35226,23 @@
     "open": -29.5,
     "spread": -30.5,
     "total": 164.5
+   }
+  }
+ },
+ "2026-12-22_rice_texas-southern": {
+  "away": "texas-southern",
+  "date": "2026-12-22",
+  "home": "rice",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -12.5,
+    "total": 154.0
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 153.5
    }
   }
  },
