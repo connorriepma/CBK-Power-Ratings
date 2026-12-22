@@ -34507,5 +34507,22 @@
     "total": 148.5
    }
   }
+ },
+ "2026-12-21_virginia-tech_vmi": {
+  "away": "vmi",
+  "date": "2026-12-21",
+  "home": "virginia-tech",
+  "lines": {
+   "Bovada": {
+    "open": -26.0,
+    "spread": -27.5,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -26.5,
+    "total": 148.5
+   }
+  }
  }
 }
