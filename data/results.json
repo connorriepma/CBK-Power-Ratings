@@ -2612,6 +2612,7 @@
 {"date":"2026-12-21","home":"umass","away":"non-d1-opponent","neutral":false,"homeScore":105,"awayScore":51,"line":null,"ts":"2026-12-21T22:00:48.000Z"},
 {"date":"2026-12-21","home":"unc-greensboro","away":"non-d1-opponent","neutral":false,"homeScore":97,"awayScore":61,"line":null,"ts":"2026-12-21T22:00:48.000Z"},
 {"date":"2026-12-21","home":"ut-arlington","away":"non-d1-opponent","neutral":false,"homeScore":91,"awayScore":63,"line":null,"ts":"2026-12-21T22:00:48.000Z"},
+{"date":"2026-12-21","home":"vanderbilt","away":"milwaukee","neutral":false,"homeScore":93,"awayScore":62,"line":-31.5,"buy":4.0,"ts":"2026-12-22T00:17:46.000Z"},
 {"date":"2026-12-21","home":"western-illinois","away":"non-d1-opponent","neutral":false,"homeScore":112,"awayScore":71,"line":null,"ts":"2026-12-22T00:02:05.000Z"},
 {"date":"2026-12-21","home":"winthrop","away":"non-d1-opponent","neutral":false,"homeScore":105,"awayScore":58,"line":null,"ts":"2026-12-21T22:00:48.000Z"}
 ]
