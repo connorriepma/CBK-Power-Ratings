@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_bethune-cookman_florida-st": {
@@ -76,28 +76,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
- },
- "2026-12-22_brown_stony-brook": {
-  "away": "stony-brook",
-  "date": "2026-12-22",
-  "home": "brown",
-  "lines": {
-   "Bovada": {
-    "open": 5.5,
-    "spread": 5.5,
-    "total": 136.5
-   },
-   "Draft Kings": {
-    "open": 5.5,
-    "spread": 5.5,
-    "total": 136.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_bryant_george-mason": {
   "away": "bryant",
@@ -116,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_buffalo_rhode-island": {
@@ -138,21 +118,6 @@
   "phase": "pre",
   "savedAt": "2026-12-22T22:55:41Z",
   "start": "2026-12-22T23:00:00.000Z"
- },
- "2026-12-22_cal-st-bakersfield_san-diego": {
-  "away": "cal-st-bakersfield",
-  "date": "2026-12-22",
-  "home": "san-diego",
-  "lines": {
-   "Draft Kings": {
-    "open": -9.5,
-    "spread": -9.5,
-    "total": 146.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_california_northeastern": {
   "away": "northeastern",
@@ -186,7 +151,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_charlotte_north-carolina-a-t": {
@@ -226,7 +191,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_cincinnati_marist": {
@@ -246,7 +211,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_drake_southern-illinois": {
@@ -266,7 +231,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_drexel_norfolk-st": {
@@ -306,7 +271,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_elon_radford": {
@@ -326,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_fairleigh-dickinson_indiana": {
@@ -346,7 +311,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_fresno-st_uc-santa-barbara": {
@@ -366,7 +331,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_georgia-tech_longwood": {
@@ -386,7 +351,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_indiana-st_kansas": {
@@ -501,7 +466,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_michigan-st_oakland": {
@@ -541,7 +506,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_penn-st_saint-joseph-s": {
@@ -561,28 +526,8 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
- },
- "2026-12-22_presbyterian_wake-forest": {
-  "away": "presbyterian",
-  "date": "2026-12-22",
-  "home": "wake-forest",
-  "lines": {
-   "Bovada": {
-    "open": -18.5,
-    "spread": -18.0,
-    "total": 145.5
-   },
-   "Draft Kings": {
-    "open": -17.5,
-    "spread": -18.5,
-    "total": 145.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T20:53:47Z",
-  "start": "2026-12-22T21:00:00.000Z"
  },
  "2026-12-22_princeton_temple": {
   "away": "temple",
@@ -601,7 +546,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
  "2026-12-22_providence_villanova": {
@@ -611,7 +556,7 @@
   "lines": {
    "Bovada": {
     "open": -1.5,
-    "spread": -1.5,
+    "spread": -1.0,
     "total": 144.5
    },
    "Draft Kings": {
@@ -621,7 +566,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-22T23:25:48Z",
+  "savedAt": "2026-12-22T23:26:07Z",
   "start": "2026-12-22T23:30:00.000Z"
  },
  "2026-12-22_western-carolina_wofford": {
