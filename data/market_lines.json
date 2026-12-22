@@ -35110,6 +35110,23 @@
    }
   }
  },
+ "2026-12-22_clemson_colgate": {
+  "away": "colgate",
+  "date": "2026-12-22",
+  "home": "clemson",
+  "lines": {
+   "Bovada": {
+    "open": -13.5,
+    "spread": -14.5,
+    "total": 137.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -14.5,
+    "total": 137.5
+   }
+  }
+ },
  "2026-12-22_coastal-carolina_william-mary": {
   "away": "coastal-carolina",
   "date": "2026-12-22",
@@ -35124,6 +35141,23 @@
     "open": -7.5,
     "spread": -7.5,
     "total": 160.5
+   }
+  }
+ },
+ "2026-12-22_davidson_ut-martin": {
+  "away": "ut-martin",
+  "date": "2026-12-22",
+  "home": "davidson",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -9.0,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -8.5,
+    "total": 135.5
    }
   }
  },
