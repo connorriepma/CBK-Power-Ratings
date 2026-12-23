@@ -36306,6 +36306,23 @@
    }
   }
  },
+ "2026-12-23_boise-st_new-mexico": {
+  "away": "new-mexico",
+  "date": "2026-12-23",
+  "home": "boise-st",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 162.5
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 3.5,
+    "total": 162.5
+   }
+  }
+ },
  "2026-12-23_georgetown_uconn": {
   "away": "georgetown",
   "date": "2026-12-23",
