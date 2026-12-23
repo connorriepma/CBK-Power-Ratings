@@ -19,6 +19,26 @@
   "savedAt": "2026-12-23T22:47:47Z",
   "start": "2026-12-23T23:00:00.000Z"
  },
+ "2026-12-23_dayton_se-louisiana": {
+  "away": "se-louisiana",
+  "date": "2026-12-23",
+  "home": "dayton",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -16.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -16.5,
+    "total": 142.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-23T23:33:11Z",
+  "start": "2026-12-24T00:00:00.000Z"
+ },
  "2026-12-23_oregon-st_santa-clara": {
   "away": "santa-clara",
   "date": "2026-12-23",
