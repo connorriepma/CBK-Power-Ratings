@@ -2742,5 +2742,6 @@
 {"date":"2026-12-22","home":"wisconsin","away":"purdue-fort-wayne","neutral":false,"homeScore":71,"awayScore":40,"line":-23.0,"buy":3.52,"ts":"2026-12-23T03:12:40.000Z"},
 {"date":"2026-12-22","home":"wofford","away":"western-carolina","neutral":false,"homeScore":72,"awayScore":84,"line":-1.0,"ts":"2026-12-23T01:11:59.000Z"},
 {"date":"2026-12-22","home":"xavier","away":"creighton","neutral":false,"homeScore":71,"awayScore":65,"line":0.5,"ts":"2026-12-23T04:13:01.000Z"},
+{"date":"2026-12-23","home":"robert-morris","away":"ohio","neutral":false,"homeScore":74,"awayScore":92,"line":5.0,"ts":"2026-12-23T21:15:49.000Z"},
 {"date":"2026-12-23","home":"wagner","away":"njit","neutral":false,"homeScore":71,"awayScore":69,"line":-4.0,"ts":"2026-12-23T20:45:42.000Z"}
 ]
