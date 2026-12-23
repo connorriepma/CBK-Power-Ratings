@@ -27,7 +27,7 @@
    "Bovada": {
     "open": 8.5,
     "spread": 7.5,
-    "total": 145.0
+    "total": 145.5
    },
    "Draft Kings": {
     "open": 7.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T22:32:21Z",
+  "savedAt": "2026-12-23T22:47:24Z",
   "start": "2026-12-23T23:00:00.000Z"
  },
  "2026-12-23_oregon-st_santa-clara": {
@@ -46,17 +46,17 @@
   "lines": {
    "Bovada": {
     "open": -2.5,
-    "spread": -2.5,
+    "spread": -3.5,
     "total": 167.5
    },
    "Draft Kings": {
     "open": -1.5,
-    "spread": -2.5,
-    "total": 167.5
+    "spread": -3.5,
+    "total": 168.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T22:32:21Z",
+  "savedAt": "2026-12-23T22:47:24Z",
   "start": "2026-12-23T23:00:00.000Z"
  }
 }
