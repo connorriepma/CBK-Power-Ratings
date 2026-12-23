@@ -35263,6 +35263,23 @@
    }
   }
  },
+ "2026-12-22_cal-poly_unlv": {
+  "away": "cal-poly",
+  "date": "2026-12-22",
+  "home": "unlv",
+  "lines": {
+   "Bovada": {
+    "open": -11.0,
+    "spread": -11.0,
+    "total": 168.0
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 166.5
+   }
+  }
+ },
  "2026-12-22_cal-st-bakersfield_san-diego": {
   "away": "cal-st-bakersfield",
   "date": "2026-12-22",
@@ -35272,6 +35289,23 @@
     "open": -9.5,
     "spread": -9.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-22_cal-st-northridge_north-dakota-st": {
+  "away": "north-dakota-st",
+  "date": "2026-12-22",
+  "home": "cal-st-northridge",
+  "lines": {
+   "Bovada": {
+    "open": -6.0,
+    "spread": -6.0,
+    "total": 166.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -5.5,
+    "total": 165.5
    }
   }
  },
@@ -35981,6 +36015,23 @@
    }
   }
  },
+ "2026-12-22_pacific_sacramento-st": {
+  "away": "pacific",
+  "date": "2026-12-22",
+  "home": "sacramento-st",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 1.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-22_penn-st_saint-joseph-s": {
   "away": "saint-joseph-s",
   "date": "2026-12-22",
@@ -36092,6 +36143,23 @@
     "open": -8.5,
     "spread": -7.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-22_seattle_uc-davis": {
+  "away": "uc-davis",
+  "date": "2026-12-22",
+  "home": "seattle",
+  "lines": {
+   "Bovada": {
+    "open": -15.0,
+    "spread": -16.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 141.5
    }
   }
  },
