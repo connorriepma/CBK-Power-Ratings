@@ -35605,6 +35605,23 @@
    }
   }
  },
+ "2026-12-22_houston-christian_tcu": {
+  "away": "houston-christian",
+  "date": "2026-12-22",
+  "home": "tcu",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 146.0
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 146.5
+   }
+  }
+ },
  "2026-12-22_indiana-st_kansas": {
   "away": "indiana-st",
   "date": "2026-12-22",
@@ -35665,6 +35682,23 @@
     "open": -25.5,
     "spread": -25.5,
     "total": 130.5
+   }
+  }
+ },
+ "2026-12-22_little-rock_memphis": {
+  "away": "little-rock",
+  "date": "2026-12-22",
+  "home": "memphis",
+  "lines": {
+   "Bovada": {
+    "open": -16.5,
+    "spread": -16.0,
+    "total": 163.5
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -16.5,
+    "total": 163.5
    }
   }
  },
@@ -35918,6 +35952,18 @@
    }
   }
  },
+ "2026-12-22_purdue-fort-wayne_wisconsin": {
+  "away": "purdue-fort-wayne",
+  "date": "2026-12-22",
+  "home": "wisconsin",
+  "lines": {
+   "Draft Kings": {
+    "open": -26.5,
+    "spread": -25.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-22_rice_texas-southern": {
   "away": "texas-southern",
   "date": "2026-12-22",
@@ -35949,6 +35995,18 @@
     "open": -8.5,
     "spread": -7.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-22_st-thomas_stanford": {
+  "away": "st-thomas",
+  "date": "2026-12-22",
+  "home": "stanford",
+  "lines": {
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -9.5,
+    "total": 142.5
    }
   }
  },
