@@ -35884,6 +35884,23 @@
    }
   }
  },
+ "2026-12-22_oklahoma_smu": {
+  "away": "oklahoma",
+  "date": "2026-12-22",
+  "home": "smu",
+  "lines": {
+   "Bovada": {
+    "open": -3.0,
+    "spread": -3.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-22_ole-miss_southern-miss": {
   "away": "southern-miss",
   "date": "2026-12-22",
