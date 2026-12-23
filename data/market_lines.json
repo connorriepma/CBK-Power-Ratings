@@ -36305,5 +36305,22 @@
     "total": 152.5
    }
   }
+ },
+ "2026-12-23_njit_wagner": {
+  "away": "njit",
+  "date": "2026-12-23",
+  "home": "wagner",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -5.0,
+    "total": 130.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -4.5,
+    "total": 130.5
+   }
+  }
  }
 }
