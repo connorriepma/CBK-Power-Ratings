@@ -1,24 +1,4 @@
 {
- "2026-12-23_boise-st_new-mexico": {
-  "away": "new-mexico",
-  "date": "2026-12-23",
-  "home": "boise-st",
-  "lines": {
-   "Bovada": {
-    "open": 3.5,
-    "spread": 3.5,
-    "total": 162.5
-   },
-   "Draft Kings": {
-    "open": 2.5,
-    "spread": 3.5,
-    "total": 162.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-23T20:30:04Z",
-  "start": "2026-12-23T20:30:00.000Z"
- },
  "2026-12-23_butler_marquette": {
   "away": "marquette",
   "date": "2026-12-23",
@@ -36,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T22:47:24Z",
+  "savedAt": "2026-12-23T22:47:47Z",
   "start": "2026-12-23T23:00:00.000Z"
  },
  "2026-12-23_oregon-st_santa-clara": {
@@ -56,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T22:47:24Z",
+  "savedAt": "2026-12-23T22:47:47Z",
   "start": "2026-12-23T23:00:00.000Z"
  }
 }
