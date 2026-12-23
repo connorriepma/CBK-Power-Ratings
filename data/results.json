@@ -2689,6 +2689,7 @@
 {"date":"2026-12-22","home":"louisiana-tech","away":"jackson-st","neutral":false,"homeScore":65,"awayScore":52,"line":-11.5,"ts":"2026-12-22T22:09:44.000Z"},
 {"date":"2026-12-22","home":"loyola-marymount","away":"wyoming","neutral":false,"homeScore":71,"awayScore":67,"line":7.0,"ts":"2026-12-23T01:11:59.000Z"},
 {"date":"2026-12-22","home":"lsu","away":"louisiana","neutral":false,"homeScore":83,"awayScore":66,"line":-30.0,"buy":4.0,"ts":"2026-12-23T01:11:59.000Z"},
+{"date":"2026-12-22","home":"memphis","away":"little-rock","neutral":false,"homeScore":102,"awayScore":67,"line":-18.5,"buy":1.7,"ts":"2026-12-23T03:12:40.000Z"},
 {"date":"2026-12-22","home":"miami-oh","away":"wright-st","neutral":false,"homeScore":70,"awayScore":61,"line":-2.5,"ts":"2026-12-23T02:12:16.000Z"},
 {"date":"2026-12-22","home":"michigan-st","away":"oakland","neutral":false,"homeScore":100,"awayScore":57,"line":-28.0,"buy":4.0,"ts":"2026-12-23T01:11:59.000Z"},
 {"date":"2026-12-22","home":"missouri","away":"chicago-st","neutral":false,"homeScore":71,"awayScore":48,"line":-27.0,"buy":4.0,"ts":"2026-12-23T02:57:31.000Z"},
@@ -2712,7 +2713,9 @@
 {"date":"2026-12-22","home":"san-jose-st","away":"uc-san-diego","neutral":false,"homeScore":83,"awayScore":67,"line":-7.5,"ts":"2026-12-23T02:27:22.000Z"},
 {"date":"2026-12-22","home":"se-missouri-st","away":"non-d1-opponent","neutral":false,"homeScore":87,"awayScore":65,"line":null,"ts":"2026-12-22T20:10:39.000Z"},
 {"date":"2026-12-22","home":"south-carolina","away":"north-carolina-central","neutral":false,"homeScore":98,"awayScore":62,"line":-31.0,"buy":4.0,"ts":"2026-12-22T22:55:10.000Z"},
+{"date":"2026-12-22","home":"stanford","away":"st-thomas","neutral":false,"homeScore":72,"awayScore":59,"line":-10.5,"ts":"2026-12-23T03:12:40.000Z"},
 {"date":"2026-12-22","home":"syracuse","away":"binghamton","neutral":false,"homeScore":92,"awayScore":44,"line":-26.5,"buy":4.0,"ts":"2026-12-22T23:10:31.000Z"},
+{"date":"2026-12-22","home":"tcu","away":"houston-christian","neutral":false,"homeScore":99,"awayScore":79,"line":-27.0,"buy":4.0,"ts":"2026-12-23T03:12:40.000Z"},
 {"date":"2026-12-22","home":"tennessee-tech","away":"mercer","neutral":false,"homeScore":95,"awayScore":86,"line":-9.5,"ts":"2026-12-23T02:57:31.000Z"},
 {"date":"2026-12-22","home":"tulane","away":"western-kentucky","neutral":true,"homeScore":88,"awayScore":93,"line":7.0,"ts":"2026-12-22T20:10:39.000Z"},
 {"date":"2026-12-22","home":"ucf","away":"towson","neutral":false,"homeScore":83,"awayScore":48,"line":-10.5,"ts":"2026-12-22T20:10:39.000Z"},
@@ -2722,5 +2725,6 @@
 {"date":"2026-12-22","home":"villanova","away":"providence","neutral":false,"homeScore":73,"awayScore":64,"line":-4.5,"ts":"2026-12-23T01:57:11.000Z"},
 {"date":"2026-12-22","home":"wake-forest","away":"presbyterian","neutral":false,"homeScore":94,"awayScore":76,"line":-17.5,"buy":1.48,"ts":"2026-12-22T23:25:36.000Z"},
 {"date":"2026-12-22","home":"william-mary","away":"coastal-carolina","neutral":false,"homeScore":88,"awayScore":80,"line":-8.0,"ts":"2026-12-22T20:10:39.000Z"},
+{"date":"2026-12-22","home":"wisconsin","away":"purdue-fort-wayne","neutral":false,"homeScore":71,"awayScore":40,"line":-23.0,"buy":3.52,"ts":"2026-12-23T03:12:40.000Z"},
 {"date":"2026-12-22","home":"wofford","away":"western-carolina","neutral":false,"homeScore":72,"awayScore":84,"line":-1.0,"ts":"2026-12-23T01:11:59.000Z"}
 ]
