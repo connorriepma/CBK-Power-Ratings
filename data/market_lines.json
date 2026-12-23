@@ -35195,6 +35195,23 @@
    }
   }
  },
+ "2026-12-22_bryant_george-mason": {
+  "away": "bryant",
+  "date": "2026-12-22",
+  "home": "george-mason",
+  "lines": {
+   "Bovada": {
+    "open": -18.5,
+    "spread": -18.5,
+    "total": 134.5
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -18.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-22_buffalo_rhode-island": {
   "away": "buffalo",
   "date": "2026-12-22",
@@ -35457,6 +35474,23 @@
    }
   }
  },
+ "2026-12-22_elon_radford": {
+  "away": "elon",
+  "date": "2026-12-22",
+  "home": "radford",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 1.0,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-22_fairfield_new-hampshire": {
   "away": "fairfield",
   "date": "2026-12-22",
@@ -35505,6 +35539,23 @@
     "open": 6.5,
     "spread": 5.5,
     "total": 145.5
+   }
+  }
+ },
+ "2026-12-22_georgia-tech_longwood": {
+  "away": "longwood",
+  "date": "2026-12-22",
+  "home": "georgia-tech",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -10.0,
+    "total": 163.0
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -10.5,
+    "total": 162.5
    }
   }
  },
@@ -35685,6 +35736,23 @@
    }
   }
  },
+ "2026-12-22_morgan-st_vcu": {
+  "away": "morgan-st",
+  "date": "2026-12-22",
+  "home": "vcu",
+  "lines": {
+   "Bovada": {
+    "open": -35.5,
+    "spread": -35.5,
+    "total": 157.5
+   },
+   "Draft Kings": {
+    "open": -35.5,
+    "spread": -35.5,
+    "total": 156.5
+   }
+  }
+ },
  "2026-12-22_north-carolina-central_south-carolina": {
   "away": "north-carolina-central",
   "date": "2026-12-22",
@@ -35716,6 +35784,23 @@
     "open": -28.5,
     "spread": -28.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-22_penn-st_saint-joseph-s": {
+  "away": "saint-joseph-s",
+  "date": "2026-12-22",
+  "home": "penn-st",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": 1.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 147.5
    }
   }
  },
@@ -35784,6 +35869,23 @@
     "open": -14.5,
     "spread": -13.5,
     "total": 153.5
+   }
+  }
+ },
+ "2026-12-22_san-jose-st_uc-san-diego": {
+  "away": "uc-san-diego",
+  "date": "2026-12-22",
+  "home": "san-jose-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -7.5,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -7.5,
+    "total": 150.5
    }
   }
  },
