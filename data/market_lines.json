@@ -35139,6 +35139,23 @@
    }
   }
  },
+ "2026-12-22_california_northeastern": {
+  "away": "northeastern",
+  "date": "2026-12-22",
+  "home": "california",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -16.5,
+    "total": 152.0
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -16.5,
+    "total": 152.5
+   }
+  }
+ },
  "2026-12-22_charleston-southern_iu-indy": {
   "away": "charleston-southern",
   "date": "2026-12-22",
