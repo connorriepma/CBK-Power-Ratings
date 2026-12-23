@@ -35093,6 +35093,23 @@
    }
   }
  },
+ "2026-12-22_alabama-st_hawaii": {
+  "away": "alabama-st",
+  "date": "2026-12-22",
+  "home": "hawaii",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -22.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -22.5,
+    "total": 135.5
+   }
+  }
+ },
  "2026-12-22_american_penn": {
   "away": "american",
   "date": "2026-12-22",
