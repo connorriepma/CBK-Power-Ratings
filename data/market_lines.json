@@ -35593,6 +35593,23 @@
    }
   }
  },
+ "2026-12-22_eastern-washington_washington-st": {
+  "away": "eastern-washington",
+  "date": "2026-12-22",
+  "home": "washington-st",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -5.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-22_elon_radford": {
   "away": "elon",
   "date": "2026-12-22",
