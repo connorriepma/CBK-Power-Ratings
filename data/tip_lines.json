@@ -19,64 +19,44 @@
   "savedAt": "2026-12-23T20:30:04Z",
   "start": "2026-12-23T20:30:00.000Z"
  },
- "2026-12-23_georgetown_uconn": {
-  "away": "georgetown",
+ "2026-12-23_butler_marquette": {
+  "away": "marquette",
   "date": "2026-12-23",
-  "home": "uconn",
+  "home": "butler",
   "lines": {
    "Bovada": {
-    "open": -15.5,
-    "spread": -13.0,
-    "total": 144.5
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 145.0
    },
    "Draft Kings": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 144.5
+    "open": 7.5,
+    "spread": 7.5,
+    "total": 145.5
    }
   },
-  "phase": "post",
-  "savedAt": "2026-12-23T20:30:04Z",
-  "start": "2026-12-23T20:00:00.000Z"
+  "phase": "pre",
+  "savedAt": "2026-12-23T22:32:21Z",
+  "start": "2026-12-23T23:00:00.000Z"
  },
- "2026-12-23_njit_wagner": {
-  "away": "njit",
+ "2026-12-23_oregon-st_santa-clara": {
+  "away": "santa-clara",
   "date": "2026-12-23",
-  "home": "wagner",
+  "home": "oregon-st",
   "lines": {
    "Bovada": {
     "open": -2.5,
-    "spread": -5.0,
-    "total": 130.5
+    "spread": -2.5,
+    "total": 167.5
    },
    "Draft Kings": {
     "open": -1.5,
-    "spread": -4.5,
-    "total": 130.5
+    "spread": -2.5,
+    "total": 167.5
    }
   },
-  "phase": "post",
-  "savedAt": "2026-12-23T20:30:04Z",
-  "start": "2026-12-23T18:00:00.000Z"
- },
- "2026-12-23_ohio_robert-morris": {
-  "away": "ohio",
-  "date": "2026-12-23",
-  "home": "robert-morris",
-  "lines": {
-   "Bovada": {
-    "open": 5.5,
-    "spread": 6.0,
-    "total": 149.5
-   },
-   "Draft Kings": {
-    "open": 6.5,
-    "spread": 6.5,
-    "total": 150.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-23T20:30:04Z",
-  "start": "2026-12-23T19:00:00.000Z"
+  "phase": "pre",
+  "savedAt": "2026-12-23T22:32:21Z",
+  "start": "2026-12-23T23:00:00.000Z"
  }
 }
