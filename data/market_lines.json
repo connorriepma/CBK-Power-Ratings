@@ -35246,6 +35246,23 @@
    }
   }
  },
+ "2026-12-22_byu_la-salle": {
+  "away": "la-salle",
+  "date": "2026-12-22",
+  "home": "byu",
+  "lines": {
+   "Bovada": {
+    "open": -28.0,
+    "spread": -28.0,
+    "total": 163.0
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -27.5,
+    "total": 161.5
+   }
+  }
+ },
  "2026-12-22_cal-st-bakersfield_san-diego": {
   "away": "cal-st-bakersfield",
   "date": "2026-12-22",
@@ -35457,6 +35474,23 @@
    }
   }
  },
+ "2026-12-22_creighton_xavier": {
+  "away": "creighton",
+  "date": "2026-12-22",
+  "home": "xavier",
+  "lines": {
+   "Bovada": {
+    "open": -4.0,
+    "spread": -4.5,
+    "total": 158.5
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -4.5,
+    "total": 160.5
+   }
+  }
+ },
  "2026-12-22_davidson_ut-martin": {
   "away": "ut-martin",
   "date": "2026-12-22",
@@ -35619,6 +35653,18 @@
     "open": -26.5,
     "spread": -28.5,
     "total": 151.5
+   }
+  }
+ },
+ "2026-12-22_harvard_saint-mary-s": {
+  "away": "harvard",
+  "date": "2026-12-22",
+  "home": "saint-mary-s",
+  "lines": {
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -17.5,
+    "total": 140.5
    }
   }
  },
@@ -36029,6 +36075,23 @@
     "open": -8.5,
     "spread": -7.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-22_southern-utah_utah": {
+  "away": "southern-utah",
+  "date": "2026-12-22",
+  "home": "utah",
+  "lines": {
+   "Bovada": {
+    "open": -16.0,
+    "spread": -15.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -15.5,
+    "total": 147.5
    }
   }
  },
