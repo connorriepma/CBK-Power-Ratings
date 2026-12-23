@@ -35110,6 +35110,23 @@
    }
   }
  },
+ "2026-12-22_arkansas_central-michigan": {
+  "away": "central-michigan",
+  "date": "2026-12-22",
+  "home": "arkansas",
+  "lines": {
+   "Bovada": {
+    "open": -28.5,
+    "spread": -29.0,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": -29.5,
+    "spread": -29.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-22_bethune-cookman_florida-st": {
   "away": "bethune-cookman",
   "date": "2026-12-22",
@@ -35141,6 +35158,23 @@
     "open": -28.5,
     "spread": -28.5,
     "total": 142.5
+   }
+  }
+ },
+ "2026-12-22_boston-college_stonehill": {
+  "away": "stonehill",
+  "date": "2026-12-22",
+  "home": "boston-college",
+  "lines": {
+   "Bovada": {
+    "open": -23.5,
+    "spread": -23.5,
+    "total": 133.5
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -23.5,
+    "total": 132.5
    }
   }
  },
@@ -35224,6 +35258,18 @@
    }
   }
  },
+ "2026-12-22_charleston_south-florida": {
+  "away": "south-florida",
+  "date": "2026-12-22",
+  "home": "charleston",
+  "lines": {
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 173.5
+   }
+  }
+ },
  "2026-12-22_charlotte_north-carolina-a-t": {
   "away": "north-carolina-a-t",
   "date": "2026-12-22",
@@ -35255,6 +35301,23 @@
     "open": -4.5,
     "spread": -3.5,
     "total": 147.5
+   }
+  }
+ },
+ "2026-12-22_cincinnati_marist": {
+  "away": "marist",
+  "date": "2026-12-22",
+  "home": "cincinnati",
+  "lines": {
+   "Bovada": {
+    "open": -30.5,
+    "spread": -29.0,
+    "total": 133.0
+   },
+   "Draft Kings": {
+    "open": -29.5,
+    "spread": -29.5,
+    "total": 133.5
    }
   }
  },
@@ -35377,6 +35440,23 @@
    }
   }
  },
+ "2026-12-22_east-tennessee-st_furman": {
+  "away": "furman",
+  "date": "2026-12-22",
+  "home": "east-tennessee-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.0,
+    "spread": -2.0,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-22_fairfield_new-hampshire": {
   "away": "fairfield",
   "date": "2026-12-22",
@@ -35391,6 +35471,40 @@
     "open": 3.5,
     "spread": 3.5,
     "total": 135.5
+   }
+  }
+ },
+ "2026-12-22_fairleigh-dickinson_indiana": {
+  "away": "fairleigh-dickinson",
+  "date": "2026-12-22",
+  "home": "indiana",
+  "lines": {
+   "Bovada": {
+    "open": -36.5,
+    "spread": -34.5,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": -35.5,
+    "spread": -35.5,
+    "total": 149.5
+   }
+  }
+ },
+ "2026-12-22_fresno-st_uc-santa-barbara": {
+  "away": "uc-santa-barbara",
+  "date": "2026-12-22",
+  "home": "fresno-st",
+  "lines": {
+   "Bovada": {
+    "open": 7.5,
+    "spread": 5.5,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 5.5,
+    "total": 145.5
    }
   }
  },
@@ -35520,6 +35634,23 @@
    }
   }
  },
+ "2026-12-22_miami-oh_wright-st": {
+  "away": "wright-st",
+  "date": "2026-12-22",
+  "home": "miami-oh",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -4.0,
+    "total": 161.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 161.5
+   }
+  }
+ },
  "2026-12-22_michigan-st_oakland": {
   "away": "oakland",
   "date": "2026-12-22",
@@ -35602,6 +35733,23 @@
     "open": -17.5,
     "spread": -18.5,
     "total": 145.5
+   }
+  }
+ },
+ "2026-12-22_princeton_temple": {
+  "away": "temple",
+  "date": "2026-12-22",
+  "home": "princeton",
+  "lines": {
+   "Bovada": {
+    "open": -1.0,
+    "spread": -1.0,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 146.5
    }
   }
  },
