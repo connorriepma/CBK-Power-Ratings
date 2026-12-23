@@ -35127,6 +35127,23 @@
    }
   }
  },
+ "2026-12-22_auburn_lehigh": {
+  "away": "lehigh",
+  "date": "2026-12-22",
+  "home": "auburn",
+  "lines": {
+   "Bovada": {
+    "open": -31.5,
+    "spread": -30.0,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -31.5,
+    "spread": -29.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-22_bethune-cookman_florida-st": {
   "away": "bethune-cookman",
   "date": "2026-12-22",
