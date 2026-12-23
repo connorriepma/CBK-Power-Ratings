@@ -35110,6 +35110,23 @@
    }
   }
  },
+ "2026-12-22_bethune-cookman_florida-st": {
+  "away": "bethune-cookman",
+  "date": "2026-12-22",
+  "home": "florida-st",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 155.5
+   }
+  }
+ },
  "2026-12-22_binghamton_syracuse": {
   "away": "binghamton",
   "date": "2026-12-22",
@@ -35141,6 +35158,23 @@
     "open": 5.5,
     "spread": 5.5,
     "total": 136.5
+   }
+  }
+ },
+ "2026-12-22_buffalo_rhode-island": {
+  "away": "buffalo",
+  "date": "2026-12-22",
+  "home": "rhode-island",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -7.0,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -6.5,
+    "total": 144.5
    }
   }
  },
@@ -35289,6 +35323,23 @@
     "open": -8.5,
     "spread": -8.5,
     "total": 135.5
+   }
+  }
+ },
+ "2026-12-22_drexel_norfolk-st": {
+  "away": "norfolk-st",
+  "date": "2026-12-22",
+  "home": "drexel",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -7.0,
+    "total": 139.5
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -6.5,
+    "total": 140.5
    }
   }
  },
