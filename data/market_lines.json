@@ -36255,6 +36255,23 @@
    }
   }
  },
+ "2026-12-22_usc_western-michigan": {
+  "away": "western-michigan",
+  "date": "2026-12-22",
+  "home": "usc",
+  "lines": {
+   "Bovada": {
+    "open": -22.0,
+    "spread": -22.0,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-22_western-carolina_wofford": {
   "away": "western-carolina",
   "date": "2026-12-22",
