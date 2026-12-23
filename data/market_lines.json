@@ -36322,5 +36322,22 @@
     "total": 130.5
    }
   }
+ },
+ "2026-12-23_ohio_robert-morris": {
+  "away": "ohio",
+  "date": "2026-12-23",
+  "home": "robert-morris",
+  "lines": {
+   "Bovada": {
+    "open": 5.5,
+    "spread": 6.0,
+    "total": 149.5
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 150.5
+   }
+  }
  }
 }
