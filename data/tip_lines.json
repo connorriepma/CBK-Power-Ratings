@@ -39,26 +39,6 @@
   "savedAt": "2026-12-23T01:27:15Z",
   "start": "2026-12-23T01:30:00.000Z"
  },
- "2026-12-22_bethune-cookman_florida-st": {
-  "away": "bethune-cookman",
-  "date": "2026-12-22",
-  "home": "florida-st",
-  "lines": {
-   "Bovada": {
-    "open": -22.5,
-    "spread": -21.5,
-    "total": 155.5
-   },
-   "Draft Kings": {
-    "open": -22.5,
-    "spread": -21.5,
-    "total": 155.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T22:55:41Z",
-  "start": "2026-12-22T23:00:00.000Z"
- },
  "2026-12-22_boston-college_stonehill": {
   "away": "stonehill",
   "date": "2026-12-22",
@@ -99,26 +79,6 @@
   "savedAt": "2026-12-22T23:56:26Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
- "2026-12-22_buffalo_rhode-island": {
-  "away": "buffalo",
-  "date": "2026-12-22",
-  "home": "rhode-island",
-  "lines": {
-   "Bovada": {
-    "open": -7.5,
-    "spread": -7.0,
-    "total": 144.0
-   },
-   "Draft Kings": {
-    "open": -7.5,
-    "spread": -6.5,
-    "total": 144.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T22:55:41Z",
-  "start": "2026-12-22T23:00:00.000Z"
- },
  "2026-12-22_byu_la-salle": {
   "away": "la-salle",
   "date": "2026-12-22",
@@ -126,7 +86,7 @@
   "lines": {
    "Bovada": {
     "open": -28.0,
-    "spread": -27.5,
+    "spread": -29.0,
     "total": 162.5
    },
    "Draft Kings": {
@@ -136,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T01:27:15Z",
+  "savedAt": "2026-12-23T01:42:21Z",
   "start": "2026-12-23T02:00:00.000Z"
  },
  "2026-12-22_canisius_depaul": {
@@ -274,26 +234,6 @@
   "savedAt": "2026-12-22T23:56:26Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
- "2026-12-22_drexel_norfolk-st": {
-  "away": "norfolk-st",
-  "date": "2026-12-22",
-  "home": "drexel",
-  "lines": {
-   "Bovada": {
-    "open": -7.5,
-    "spread": -7.0,
-    "total": 139.5
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -6.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T22:55:41Z",
-  "start": "2026-12-22T23:00:00.000Z"
- },
  "2026-12-22_east-tennessee-st_furman": {
   "away": "furman",
   "date": "2026-12-22",
@@ -351,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T01:27:15Z",
+  "savedAt": "2026-12-23T01:42:21Z",
   "start": "2026-12-23T02:00:00.000Z"
  },
  "2026-12-22_fairleigh-dickinson_indiana": {
@@ -441,7 +381,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T01:27:15Z",
+  "savedAt": "2026-12-23T01:42:21Z",
   "start": "2026-12-23T02:00:00.000Z"
  },
  "2026-12-22_houston-christian_tcu": {
@@ -676,7 +616,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T01:27:15Z",
+  "savedAt": "2026-12-23T01:42:21Z",
   "start": "2026-12-23T02:00:00.000Z"
  },
  "2026-12-22_st-thomas_stanford": {
