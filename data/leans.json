@@ -960,18 +960,5 @@
   "modelLine": 11.5,
   "ts": "2026-12-21T23:05:00.000Z",
   "watch": true
- },
- {
-  "id": "2026-12-23_boise-st_new-mexico_boise-st",
-  "gameId": "2026-12-23_boise-st_new-mexico",
-  "date": "2026-12-23",
-  "home": "Boise St",
-  "away": "New Mexico",
-  "neutral": true,
-  "pick": "Boise St",
-  "type": "spread",
-  "line": 2.5,
-  "modelLine": -1,
-  "ts": "2026-12-23T00:08:00.000Z"
  }
 ]
