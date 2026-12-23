@@ -35258,6 +35258,23 @@
    }
   }
  },
+ "2026-12-22_canisius_depaul": {
+  "away": "canisius",
+  "date": "2026-12-22",
+  "home": "depaul",
+  "lines": {
+   "Bovada": {
+    "open": -35.5,
+    "spread": -35.5,
+    "total": 139.0
+   },
+   "Draft Kings": {
+    "open": -34.5,
+    "spread": -35.5,
+    "total": 139.5
+   }
+  }
+ },
  "2026-12-22_charleston-southern_iu-indy": {
   "away": "charleston-southern",
   "date": "2026-12-22",
@@ -35318,6 +35335,23 @@
     "open": -4.5,
     "spread": -3.5,
     "total": 147.5
+   }
+  }
+ },
+ "2026-12-22_chicago-st_missouri": {
+  "away": "chicago-st",
+  "date": "2026-12-22",
+  "home": "missouri",
+  "lines": {
+   "Bovada": {
+    "open": -29.5,
+    "spread": -29.0,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -28.5,
+    "total": 142.5
    }
   }
  },
@@ -35559,6 +35593,18 @@
    }
   }
  },
+ "2026-12-22_grand-canyon_umbc": {
+  "away": "umbc",
+  "date": "2026-12-22",
+  "home": "grand-canyon",
+  "lines": {
+   "Draft Kings": {
+    "open": -26.5,
+    "spread": -28.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-22_indiana-st_kansas": {
   "away": "indiana-st",
   "date": "2026-12-22",
@@ -35682,6 +35728,23 @@
     "open": 6.5,
     "spread": 5.5,
     "total": 143.5
+   }
+  }
+ },
+ "2026-12-22_mercer_tennessee-tech": {
+  "away": "mercer",
+  "date": "2026-12-22",
+  "home": "tennessee-tech",
+  "lines": {
+   "Bovada": {
+    "open": -12.5,
+    "spread": -13.5,
+    "total": 181.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -13.5,
+    "total": 180.5
    }
   }
  },
