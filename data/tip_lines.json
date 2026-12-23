@@ -39,6 +39,26 @@
   "savedAt": "2026-12-22T23:56:26Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
+ "2026-12-22_auburn_lehigh": {
+  "away": "lehigh",
+  "date": "2026-12-22",
+  "home": "auburn",
+  "lines": {
+   "Bovada": {
+    "open": -31.5,
+    "spread": -30.0,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -31.5,
+    "spread": -29.5,
+    "total": 148.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-23T00:56:57Z",
+  "start": "2026-12-23T01:30:00.000Z"
+ },
  "2026-12-22_bethune-cookman_florida-st": {
   "away": "bethune-cookman",
   "date": "2026-12-22",
@@ -119,26 +139,6 @@
   "savedAt": "2026-12-22T22:55:41Z",
   "start": "2026-12-22T23:00:00.000Z"
  },
- "2026-12-22_california_northeastern": {
-  "away": "northeastern",
-  "date": "2026-12-22",
-  "home": "california",
-  "lines": {
-   "Bovada": {
-    "open": -15.5,
-    "spread": -16.5,
-    "total": 152.0
-   },
-   "Draft Kings": {
-    "open": -15.5,
-    "spread": -16.5,
-    "total": 152.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-22T22:55:41Z",
-  "start": "2026-12-22T23:00:00.000Z"
- },
  "2026-12-22_canisius_depaul": {
   "away": "canisius",
   "date": "2026-12-22",
@@ -156,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_charleston_south-florida": {
@@ -231,7 +231,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_cincinnati_marist": {
@@ -253,6 +253,26 @@
   "phase": "pre",
   "savedAt": "2026-12-22T23:56:26Z",
   "start": "2026-12-23T00:00:00.000Z"
+ },
+ "2026-12-22_creighton_xavier": {
+  "away": "creighton",
+  "date": "2026-12-22",
+  "home": "xavier",
+  "lines": {
+   "Bovada": {
+    "open": -4.0,
+    "spread": -4.0,
+    "total": 158.5
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -4.5,
+    "total": 160.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-23T00:56:57Z",
+  "start": "2026-12-23T01:30:00.000Z"
  },
  "2026-12-22_drake_southern-illinois": {
   "away": "southern-illinois",
@@ -406,7 +426,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_houston-christian_tcu": {
@@ -416,8 +436,8 @@
   "lines": {
    "Bovada": {
     "open": -24.5,
-    "spread": -23.0,
-    "total": 145.5
+    "spread": -23.5,
+    "total": 146.0
    },
    "Draft Kings": {
     "open": -24.5,
@@ -426,7 +446,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_indiana-st_kansas": {
@@ -456,7 +476,7 @@
   "lines": {
    "Bovada": {
     "open": -16.5,
-    "spread": -15.5,
+    "spread": -16.0,
     "total": 163.5
    },
    "Draft Kings": {
@@ -466,7 +486,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_long-island_san-diego-st": {
@@ -604,6 +624,26 @@
   "savedAt": "2026-12-22T23:56:26Z",
   "start": "2026-12-23T00:00:00.000Z"
  },
+ "2026-12-22_oklahoma_smu": {
+  "away": "oklahoma",
+  "date": "2026-12-22",
+  "home": "smu",
+  "lines": {
+   "Bovada": {
+    "open": -3.0,
+    "spread": -3.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 143.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-23T00:56:57Z",
+  "start": "2026-12-23T01:30:00.000Z"
+ },
  "2026-12-22_penn-st_saint-joseph-s": {
   "away": "saint-joseph-s",
   "date": "2026-12-22",
@@ -676,7 +716,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_san-jose-st_uc-san-diego": {
@@ -711,7 +751,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-23T00:48:53Z",
+  "savedAt": "2026-12-23T00:56:57Z",
   "start": "2026-12-23T01:00:00.000Z"
  },
  "2026-12-22_western-carolina_wofford": {
