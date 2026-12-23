@@ -36306,6 +36306,23 @@
    }
   }
  },
+ "2026-12-23_georgetown_uconn": {
+  "away": "georgetown",
+  "date": "2026-12-23",
+  "home": "uconn",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -13.0,
+    "total": 144.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 144.5
+   }
+  }
+ },
  "2026-12-23_njit_wagner": {
   "away": "njit",
   "date": "2026-12-23",
