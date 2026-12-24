@@ -1,90 +1,53 @@
 {
  "games": {
-  "2026-12-23_arizona-st_idaho": {
-   "away": "idaho",
-   "date": "2026-12-23",
-   "home": "arizona-st",
+  "2026-12-29_clemson_virginia": {
+   "away": "virginia",
+   "date": "2026-12-29",
+   "home": "clemson",
    "lines": {
-    "Bovada": {
-     "open": -21.5,
-     "spread": -21.5,
-     "total": 145.0
-    },
     "Draft Kings": {
-     "open": -22.5,
-     "spread": -21.5,
-     "total": 145.5
+     "open": 10.5,
+     "spread": 10.5,
+     "total": 140.5
     }
    }
   },
-  "2026-12-23_butler_marquette": {
-   "away": "marquette",
-   "date": "2026-12-23",
-   "home": "butler",
+  "2026-12-29_florida-st_syracuse": {
+   "away": "syracuse",
+   "date": "2026-12-29",
+   "home": "florida-st",
    "lines": {
-    "Bovada": {
-     "open": 8.5,
-     "spread": 8.0,
-     "total": 145.0
-    },
-    "Draft Kings": {
-     "open": 7.5,
-     "spread": 8.5,
-     "total": 145.5
-    }
-   }
-  },
-  "2026-12-23_dayton_se-louisiana": {
-   "away": "se-louisiana",
-   "date": "2026-12-23",
-   "home": "dayton",
-   "lines": {
-    "Bovada": {
-     "open": -17.5,
-     "spread": -17.0,
-     "total": 142.5
-    },
-    "Draft Kings": {
-     "open": -17.5,
-     "spread": -16.5,
-     "total": 142.5
-    }
-   }
-  },
-  "2026-12-23_oregon-st_santa-clara": {
-   "away": "santa-clara",
-   "date": "2026-12-23",
-   "home": "oregon-st",
-   "lines": {
-    "Bovada": {
-     "open": -2.5,
-     "spread": -2.5,
-     "total": 167.5
-    },
     "Draft Kings": {
      "open": -1.5,
-     "spread": -2.5,
-     "total": 167.5
+     "spread": -1.5,
+     "total": 160.5
     }
    }
   },
-  "2026-12-23_seton-hall_st-johns": {
-   "away": "st-johns",
-   "date": "2026-12-23",
-   "home": "seton-hall",
+  "2026-12-29_miami_nc-state": {
+   "away": "nc-state",
+   "date": "2026-12-29",
+   "home": "miami",
    "lines": {
-    "Bovada": {
-     "open": 8.5,
-     "spread": 8.0,
-     "total": 141.0
-    },
     "Draft Kings": {
-     "open": 8.5,
-     "spread": 7.5,
-     "total": 140.5
+     "open": -10.5,
+     "spread": -10.5,
+     "total": 156.5
+    }
+   }
+  },
+  "2026-12-29_san-diego-st_ucla": {
+   "away": "san-diego-st",
+   "date": "2026-12-29",
+   "home": "ucla",
+   "lines": {
+    "Draft Kings": {
+     "open": -9.5,
+     "spread": -9.5,
+     "total": 148.5
     }
    }
   }
  },
- "updated": "2026-12-23T21:16:29Z"
+ "updated": "2026-12-24T21:15:06Z"
 }
