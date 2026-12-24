@@ -36441,5 +36441,22 @@
     "total": 168.5
    }
   }
+ },
+ "2026-12-23_seton-hall_st-johns": {
+  "away": "st-johns",
+  "date": "2026-12-23",
+  "home": "seton-hall",
+  "lines": {
+   "Bovada": {
+    "open": 8.5,
+    "spread": 8.0,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 140.5
+   }
+  }
  }
 }
