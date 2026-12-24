@@ -36390,5 +36390,22 @@
     "total": 150.5
    }
   }
+ },
+ "2026-12-23_oregon-st_santa-clara": {
+  "away": "santa-clara",
+  "date": "2026-12-23",
+  "home": "oregon-st",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 169.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -3.5,
+    "total": 168.5
+   }
+  }
  }
 }
