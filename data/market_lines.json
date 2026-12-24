@@ -36340,6 +36340,23 @@
    }
   }
  },
+ "2026-12-23_dayton_se-louisiana": {
+  "away": "se-louisiana",
+  "date": "2026-12-23",
+  "home": "dayton",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -16.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -17.5,
+    "spread": -16.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-23_georgetown_uconn": {
   "away": "georgetown",
   "date": "2026-12-23",
