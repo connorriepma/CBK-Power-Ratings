@@ -2744,6 +2744,7 @@
 {"date":"2026-12-22","home":"xavier","away":"creighton","neutral":false,"homeScore":71,"awayScore":65,"line":0.5,"ts":"2026-12-23T04:13:01.000Z"},
 {"date":"2026-12-23","home":"boise-st","away":"new-mexico","neutral":true,"homeScore":61,"awayScore":73,"line":-1.0,"ts":"2026-12-23T22:47:12.000Z"},
 {"date":"2026-12-23","home":"butler","away":"marquette","neutral":false,"homeScore":77,"awayScore":80,"line":4.5,"ts":"2026-12-24T01:19:00.000Z"},
+{"date":"2026-12-23","home":"oregon-st","away":"santa-clara","neutral":true,"homeScore":85,"awayScore":100,"line":-2.0,"ts":"2026-12-24T01:34:34.000Z"},
 {"date":"2026-12-23","home":"robert-morris","away":"ohio","neutral":false,"homeScore":74,"awayScore":92,"line":5.0,"ts":"2026-12-23T21:15:49.000Z"},
 {"date":"2026-12-23","home":"uconn","away":"georgetown","neutral":false,"homeScore":87,"awayScore":63,"line":-11.5,"ts":"2026-12-23T22:17:04.000Z"},
 {"date":"2026-12-23","home":"wagner","away":"njit","neutral":false,"homeScore":71,"awayScore":69,"line":-4.0,"ts":"2026-12-23T20:45:42.000Z"}
