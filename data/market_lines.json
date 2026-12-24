@@ -36323,6 +36323,23 @@
    }
   }
  },
+ "2026-12-23_butler_marquette": {
+  "away": "marquette",
+  "date": "2026-12-23",
+  "home": "butler",
+  "lines": {
+   "Bovada": {
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": 7.5,
+    "spread": 7.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-23_georgetown_uconn": {
   "away": "georgetown",
   "date": "2026-12-23",
