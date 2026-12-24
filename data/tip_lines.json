@@ -1,4 +1,24 @@
 {
+ "2026-12-23_arizona-st_idaho": {
+  "away": "idaho",
+  "date": "2026-12-23",
+  "home": "arizona-st",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -21.0,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -21.5,
+    "total": 145.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-24T00:33:53Z",
+  "start": "2026-12-24T01:00:00.000Z"
+ },
  "2026-12-23_butler_marquette": {
   "away": "marquette",
   "date": "2026-12-23",
@@ -58,5 +78,25 @@
   "phase": "pre",
   "savedAt": "2026-12-23T22:47:47Z",
   "start": "2026-12-23T23:00:00.000Z"
+ },
+ "2026-12-23_seton-hall_st-johns": {
+  "away": "st-johns",
+  "date": "2026-12-23",
+  "home": "seton-hall",
+  "lines": {
+   "Bovada": {
+    "open": 8.5,
+    "spread": 8.0,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 7.5,
+    "total": 140.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-24T00:33:53Z",
+  "start": "2026-12-24T01:00:00.000Z"
  }
 }
