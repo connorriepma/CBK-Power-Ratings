@@ -43464,5 +43464,12 @@
   "neutral": false,
   "conf": false,
   "site": "El Paso, Texas"
+ },
+ {
+  "date": "2027-01-06",
+  "home": "Troy",
+  "away": "Georgia St",
+  "neutral": false,
+  "conf": true
  }
 ]
