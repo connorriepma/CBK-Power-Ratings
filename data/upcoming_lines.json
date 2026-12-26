@@ -1,5 +1,53 @@
 {
  "games": {
+  "2026-12-28_campbell_mississippi-st": {
+   "away": "campbell",
+   "date": "2026-12-28",
+   "home": "mississippi-st",
+   "lines": {
+    "Draft Kings": {
+     "open": -16.5,
+     "spread": -16.5,
+     "total": 153.5
+    }
+   }
+  },
+  "2026-12-28_cornell_washington": {
+   "away": "cornell",
+   "date": "2026-12-28",
+   "home": "washington",
+   "lines": {
+    "Draft Kings": {
+     "open": -12.5,
+     "spread": -12.5,
+     "total": 160.5
+    }
+   }
+  },
+  "2026-12-28_louisiana-monroe_oklahoma": {
+   "away": "louisiana-monroe",
+   "date": "2026-12-28",
+   "home": "oklahoma",
+   "lines": {
+    "Draft Kings": {
+     "open": -24.5,
+     "spread": -25.5,
+     "total": 144.5
+    }
+   }
+  },
+  "2026-12-28_lsu_washington-st": {
+   "away": "washington-st",
+   "date": "2026-12-28",
+   "home": "lsu",
+   "lines": {
+    "Draft Kings": {
+     "open": -19.5,
+     "spread": -19.5,
+     "total": 152.5
+    }
+   }
+  },
   "2026-12-29_clemson_virginia": {
    "away": "virginia",
    "date": "2026-12-29",
@@ -49,5 +97,5 @@
    }
   }
  },
- "updated": "2026-12-26T20:04:58Z"
+ "updated": "2026-12-26T23:36:29Z"
 }
