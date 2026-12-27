@@ -7,8 +7,8 @@
    "lines": {
     "Draft Kings": {
      "open": -38.5,
-     "spread": -38.5,
-     "total": 148.5
+     "spread": -36.5,
+     "total": 150.5
     }
    }
   },
@@ -24,6 +24,18 @@
     }
    }
   },
+  "2026-12-28_central-arkansas_stetson": {
+   "away": "stetson",
+   "date": "2026-12-28",
+   "home": "central-arkansas",
+   "lines": {
+    "Draft Kings": {
+     "open": -13.5,
+     "spread": -13.5,
+     "total": 156.5
+    }
+   }
+  },
   "2026-12-28_charleston-southern_old-dominion": {
    "away": "charleston-southern",
    "date": "2026-12-28",
@@ -31,7 +43,7 @@
    "lines": {
     "Draft Kings": {
      "open": -16.5,
-     "spread": -14.5,
+     "spread": -13.5,
      "total": 144.5
     }
    }
@@ -43,7 +55,7 @@
    "lines": {
     "Draft Kings": {
      "open": -12.5,
-     "spread": -13.5,
+     "spread": -14.5,
      "total": 159.5
     }
    }
@@ -55,8 +67,8 @@
    "lines": {
     "Draft Kings": {
      "open": -32.5,
-     "spread": -31.5,
-     "total": 148.5
+     "spread": -30.5,
+     "total": 147.5
     }
    }
   },
@@ -79,7 +91,7 @@
    "lines": {
     "Draft Kings": {
      "open": -24.5,
-     "spread": -25.5,
+     "spread": -26.5,
      "total": 144.5
     }
    }
@@ -91,7 +103,7 @@
    "lines": {
     "Draft Kings": {
      "open": -19.5,
-     "spread": -19.5,
+     "spread": -20.5,
      "total": 152.5
     }
    }
@@ -128,7 +140,7 @@
     "Draft Kings": {
      "open": 10.5,
      "spread": 10.5,
-     "total": 140.5
+     "total": 139.5
     }
    }
   },
@@ -140,7 +152,7 @@
     "Draft Kings": {
      "open": -1.5,
      "spread": 1.5,
-     "total": 160.5
+     "total": 158.5
     }
    }
   },
@@ -152,7 +164,7 @@
     "Draft Kings": {
      "open": -10.5,
      "spread": -10.5,
-     "total": 156.5
+     "total": 155.5
     }
    }
   },
@@ -164,10 +176,10 @@
     "Draft Kings": {
      "open": -9.5,
      "spread": -9.5,
-     "total": 148.5
+     "total": 149.5
     }
    }
   }
  },
- "updated": "2026-12-27T05:31:58Z"
+ "updated": "2026-12-27T20:35:49Z"
 }
