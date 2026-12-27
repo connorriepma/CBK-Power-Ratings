@@ -1000,5 +1000,18 @@
   "line": 13.5,
   "modelLine": 10.5,
   "ts": "2026-12-27T01:36:00.000Z"
+ },
+ {
+  "id": "2026-12-29_florida-st_syracuse_florida-st",
+  "gameId": "2026-12-29_florida-st_syracuse",
+  "date": "2026-12-29",
+  "home": "Florida St",
+  "away": "Syracuse",
+  "neutral": false,
+  "pick": "Florida St",
+  "type": "spread",
+  "line": 1.5,
+  "modelLine": -3.5,
+  "ts": "2026-12-27T01:38:00.000Z"
  }
 ]
