@@ -311,6 +311,10 @@ def apply(changes, schedule, postponed):
     sched = list(schedule)
     for c in changes:
         r = c["row"]
+        if c["type"] in ("add", "replace", "date"):
+            # The API has the game on a date again: it is no longer waiting for a new date.
+            back = {r["home"], r["away"]}
+            postponed = [p for p in postponed if set(p["teams"]) != back]
         if c["type"] == "add":
             sched.append(r)
         elif c["type"] == "replace":
