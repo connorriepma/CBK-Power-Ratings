@@ -2753,5 +2753,6 @@
 {"date":"2026-12-23","home":"uconn","away":"georgetown","neutral":false,"homeScore":87,"awayScore":63,"line":-11.5,"ts":"2026-12-23T22:17:04.000Z"},
 {"date":"2026-12-23","home":"wagner","away":"njit","neutral":false,"homeScore":71,"awayScore":69,"line":-4.0,"ts":"2026-12-23T20:45:42.000Z"},
 {"date":"2026-12-27","home":"duquesne","away":"non-d1-opponent","neutral":false,"homeScore":100,"awayScore":77,"line":null,"ts":"2026-12-27T21:08:10.000Z"},
-{"date":"2026-12-27","home":"saint-louis","away":"non-d1-opponent","neutral":false,"homeScore":104,"awayScore":62,"line":null,"ts":"2026-12-27T22:08:56.000Z"}
+{"date":"2026-12-27","home":"saint-louis","away":"non-d1-opponent","neutral":false,"homeScore":104,"awayScore":62,"line":null,"ts":"2026-12-27T22:08:56.000Z"},
+{"date":"2026-12-27","home":"sam-houston-st","away":"non-d1-opponent","neutral":false,"homeScore":94,"awayScore":70,"line":null,"ts":"2026-12-27T22:24:01.000Z"}
 ]
