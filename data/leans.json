@@ -972,7 +972,8 @@
   "type": "spread",
   "line": 16.5,
   "modelLine": 11,
-  "ts": "2026-12-27T01:36:00.000Z"
+  "ts": "2026-12-27T01:36:00.000Z",
+  "watch": true
  },
  {
   "id": "2026-12-28_campbell_mississippi-st_campbell",
