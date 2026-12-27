@@ -47,7 +47,7 @@
       id: String(d.id), gameId: String(d.gameId), date: String(d.date), home: String(d.home), away: String(d.away),
       neutral: !!d.neutral, pick: String(d.pick), type: 'spread', line: d.line,
       modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : '',
-      noClv: !!d.noClv, ml: !!d.ml, flag: !!(d.flag || d.watch)    // noClv/ml are set on bets carried over from the old Plays tab; flag marks a game with a team the model has been consistently off on
+      noClv: !!d.noClv, ml: !!d.ml, flag: d.flag ? String(d.flag) : ''    // noClv/ml are set on bets carried over from the old Plays tab; flag marks a game with a team the model has been consistently off on
     };
   }
 
@@ -154,7 +154,7 @@
     return '<tr class="pl-row">' +
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
-      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span>' + (p.flag ? ' <span class="pl-flag" title="The model has been consistently off on a team in this game">&#9873;</span>' : '') + '</span></td>' +
+      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span>' + (p.flag ? ' <span class="pl-flag" title="' + esc(p.flag) + '">&#9873;</span>' : '') + '</span></td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
@@ -257,7 +257,7 @@
       };
       if (old && old.noClv) entry.noClv = true;   // keep the flags on bets carried over from the old Plays tab
       if (old && old.ml) { entry.ml = true; entry.line = 0; }
-      if (old && old.flag) entry.flag = true;
+      if (old && old.flag) entry.flag = old.flag;
       owner.setNote('Saving…', false);
       return coll.mutate(function (list) {
         var hit = false;
