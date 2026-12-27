@@ -728,5 +728,25 @@
   "at": "2026-12-25T19:03:08Z",
   "change": "ADD 2027-01-06 Georgia St @ Troy",
   "type": "add"
+ },
+ {
+  "at": "2026-12-27T06:37:28Z",
+  "change": "DATE 2027-02-23 Portland @ Pepperdine -> 2027-02-24",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-27T06:37:28Z",
+  "change": "DATE 2027-02-23 Pacific @ San Diego -> 2027-02-24",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-27T06:37:28Z",
+  "change": "DATE 2027-02-23 Seattle @ Saint Mary's -> 2027-02-24",
+  "type": "date"
+ },
+ {
+  "at": "2026-12-27T06:37:28Z",
+  "change": "DATE 2027-02-23 Santa Clara @ San Francisco -> 2027-02-24",
+  "type": "date"
  }
 ]
