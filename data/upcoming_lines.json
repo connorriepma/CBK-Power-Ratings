@@ -1,5 +1,17 @@
 {
  "games": {
+  "2026-12-28_arizona_incarnate-word": {
+   "away": "incarnate-word",
+   "date": "2026-12-28",
+   "home": "arizona",
+   "lines": {
+    "Draft Kings": {
+     "open": -38.5,
+     "spread": -38.5,
+     "total": 148.5
+    }
+   }
+  },
   "2026-12-28_campbell_mississippi-st": {
    "away": "campbell",
    "date": "2026-12-28",
@@ -12,6 +24,18 @@
     }
    }
   },
+  "2026-12-28_charleston-southern_old-dominion": {
+   "away": "charleston-southern",
+   "date": "2026-12-28",
+   "home": "old-dominion",
+   "lines": {
+    "Draft Kings": {
+     "open": -16.5,
+     "spread": -14.5,
+     "total": 144.5
+    }
+   }
+  },
   "2026-12-28_cornell_washington": {
    "away": "cornell",
    "date": "2026-12-28",
@@ -19,8 +43,32 @@
    "lines": {
     "Draft Kings": {
      "open": -12.5,
-     "spread": -12.5,
-     "total": 160.5
+     "spread": -13.5,
+     "total": 159.5
+    }
+   }
+  },
+  "2026-12-28_gardner-webb_kentucky": {
+   "away": "gardner-webb",
+   "date": "2026-12-28",
+   "home": "kentucky",
+   "lines": {
+    "Draft Kings": {
+     "open": -32.5,
+     "spread": -31.5,
+     "total": 148.5
+    }
+   }
+  },
+  "2026-12-28_jackson-st_ole-miss": {
+   "away": "jackson-st",
+   "date": "2026-12-28",
+   "home": "ole-miss",
+   "lines": {
+    "Draft Kings": {
+     "open": -33.5,
+     "spread": -34.5,
+     "total": 142.5
     }
    }
   },
@@ -48,6 +96,30 @@
     }
    }
   },
+  "2026-12-28_mississippi-valley-st_texas-tech": {
+   "away": "mississippi-valley-st",
+   "date": "2026-12-28",
+   "home": "texas-tech",
+   "lines": {
+    "Draft Kings": {
+     "open": -36.5,
+     "spread": -36.5,
+     "total": 135.5
+    }
+   }
+  },
+  "2026-12-28_tarleton-st_west-florida": {
+   "away": "west-florida",
+   "date": "2026-12-28",
+   "home": "tarleton-st",
+   "lines": {
+    "Draft Kings": {
+     "open": -8.5,
+     "spread": -7.5,
+     "total": 143.5
+    }
+   }
+  },
   "2026-12-29_clemson_virginia": {
    "away": "virginia",
    "date": "2026-12-29",
@@ -67,7 +139,7 @@
    "lines": {
     "Draft Kings": {
      "open": -1.5,
-     "spread": -1.5,
+     "spread": 1.5,
      "total": 160.5
     }
    }
@@ -97,5 +169,5 @@
    }
   }
  },
- "updated": "2026-12-26T23:36:29Z"
+ "updated": "2026-12-27T05:31:58Z"
 }
