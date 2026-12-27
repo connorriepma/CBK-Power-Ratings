@@ -47,7 +47,7 @@
       id: String(d.id), gameId: String(d.gameId), date: String(d.date), home: String(d.home), away: String(d.away),
       neutral: !!d.neutral, pick: String(d.pick), type: 'spread', line: d.line,
       modelLine: typeof d.modelLine === 'number' ? d.modelLine : null, ts: d.ts ? String(d.ts) : '',
-      noClv: !!d.noClv, ml: !!d.ml, watch: !!d.watch    // set on bets carried over from the old Plays tab
+      noClv: !!d.noClv, ml: !!d.ml, flag: !!(d.flag || d.watch)    // noClv/ml are set on bets carried over from the old Plays tab; flag marks a game with a team the model has been consistently off on
     };
   }
 
@@ -109,25 +109,12 @@
     var st = $('pl-status').value;
     var from = $('pl-from').value, to = $('pl-to').value;
     return rows.map(evaluate).filter(function (e) {
-      return !e.p.watch && (!st || (st === 'dogwin' ? e.dogWin : (e.result || 'pending') === st)) &&
+      return (!st || (st === 'dogwin' ? e.dogWin : (e.result || 'pending') === st)) &&
         (!from || e.p.date >= from) && (!to || e.p.date <= to);
     }).sort(function (a, b) {
       if (a.p.date !== b.p.date) return a.p.date < b.p.date ? 1 : -1;       // newest game date first
       return (b.p.ts || '').localeCompare(a.p.ts || '') || gameLabel(a.p).localeCompare(gameLabel(b.p));
     });
-  }
-
-  // Watching: picks on teams the model has been consistently off on that were not logged as leans. Graded the same way, but kept out of the record and every box above.
-  function watchHTML() {
-    var w = rows.map(evaluate).filter(function (e) { return e.p.watch; }).sort(function (a, b) {
-      return a.p.date !== b.p.date ? (a.p.date < b.p.date ? 1 : -1) : gameLabel(a.p).localeCompare(gameLabel(b.p));
-    });
-    if (!w.length) return '';
-    var s = M.summarize(w.map(function (e) { return { result: e.result, units: 1, odds: -110 }; }));
-    return '<h2 class="sg-h">Watching <span class="sg-n">' + s.w + '-' + s.l + '-' + s.p + ' ATS &middot; ' + w.length + ' not counted above</span></h2>' +
-      '<p class="pl-foot">Picks on teams the model has been consistently off on that were not logged as leans. They grade like leans but are not in the record or any box above.</p>' +
-      '<div class="pl-scroll"><table><thead><tr><th>Game date</th><th>Game</th><th>Lean</th><th>Model</th><th>CLV</th><th>Entered</th><th>Result</th><th>vs spread</th></tr></thead><tbody>' +
-      w.map(rowHTML).join('') + '</tbody></table></div>';
   }
 
   function summaryHTML(s) {
@@ -167,7 +154,7 @@
     return '<tr class="pl-row">' +
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
-      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span></span></td>' +
+      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span>' + (p.flag ? ' <span class="pl-flag" title="The model has been consistently off on a team in this game">&#9873; model off</span>' : '') + '</span></td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
@@ -178,7 +165,7 @@
   function render() {
     if (!model) return;
     var list = filtered();
-    var nl = rows.filter(function (r) { return !r.watch; }).length;
+    var nl = rows.length;
     $('pl-count').textContent = nl + ' lean' + (nl === 1 ? '' : 's');
     $('pl-sum').innerHTML = summaryHTML(M.summarize(list.map(function (e) {
       return { result: e.result, units: 1, odds: -110 };
@@ -193,12 +180,12 @@
     if (!list.length) {
       var filteredOut = rows.length > 0;
       $('pl-body').innerHTML = '<div class="pl-empty"><b>' + (filteredOut ? 'No leans match these filters' : 'No leans yet') + '</b>' +
-        (filteredOut ? 'Clear a filter to see the rest.' : 'Leans are picked from the schedule by the site owner. Each one grades itself once the final score is saved.') + '</div>' + watchHTML();
+        (filteredOut ? 'Clear a filter to see the rest.' : 'Leans are picked from the schedule by the site owner. Each one grades itself once the final score is saved.') + '</div>';
       return;
     }
     $('pl-body').innerHTML = '<div class="pl-scroll"><table><thead><tr><th>Game date</th><th>Game</th><th>Lean</th>' +
       '<th>Model</th><th>CLV</th><th>Entered</th><th>Result</th><th>vs spread</th></tr></thead><tbody>' +
-      list.map(rowHTML).join('') + '</tbody></table></div>' + watchHTML();
+      list.map(rowHTML).join('') + '</tbody></table></div>';
   }
 
   function find(id) { return raw.filter(function (r) { return r.id === id; })[0]; }
@@ -270,6 +257,7 @@
       };
       if (old && old.noClv) entry.noClv = true;   // keep the flags on bets carried over from the old Plays tab
       if (old && old.ml) { entry.ml = true; entry.line = 0; }
+      if (old && old.flag) entry.flag = true;
       owner.setNote('Saving…', false);
       return coll.mutate(function (list) {
         var hit = false;
