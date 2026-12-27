@@ -154,7 +154,7 @@
     return '<tr class="pl-row">' +
       '<td data-l="Date" class="pl-date"><span>' + fmtDate(p.date) + (editMode ? '<br><a href="#" data-edit="' + esc(p.id) + '">edit</a>' : '') + '</span></td>' +
       '<td data-l="Game">' + (p.neutral ? esc(p.away) + ' vs ' + esc(p.home) + '*' : esc(p.away) + ' @ ' + esc(p.home)) + '</td>' +
-      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span>' + (p.flag ? ' <span class="pl-flag" title="The model has been consistently off on a team in this game">&#9873; model off</span>' : '') + '</span></td>' +
+      '<td data-l="Lean" class="pl-play"><span><b>' + esc(p.pick) + '</b> <span class="pl-num">' + (p.ml ? 'ML' : M.fmtLine(p.line)) + '</span>' + (p.flag ? ' <span class="pl-flag" title="The model has been consistently off on a team in this game">&#9873;</span>' : '') + '</span></td>' +
       '<td data-l="Model" class="pl-mdl"><span>' + mdl + '</span></td>' +
       '<td data-l="CLV" class="pl-mdl"><span>' + clvCell(p) + '</span></td>' +
       '<td data-l="Entered" class="pl-ent">' + (fmtEntered(p.ts) || '<span class="pl-none">&mdash;</span>') + '</td>' +
