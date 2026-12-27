@@ -960,5 +960,44 @@
   "modelLine": 11.5,
   "ts": "2026-12-21T23:05:00.000Z",
   "watch": true
+ },
+ {
+  "id": "2026-12-28_charleston-southern_old-dominion_charleston-southern",
+  "gameId": "2026-12-28_charleston-southern_old-dominion",
+  "date": "2026-12-28",
+  "home": "Old Dominion",
+  "away": "Charleston Southern",
+  "neutral": false,
+  "pick": "Charleston Southern",
+  "type": "spread",
+  "line": 16.5,
+  "modelLine": 11,
+  "ts": "2026-12-27T01:36:00.000Z"
+ },
+ {
+  "id": "2026-12-28_campbell_mississippi-st_campbell",
+  "gameId": "2026-12-28_campbell_mississippi-st",
+  "date": "2026-12-28",
+  "home": "Mississippi St",
+  "away": "Campbell",
+  "neutral": false,
+  "pick": "Campbell",
+  "type": "spread",
+  "line": 16.5,
+  "modelLine": 12.5,
+  "ts": "2026-12-27T01:36:00.000Z"
+ },
+ {
+  "id": "2026-12-28_cornell_washington_cornell",
+  "gameId": "2026-12-28_cornell_washington",
+  "date": "2026-12-28",
+  "home": "Washington",
+  "away": "Cornell",
+  "neutral": false,
+  "pick": "Cornell",
+  "type": "spread",
+  "line": 13.5,
+  "modelLine": 10.5,
+  "ts": "2026-12-27T01:36:00.000Z"
  }
 ]
