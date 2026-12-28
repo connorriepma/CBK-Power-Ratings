@@ -183,3 +183,12 @@ class SuppressedTests(unittest.TestCase):
         changes, notes = aud.plan([g], NAMES, [], [], BRACKETS, None, sup)
         self.assertEqual(changes, [])
         self.assertTrue(any("never-add" in n for n in notes))
+
+
+class PostponedBackTests(unittest.TestCase):
+    def test_add_drops_the_pair_from_the_postponed_list(self):
+        change = {"type": "add", "row": row("2027-01-06", "Troy", "Georgia St", conf=True), "final": False}
+        post = [{"teams": ["Troy", "Georgia St"], "conf": True, "note": "x"}, {"teams": ["Oregon", "Pepperdine"], "conf": False, "note": "y"}]
+        sched, new_post = aud.apply([change], [], post)
+        self.assertEqual(len(sched), 1)
+        self.assertEqual([p["teams"] for p in new_post], [["Oregon", "Pepperdine"]])
