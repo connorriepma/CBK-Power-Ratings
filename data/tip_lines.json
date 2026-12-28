@@ -1,102 +1,22 @@
 {
- "2026-12-23_arizona-st_idaho": {
-  "away": "idaho",
-  "date": "2026-12-23",
-  "home": "arizona-st",
+ "2026-12-28_charleston-southern_old-dominion": {
+  "away": "charleston-southern",
+  "date": "2026-12-28",
+  "home": "old-dominion",
   "lines": {
    "Bovada": {
-    "open": -21.5,
-    "spread": -21.0,
-    "total": 143.5
+    "open": -12.5,
+    "spread": -11.0,
+    "total": 146.5
    },
    "Draft Kings": {
-    "open": -22.5,
-    "spread": -21.5,
-    "total": 145.5
+    "open": -16.5,
+    "spread": -11.5,
+    "total": 146.5
    }
   },
-  "phase": "pre",
-  "savedAt": "2026-12-24T00:49:07Z",
-  "start": "2026-12-24T01:00:00.000Z"
- },
- "2026-12-23_butler_marquette": {
-  "away": "marquette",
-  "date": "2026-12-23",
-  "home": "butler",
-  "lines": {
-   "Bovada": {
-    "open": 8.5,
-    "spread": 7.5,
-    "total": 145.5
-   },
-   "Draft Kings": {
-    "open": 7.5,
-    "spread": 7.5,
-    "total": 145.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-23T22:47:47Z",
-  "start": "2026-12-23T23:00:00.000Z"
- },
- "2026-12-23_dayton_se-louisiana": {
-  "away": "se-louisiana",
-  "date": "2026-12-23",
-  "home": "dayton",
-  "lines": {
-   "Bovada": {
-    "open": -17.5,
-    "spread": -16.5,
-    "total": 142.5
-   },
-   "Draft Kings": {
-    "open": -17.5,
-    "spread": -16.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-23T23:48:42Z",
-  "start": "2026-12-24T00:00:00.000Z"
- },
- "2026-12-23_oregon-st_santa-clara": {
-  "away": "santa-clara",
-  "date": "2026-12-23",
-  "home": "oregon-st",
-  "lines": {
-   "Bovada": {
-    "open": -2.5,
-    "spread": -3.5,
-    "total": 167.5
-   },
-   "Draft Kings": {
-    "open": -1.5,
-    "spread": -3.5,
-    "total": 168.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-23T22:47:47Z",
-  "start": "2026-12-23T23:00:00.000Z"
- },
- "2026-12-23_seton-hall_st-johns": {
-  "away": "st-johns",
-  "date": "2026-12-23",
-  "home": "seton-hall",
-  "lines": {
-   "Bovada": {
-    "open": 8.5,
-    "spread": 8.0,
-    "total": 140.5
-   },
-   "Draft Kings": {
-    "open": 8.5,
-    "spread": 7.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-24T00:49:07Z",
-  "start": "2026-12-24T01:00:00.000Z"
+  "phase": "post",
+  "savedAt": "2026-12-28T22:31:54Z",
+  "start": "2026-12-28T22:00:00.000Z"
  }
 }
