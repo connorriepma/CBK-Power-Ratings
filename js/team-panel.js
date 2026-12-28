@@ -135,7 +135,8 @@ window.CBKPanel = (function () {
       var own = isHome ? g.result.home : g.result.away, opp = isHome ? g.result.away : g.result.home;
       var won = own > opp;
       var tip = window.CBKGames && CBKGames.adjustmentTip ? CBKGames.adjustmentTip(model, g) : 'Final score';
-      return '<div class="g-wp final ' + (won ? 'fav' : 'dog') + '" title="' + esc(tip) + '">' + (won ? 'W' : 'L') + ' ' + own + '-' + opp + '</div>';
+      var ot = g.result.ot > 0 ? '<span class="fin-ot" title="Final after ' + (g.result.ot > 1 ? g.result.ot + ' overtimes' : 'overtime') + '">F/' + (g.result.ot > 1 ? g.result.ot : '') + 'OT</span>' : '';
+      return '<div class="g-wp final ' + (won ? 'fav' : 'dog') + '" title="' + esc(tip) + '">' + (won ? 'W' : 'L') + ' ' + own + '-' + opp + ot + '</div>';
     }
     var wp = model.winProb(g);
     if (!wp) {
