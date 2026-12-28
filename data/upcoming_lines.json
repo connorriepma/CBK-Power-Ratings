@@ -8,7 +8,7 @@
     "Draft Kings": {
      "open": -38.5,
      "spread": -36.5,
-     "total": 150.5
+     "total": 151.5
     }
    }
   },
@@ -19,7 +19,7 @@
    "lines": {
     "Draft Kings": {
      "open": -16.5,
-     "spread": -16.5,
+     "spread": -18.5,
      "total": 153.5
     }
    }
@@ -31,7 +31,7 @@
    "lines": {
     "Draft Kings": {
      "open": -13.5,
-     "spread": -13.5,
+     "spread": -14.5,
      "total": 156.5
     }
    }
@@ -41,9 +41,14 @@
    "date": "2026-12-28",
    "home": "old-dominion",
    "lines": {
+    "Bovada": {
+     "open": -12.5,
+     "spread": -12.5,
+     "total": null
+    },
     "Draft Kings": {
      "open": -16.5,
-     "spread": -13.5,
+     "spread": -12.5,
      "total": 144.5
     }
    }
@@ -68,7 +73,7 @@
     "Draft Kings": {
      "open": -32.5,
      "spread": -30.5,
-     "total": 147.5
+     "total": 146.5
     }
    }
   },
@@ -80,7 +85,7 @@
     "Draft Kings": {
      "open": -33.5,
      "spread": -34.5,
-     "total": 142.5
+     "total": 141.5
     }
    }
   },
@@ -89,10 +94,15 @@
    "date": "2026-12-28",
    "home": "oklahoma",
    "lines": {
+    "Bovada": {
+     "open": -27.0,
+     "spread": -27.0,
+     "total": 143.0
+    },
     "Draft Kings": {
      "open": -24.5,
-     "spread": -26.5,
-     "total": 144.5
+     "spread": -27.5,
+     "total": 143.5
     }
    }
   },
@@ -101,6 +111,11 @@
    "date": "2026-12-28",
    "home": "lsu",
    "lines": {
+    "Bovada": {
+     "open": -21.0,
+     "spread": -21.0,
+     "total": 153.0
+    },
     "Draft Kings": {
      "open": -19.5,
      "spread": -20.5,
@@ -113,10 +128,15 @@
    "date": "2026-12-28",
    "home": "texas-tech",
    "lines": {
+    "Bovada": {
+     "open": -37.5,
+     "spread": -37.5,
+     "total": 132.5
+    },
     "Draft Kings": {
      "open": -36.5,
-     "spread": -36.5,
-     "total": 135.5
+     "spread": -37.5,
+     "total": 132.5
     }
    }
   },
@@ -125,9 +145,14 @@
    "date": "2026-12-28",
    "home": "tarleton-st",
    "lines": {
+    "Bovada": {
+     "open": -7.5,
+     "spread": -7.5,
+     "total": 142.5
+    },
     "Draft Kings": {
      "open": -8.5,
-     "spread": -7.5,
+     "spread": -6.5,
      "total": 143.5
     }
    }
@@ -176,10 +201,10 @@
     "Draft Kings": {
      "open": -9.5,
      "spread": -9.5,
-     "total": 149.5
+     "total": 148.5
     }
    }
   }
  },
- "updated": "2026-12-27T20:35:49Z"
+ "updated": "2026-12-28T06:05:41Z"
 }
