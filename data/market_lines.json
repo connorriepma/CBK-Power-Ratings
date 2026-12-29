@@ -36459,6 +36459,23 @@
    }
   }
  },
+ "2026-12-28_arizona_incarnate-word": {
+  "away": "incarnate-word",
+  "date": "2026-12-28",
+  "home": "arizona",
+  "lines": {
+   "Bovada": {
+    "open": -37.0,
+    "spread": -36.5,
+    "total": 153.0
+   },
+   "Draft Kings": {
+    "open": -38.5,
+    "spread": -36.5,
+    "total": 153.5
+   }
+  }
+ },
  "2026-12-28_campbell_mississippi-st": {
   "away": "campbell",
   "date": "2026-12-28",
