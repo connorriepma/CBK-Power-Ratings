@@ -988,5 +988,44 @@
   "modelLine": -3.5,
   "ts": "2026-12-27T01:38:00.000Z",
   "flag": "Syracuse has run 6.6 pts/game better than the model's lines (13 games)"
+ },
+ {
+  "id": "2026-12-29_south-carolina_south-carolina-st_south-carolina",
+  "gameId": "2026-12-29_south-carolina_south-carolina-st",
+  "date": "2026-12-29",
+  "home": "South Carolina",
+  "away": "South Carolina St",
+  "neutral": false,
+  "pick": "South Carolina",
+  "type": "spread",
+  "line": -24.5,
+  "modelLine": -28,
+  "ts": "2026-12-29T01:18:00.000Z"
+ },
+ {
+  "id": "2026-12-29_fresno-st_uc-irvine_fresno-st",
+  "gameId": "2026-12-29_fresno-st_uc-irvine",
+  "date": "2026-12-29",
+  "home": "UC Irvine",
+  "away": "Fresno St",
+  "neutral": false,
+  "pick": "Fresno St",
+  "type": "spread",
+  "line": 11.5,
+  "modelLine": 8,
+  "ts": "2026-12-29T01:18:00.000Z"
+ },
+ {
+  "id": "2026-12-29_evansville_illinois-st_evansville",
+  "gameId": "2026-12-29_evansville_illinois-st",
+  "date": "2026-12-29",
+  "home": "Evansville",
+  "away": "Illinois St",
+  "neutral": false,
+  "pick": "Evansville",
+  "type": "spread",
+  "line": 6.5,
+  "modelLine": 2.5,
+  "ts": "2026-12-29T01:18:00.000Z"
  }
 ]
