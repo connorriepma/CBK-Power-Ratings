@@ -1,4 +1,44 @@
 {
+ "2026-12-28_campbell_mississippi-st": {
+  "away": "campbell",
+  "date": "2026-12-28",
+  "home": "mississippi-st",
+  "lines": {
+   "Bovada": {
+    "open": -19.0,
+    "spread": -18.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -18.5,
+    "total": 152.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T00:14:16Z",
+  "start": "2026-12-29T00:30:00.000Z"
+ },
+ "2026-12-28_central-arkansas_stetson": {
+  "away": "stetson",
+  "date": "2026-12-28",
+  "home": "central-arkansas",
+  "lines": {
+   "Bovada": {
+    "open": -14.0,
+    "spread": -13.5,
+    "total": 156.5
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -13.5,
+    "total": 156.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T00:14:16Z",
+  "start": "2026-12-29T00:30:00.000Z"
+ },
  "2026-12-28_charleston-southern_old-dominion": {
   "away": "charleston-southern",
   "date": "2026-12-28",
@@ -18,5 +58,65 @@
   "phase": "post",
   "savedAt": "2026-12-28T22:31:54Z",
   "start": "2026-12-28T22:00:00.000Z"
+ },
+ "2026-12-28_gardner-webb_kentucky": {
+  "away": "gardner-webb",
+  "date": "2026-12-28",
+  "home": "kentucky",
+  "lines": {
+   "Bovada": {
+    "open": -30.0,
+    "spread": -30.0,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -29.5,
+    "total": 146.5
+   }
+  },
+  "phase": "post",
+  "savedAt": "2026-12-29T00:14:16Z",
+  "start": "2026-12-29T00:00:00.000Z"
+ },
+ "2026-12-28_jackson-st_ole-miss": {
+  "away": "jackson-st",
+  "date": "2026-12-28",
+  "home": "ole-miss",
+  "lines": {
+   "Bovada": {
+    "open": -33.5,
+    "spread": -33.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -33.5,
+    "total": 140.5
+   }
+  },
+  "phase": "post",
+  "savedAt": "2026-12-29T00:14:16Z",
+  "start": "2026-12-29T00:00:00.000Z"
+ },
+ "2026-12-28_mississippi-valley-st_texas-tech": {
+  "away": "mississippi-valley-st",
+  "date": "2026-12-28",
+  "home": "texas-tech",
+  "lines": {
+   "Bovada": {
+    "open": -37.5,
+    "spread": -37.5,
+    "total": 133.0
+   },
+   "Draft Kings": {
+    "open": -36.5,
+    "spread": -37.5,
+    "total": 133.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T00:14:16Z",
+  "start": "2026-12-29T00:30:00.000Z"
  }
 }
