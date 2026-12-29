@@ -36544,6 +36544,40 @@
    }
   }
  },
+ "2026-12-28_louisiana-monroe_oklahoma": {
+  "away": "louisiana-monroe",
+  "date": "2026-12-28",
+  "home": "oklahoma",
+  "lines": {
+   "Bovada": {
+    "open": -27.0,
+    "spread": -28.0,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -27.5,
+    "total": 143.5
+   }
+  }
+ },
+ "2026-12-28_lsu_washington-st": {
+  "away": "washington-st",
+  "date": "2026-12-28",
+  "home": "lsu",
+  "lines": {
+   "Bovada": {
+    "open": -21.0,
+    "spread": -19.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -19.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-28_mississippi-valley-st_texas-tech": {
   "away": "mississippi-valley-st",
   "date": "2026-12-28",
