@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T22:37:09Z",
+  "savedAt": "2026-12-29T22:52:08Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_coppin-st_umbc": {
@@ -51,7 +51,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T22:37:09Z",
+  "savedAt": "2026-12-29T22:52:08Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_delaware-st_rutgers": {
@@ -71,7 +71,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T22:37:09Z",
+  "savedAt": "2026-12-29T22:52:08Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_florida-st_syracuse": {
@@ -81,7 +81,7 @@
   "lines": {
    "Bovada": {
     "open": 2.0,
-    "spread": 2.0,
+    "spread": 1.5,
     "total": 152.5
    },
    "Draft Kings": {
@@ -91,7 +91,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T22:37:09Z",
+  "savedAt": "2026-12-29T22:52:08Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_florida_long-island": {
@@ -111,7 +111,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T22:37:09Z",
+  "savedAt": "2026-12-29T22:52:08Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_south-carolina_south-carolina-st": {
@@ -121,8 +121,8 @@
   "lines": {
    "Bovada": {
     "open": -24.5,
-    "spread": -25.5,
-    "total": 141.5
+    "spread": -26.0,
+    "total": 142.0
    },
    "Draft Kings": {
     "open": -24.5,
@@ -131,7 +131,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T22:37:09Z",
+  "savedAt": "2026-12-29T22:52:08Z",
   "start": "2026-12-29T23:00:00.000Z"
  }
 }
