@@ -36475,5 +36475,39 @@
     "total": 146.5
    }
   }
+ },
+ "2026-12-28_gardner-webb_kentucky": {
+  "away": "gardner-webb",
+  "date": "2026-12-28",
+  "home": "kentucky",
+  "lines": {
+   "Bovada": {
+    "open": -30.0,
+    "spread": -30.0,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -32.5,
+    "spread": -29.5,
+    "total": 146.5
+   }
+  }
+ },
+ "2026-12-28_jackson-st_ole-miss": {
+  "away": "jackson-st",
+  "date": "2026-12-28",
+  "home": "ole-miss",
+  "lines": {
+   "Bovada": {
+    "open": -33.5,
+    "spread": -33.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -33.5,
+    "total": 140.5
+   }
+  }
  }
 }
