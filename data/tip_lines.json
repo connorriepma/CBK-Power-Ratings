@@ -39,6 +39,21 @@
   "savedAt": "2026-12-29T22:52:23Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
+ "2026-12-29_columbia_ualbany": {
+  "away": "columbia",
+  "date": "2026-12-29",
+  "home": "ualbany",
+  "lines": {
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 7.5,
+    "total": 150.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T23:07:33Z",
+  "start": "2026-12-29T23:30:00.000Z"
+ },
  "2026-12-29_coppin-st_umbc": {
   "away": "coppin-st",
   "date": "2026-12-29",
@@ -113,6 +128,26 @@
   "phase": "pre",
   "savedAt": "2026-12-29T22:52:23Z",
   "start": "2026-12-29T23:00:00.000Z"
+ },
+ "2026-12-29_maryland_radford": {
+  "away": "radford",
+  "date": "2026-12-29",
+  "home": "maryland",
+  "lines": {
+   "Bovada": {
+    "open": -20.5,
+    "spread": -21.0,
+    "total": 143.0
+   },
+   "Draft Kings": {
+    "open": -20.5,
+    "spread": -21.5,
+    "total": 143.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T23:07:33Z",
+  "start": "2026-12-29T23:30:00.000Z"
  },
  "2026-12-29_south-carolina_south-carolina-st": {
   "away": "south-carolina-st",
