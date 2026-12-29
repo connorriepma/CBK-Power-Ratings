@@ -59,45 +59,25 @@
   "savedAt": "2026-12-29T00:29:20Z",
   "start": "2026-12-29T00:30:00.000Z"
  },
- "2026-12-28_gardner-webb_kentucky": {
-  "away": "gardner-webb",
+ "2026-12-28_cornell_washington": {
+  "away": "cornell",
   "date": "2026-12-28",
-  "home": "kentucky",
+  "home": "washington",
   "lines": {
    "Bovada": {
-    "open": -30.0,
-    "spread": -30.0,
-    "total": 146.5
+    "open": -15.0,
+    "spread": -16.5,
+    "total": 162.0
    },
    "Draft Kings": {
-    "open": -32.5,
-    "spread": -29.5,
-    "total": 146.5
+    "open": -12.5,
+    "spread": -16.5,
+    "total": 162.5
    }
   },
-  "phase": "post",
-  "savedAt": "2026-12-29T00:14:16Z",
-  "start": "2026-12-29T00:00:00.000Z"
- },
- "2026-12-28_jackson-st_ole-miss": {
-  "away": "jackson-st",
-  "date": "2026-12-28",
-  "home": "ole-miss",
-  "lines": {
-   "Bovada": {
-    "open": -33.5,
-    "spread": -33.5,
-    "total": 140.5
-   },
-   "Draft Kings": {
-    "open": -33.5,
-    "spread": -33.5,
-    "total": 140.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-29T00:14:16Z",
-  "start": "2026-12-29T00:00:00.000Z"
+  "phase": "pre",
+  "savedAt": "2026-12-29T02:30:26Z",
+  "start": "2026-12-29T03:00:00.000Z"
  },
  "2026-12-28_louisiana-monroe_oklahoma": {
   "away": "louisiana-monroe",
@@ -138,26 +118,6 @@
   "phase": "pre",
   "savedAt": "2026-12-29T00:59:41Z",
   "start": "2026-12-29T01:00:00.000Z"
- },
- "2026-12-28_mississippi-valley-st_texas-tech": {
-  "away": "mississippi-valley-st",
-  "date": "2026-12-28",
-  "home": "texas-tech",
-  "lines": {
-   "Bovada": {
-    "open": -37.5,
-    "spread": -37.5,
-    "total": 133.0
-   },
-   "Draft Kings": {
-    "open": -36.5,
-    "spread": -37.5,
-    "total": 133.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T00:29:20Z",
-  "start": "2026-12-29T00:30:00.000Z"
  },
  "2026-12-28_tarleton-st_west-florida": {
   "away": "west-florida",
