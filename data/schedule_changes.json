@@ -748,5 +748,10 @@
   "at": "2026-12-27T06:37:28Z",
   "change": "DATE 2027-02-23 Santa Clara @ San Francisco -> 2027-02-24",
   "type": "date"
+ },
+ {
+  "at": "2026-12-29T01:52:13Z",
+  "change": "POSTPONED 2026-12-28 Non D1 Opponent @ USC Upstate: removed, added to postponed list",
+  "type": "postpone"
  }
 ]
