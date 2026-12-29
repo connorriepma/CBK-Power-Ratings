@@ -36509,5 +36509,22 @@
     "total": 140.5
    }
   }
+ },
+ "2026-12-28_mississippi-valley-st_texas-tech": {
+  "away": "mississippi-valley-st",
+  "date": "2026-12-28",
+  "home": "texas-tech",
+  "lines": {
+   "Bovada": {
+    "open": -37.5,
+    "spread": -37.5,
+    "total": 133.0
+   },
+   "Draft Kings": {
+    "open": -36.5,
+    "spread": -37.5,
+    "total": 133.5
+   }
+  }
  }
 }
