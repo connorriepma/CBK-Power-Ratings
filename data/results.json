@@ -2788,6 +2788,7 @@
 {"date":"2026-12-28","home":"towson","away":"non-d1-opponent","neutral":false,"homeScore":72,"awayScore":68,"line":null,"ts":"2026-12-29T00:59:27.000Z"},
 {"date":"2026-12-28","home":"uc-davis","away":"non-d1-opponent","neutral":false,"homeScore":103,"awayScore":49,"line":null,"ts":"2026-12-29T04:00:31.000Z"},
 {"date":"2026-12-28","home":"unc-wilmington","away":"non-d1-opponent","neutral":false,"homeScore":101,"awayScore":54,"line":null,"ts":"2026-12-29T00:14:02.000Z"},
+{"date":"2026-12-28","home":"washington","away":"cornell","neutral":false,"homeScore":85,"awayScore":64,"line":-10.5,"ts":"2026-12-29T05:00:41.000Z"},
 {"date":"2026-12-28","home":"western-kentucky","away":"non-d1-opponent","neutral":false,"homeScore":91,"awayScore":68,"line":null,"ts":"2026-12-29T02:30:03.000Z"},
 {"date":"2026-12-28","home":"winthrop","away":"non-d1-opponent","neutral":false,"homeScore":104,"awayScore":84,"line":null,"ts":"2026-12-29T00:14:02.000Z"}
 ]
