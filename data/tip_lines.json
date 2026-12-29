@@ -1,142 +1,22 @@
 {
- "2026-12-28_arizona_incarnate-word": {
-  "away": "incarnate-word",
-  "date": "2026-12-28",
-  "home": "arizona",
+ "2026-12-29_clemson_virginia": {
+  "away": "virginia",
+  "date": "2026-12-29",
+  "home": "clemson",
   "lines": {
    "Bovada": {
-    "open": -37.0,
-    "spread": -36.5,
-    "total": 153.5
+    "open": 10.5,
+    "spread": 10.0,
+    "total": 139.0
    },
    "Draft Kings": {
-    "open": -38.5,
-    "spread": -36.5,
-    "total": 153.5
+    "open": 10.5,
+    "spread": 10.5,
+    "total": 139.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T01:45:01Z",
-  "start": "2026-12-29T02:00:00.000Z"
- },
- "2026-12-28_campbell_mississippi-st": {
-  "away": "campbell",
-  "date": "2026-12-28",
-  "home": "mississippi-st",
-  "lines": {
-   "Bovada": {
-    "open": -19.0,
-    "spread": -18.5,
-    "total": 152.5
-   },
-   "Draft Kings": {
-    "open": -16.5,
-    "spread": -18.5,
-    "total": 152.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T00:29:20Z",
-  "start": "2026-12-29T00:30:00.000Z"
- },
- "2026-12-28_central-arkansas_stetson": {
-  "away": "stetson",
-  "date": "2026-12-28",
-  "home": "central-arkansas",
-  "lines": {
-   "Bovada": {
-    "open": -14.0,
-    "spread": -13.5,
-    "total": 156.5
-   },
-   "Draft Kings": {
-    "open": -13.5,
-    "spread": -13.5,
-    "total": 156.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T00:29:20Z",
-  "start": "2026-12-29T00:30:00.000Z"
- },
- "2026-12-28_cornell_washington": {
-  "away": "cornell",
-  "date": "2026-12-28",
-  "home": "washington",
-  "lines": {
-   "Bovada": {
-    "open": -15.0,
-    "spread": -16.5,
-    "total": 162.0
-   },
-   "Draft Kings": {
-    "open": -12.5,
-    "spread": -16.5,
-    "total": 162.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T02:45:22Z",
-  "start": "2026-12-29T03:00:00.000Z"
- },
- "2026-12-28_louisiana-monroe_oklahoma": {
-  "away": "louisiana-monroe",
-  "date": "2026-12-28",
-  "home": "oklahoma",
-  "lines": {
-   "Bovada": {
-    "open": -27.0,
-    "spread": -28.0,
-    "total": 142.5
-   },
-   "Draft Kings": {
-    "open": -24.5,
-    "spread": -27.5,
-    "total": 143.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T00:59:41Z",
-  "start": "2026-12-29T01:00:00.000Z"
- },
- "2026-12-28_lsu_washington-st": {
-  "away": "washington-st",
-  "date": "2026-12-28",
-  "home": "lsu",
-  "lines": {
-   "Bovada": {
-    "open": -21.0,
-    "spread": -19.0,
-    "total": 151.0
-   },
-   "Draft Kings": {
-    "open": -19.5,
-    "spread": -19.5,
-    "total": 151.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T00:59:41Z",
-  "start": "2026-12-29T01:00:00.000Z"
- },
- "2026-12-28_tarleton-st_west-florida": {
-  "away": "west-florida",
-  "date": "2026-12-28",
-  "home": "tarleton-st",
-  "lines": {
-   "Bovada": {
-    "open": -7.5,
-    "spread": -7.5,
-    "total": 138.0
-   },
-   "Draft Kings": {
-    "open": -8.5,
-    "spread": -7.5,
-    "total": 138.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T00:59:41Z",
-  "start": "2026-12-29T01:00:00.000Z"
+  "savedAt": "2026-12-29T16:26:38Z",
+  "start": "2026-12-29T17:00:00.000Z"
  }
 }
