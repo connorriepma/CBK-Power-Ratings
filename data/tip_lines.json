@@ -87,7 +87,7 @@
    "Bovada": {
     "open": -27.0,
     "spread": -27.5,
-    "total": 143.5
+    "total": 142.5
    },
    "Draft Kings": {
     "open": -24.5,
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T00:29:20Z",
+  "savedAt": "2026-12-29T00:44:34Z",
   "start": "2026-12-29T01:00:00.000Z"
  },
  "2026-12-28_lsu_washington-st": {
@@ -116,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T00:29:20Z",
+  "savedAt": "2026-12-29T00:44:34Z",
   "start": "2026-12-29T01:00:00.000Z"
  },
  "2026-12-28_mississippi-valley-st_texas-tech": {
@@ -156,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T00:29:20Z",
+  "savedAt": "2026-12-29T00:44:34Z",
   "start": "2026-12-29T01:00:00.000Z"
  }
 }
