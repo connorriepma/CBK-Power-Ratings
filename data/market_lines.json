@@ -36527,6 +36527,23 @@
    }
   }
  },
+ "2026-12-28_cornell_washington": {
+  "away": "cornell",
+  "date": "2026-12-28",
+  "home": "washington",
+  "lines": {
+   "Bovada": {
+    "open": -15.0,
+    "spread": -16.5,
+    "total": 163.5
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -16.5,
+    "total": 162.5
+   }
+  }
+ },
  "2026-12-28_gardner-webb_kentucky": {
   "away": "gardner-webb",
   "date": "2026-12-28",
