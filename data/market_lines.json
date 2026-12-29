@@ -36594,5 +36594,22 @@
     "total": 133.5
    }
   }
+ },
+ "2026-12-28_tarleton-st_west-florida": {
+  "away": "west-florida",
+  "date": "2026-12-28",
+  "home": "tarleton-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -7.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -7.5,
+    "total": 138.5
+   }
+  }
  }
 }
