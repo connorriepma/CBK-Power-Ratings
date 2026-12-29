@@ -1,4 +1,24 @@
 {
+ "2026-12-29_bethune-cookman_cincinnati": {
+  "away": "bethune-cookman",
+  "date": "2026-12-29",
+  "home": "cincinnati",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -22.5,
+    "total": 147.0
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -22.5,
+    "total": 146.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T21:51:41Z",
+  "start": "2026-12-29T22:00:00.000Z"
+ },
  "2026-12-29_clemson_virginia": {
   "away": "virginia",
   "date": "2026-12-29",
