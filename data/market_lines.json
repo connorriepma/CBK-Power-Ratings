@@ -36458,5 +36458,22 @@
     "total": 140.5
    }
   }
+ },
+ "2026-12-28_charleston-southern_old-dominion": {
+  "away": "charleston-southern",
+  "date": "2026-12-28",
+  "home": "old-dominion",
+  "lines": {
+   "Bovada": {
+    "open": -12.5,
+    "spread": -11.0,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -11.5,
+    "total": 146.5
+   }
+  }
  }
 }
