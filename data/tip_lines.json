@@ -19,24 +19,119 @@
   "savedAt": "2026-12-29T21:51:41Z",
   "start": "2026-12-29T22:00:00.000Z"
  },
- "2026-12-29_clemson_virginia": {
-  "away": "virginia",
+ "2026-12-29_brown_maine": {
+  "away": "maine",
   "date": "2026-12-29",
-  "home": "clemson",
+  "home": "brown",
   "lines": {
    "Bovada": {
-    "open": 10.5,
-    "spread": 10.0,
-    "total": 139.0
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 134.5
    },
    "Draft Kings": {
-    "open": 10.5,
-    "spread": 10.5,
-    "total": 139.5
+    "open": -10.5,
+    "spread": -9.5,
+    "total": 134.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-29T16:26:38Z",
-  "start": "2026-12-29T17:00:00.000Z"
+  "savedAt": "2026-12-29T22:37:09Z",
+  "start": "2026-12-29T23:00:00.000Z"
+ },
+ "2026-12-29_coppin-st_umbc": {
+  "away": "coppin-st",
+  "date": "2026-12-29",
+  "home": "umbc",
+  "lines": {
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -7.5,
+    "total": 133.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T22:37:09Z",
+  "start": "2026-12-29T23:00:00.000Z"
+ },
+ "2026-12-29_delaware-st_rutgers": {
+  "away": "delaware-st",
+  "date": "2026-12-29",
+  "home": "rutgers",
+  "lines": {
+   "Bovada": {
+    "open": -27.5,
+    "spread": -29.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -29.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T22:37:09Z",
+  "start": "2026-12-29T23:00:00.000Z"
+ },
+ "2026-12-29_florida-st_syracuse": {
+  "away": "syracuse",
+  "date": "2026-12-29",
+  "home": "florida-st",
+  "lines": {
+   "Bovada": {
+    "open": 2.0,
+    "spread": 2.0,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 152.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T22:37:09Z",
+  "start": "2026-12-29T23:00:00.000Z"
+ },
+ "2026-12-29_florida_long-island": {
+  "away": "long-island",
+  "date": "2026-12-29",
+  "home": "florida",
+  "lines": {
+   "Bovada": {
+    "open": -40.5,
+    "spread": -40.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -38.5,
+    "spread": -40.5,
+    "total": 146.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T22:37:09Z",
+  "start": "2026-12-29T23:00:00.000Z"
+ },
+ "2026-12-29_south-carolina_south-carolina-st": {
+  "away": "south-carolina-st",
+  "date": "2026-12-29",
+  "home": "south-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -25.5,
+    "total": 141.5
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -25.5,
+    "total": 141.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-29T22:37:09Z",
+  "start": "2026-12-29T23:00:00.000Z"
  }
 }
