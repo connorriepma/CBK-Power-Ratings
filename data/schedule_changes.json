@@ -753,5 +753,10 @@
   "at": "2026-12-29T01:52:13Z",
   "change": "POSTPONED 2026-12-28 Non D1 Opponent @ USC Upstate: removed, added to postponed list",
   "type": "postpone"
+ },
+ {
+  "at": "2026-12-29T09:31:11Z",
+  "change": "DATE 2026-12-29 Akron @ UMass -> 2026-12-30",
+  "type": "date"
  }
 ]
