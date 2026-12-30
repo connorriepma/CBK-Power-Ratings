@@ -36959,6 +36959,23 @@
    }
   }
  },
+ "2026-12-29_iona_merrimack": {
+  "away": "iona",
+  "date": "2026-12-29",
+  "home": "merrimack",
+  "lines": {
+   "Bovada": {
+    "open": -4.0,
+    "spread": -4.0,
+    "total": 126.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -3.5,
+    "total": 127.5
+   }
+  }
+ },
  "2026-12-29_marist_mount-st-mary-s": {
   "away": "marist",
   "date": "2026-12-29",
