@@ -37350,6 +37350,23 @@
    }
   }
  },
+ "2026-12-29_nevada_south-dakota-st": {
+  "away": "south-dakota-st",
+  "date": "2026-12-29",
+  "home": "nevada",
+  "lines": {
+   "Bovada": {
+    "open": -19.5,
+    "spread": -17.5,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -17.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-29_norfolk-st_tennessee": {
   "away": "norfolk-st",
   "date": "2026-12-29",
@@ -37456,6 +37473,23 @@
     "open": 4.5,
     "spread": 7.5,
     "total": 141.5
+   }
+  }
+ },
+ "2026-12-29_san-francisco_yale": {
+  "away": "yale",
+  "date": "2026-12-29",
+  "home": "san-francisco",
+  "lines": {
+   "Bovada": {
+    "open": -6.0,
+    "spread": -6.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -5.5,
+    "total": 135.5
    }
   }
  },
