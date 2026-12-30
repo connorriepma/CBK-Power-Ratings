@@ -36731,6 +36731,23 @@
    }
   }
  },
+ "2026-12-29_chicago-st_northwestern": {
+  "away": "chicago-st",
+  "date": "2026-12-29",
+  "home": "northwestern",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": -13.5,
+    "spread": -15.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-29_clemson_virginia": {
   "away": "virginia",
   "date": "2026-12-29",
@@ -36976,6 +36993,23 @@
    }
   }
  },
+ "2026-12-29_kansas_lsu-new-orleans": {
+  "away": "lsu-new-orleans",
+  "date": "2026-12-29",
+  "home": "kansas",
+  "lines": {
+   "Bovada": {
+    "open": -37.5,
+    "spread": -37.0,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -37.5,
+    "spread": -37.5,
+    "total": 153.5
+   }
+  }
+ },
  "2026-12-29_marist_mount-st-mary-s": {
   "away": "marist",
   "date": "2026-12-29",
@@ -37010,6 +37044,23 @@
    }
   }
  },
+ "2026-12-29_minnesota_utsa": {
+  "away": "utsa",
+  "date": "2026-12-29",
+  "home": "minnesota",
+  "lines": {
+   "Bovada": {
+    "open": -21.5,
+    "spread": -22.5,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -22.5,
+    "spread": -22.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-29_norfolk-st_tennessee": {
   "away": "norfolk-st",
   "date": "2026-12-29",
@@ -37024,6 +37075,23 @@
     "open": -30.5,
     "spread": -29.5,
     "total": 138.5
+   }
+  }
+ },
+ "2026-12-29_northwestern-st_stephen-f-austin": {
+  "away": "northwestern-st",
+  "date": "2026-12-29",
+  "home": "stephen-f-austin",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -8.5,
+    "total": 137.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -8.5,
+    "total": 137.5
    }
   }
  },
