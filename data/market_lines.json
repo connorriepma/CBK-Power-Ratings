@@ -36646,6 +36646,23 @@
    }
   }
  },
+ "2026-12-29_bethune-cookman_cincinnati": {
+  "away": "bethune-cookman",
+  "date": "2026-12-29",
+  "home": "cincinnati",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -22.5,
+    "total": 147.0
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -22.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-29_bryant_harvard": {
   "away": "harvard",
   "date": "2026-12-29",
