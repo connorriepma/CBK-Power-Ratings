@@ -36663,6 +36663,23 @@
    }
   }
  },
+ "2026-12-29_arizona-st_southern-illinois": {
+  "away": "southern-illinois",
+  "date": "2026-12-29",
+  "home": "arizona-st",
+  "lines": {
+   "Bovada": {
+    "open": -17.5,
+    "spread": -18.5,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -16.5,
+    "spread": -18.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-29_arkansas_ut-rio-grande-valley": {
   "away": "ut-rio-grande-valley",
   "date": "2026-12-29",
@@ -37007,6 +37024,23 @@
     "open": -38.5,
     "spread": -40.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-29_fresno-st_uc-irvine": {
+  "away": "fresno-st",
+  "date": "2026-12-29",
+  "home": "uc-irvine",
+  "lines": {
+   "Bovada": {
+    "open": -11.0,
+    "spread": -12.0,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -11.5,
+    "total": 147.5
    }
   }
  },
