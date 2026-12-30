@@ -39,6 +39,26 @@
   "savedAt": "2026-12-30T00:54:04Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
+ "2026-12-29_auburn_morgan-st": {
+  "away": "morgan-st",
+  "date": "2026-12-29",
+  "home": "auburn",
+  "lines": {
+   "Bovada": {
+    "open": -39.5,
+    "spread": -41.0,
+    "total": 156.0
+   },
+   "Draft Kings": {
+    "open": -39.5,
+    "spread": -40.5,
+    "total": 155.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T01:08:53Z",
+  "start": "2026-12-30T01:30:00.000Z"
+ },
  "2026-12-29_baylor_mississippi-valley-st": {
   "away": "mississippi-valley-st",
   "date": "2026-12-29",
@@ -408,6 +428,26 @@
   "phase": "pre",
   "savedAt": "2026-12-30T00:54:04Z",
   "start": "2026-12-30T01:00:00.000Z"
+ },
+ "2026-12-29_iowa_south-dakota": {
+  "away": "south-dakota",
+  "date": "2026-12-29",
+  "home": "iowa",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -21.0,
+    "total": 132.0
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -21.5,
+    "total": 133.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T01:08:53Z",
+  "start": "2026-12-30T01:30:00.000Z"
  },
  "2026-12-29_kansas-st_omaha": {
   "away": "omaha",
