@@ -56,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T01:08:53Z",
+  "savedAt": "2026-12-30T01:23:58Z",
   "start": "2026-12-30T01:30:00.000Z"
  },
  "2026-12-29_baylor_mississippi-valley-st": {
@@ -98,26 +98,6 @@
   "phase": "pre",
   "savedAt": "2026-12-29T23:52:56Z",
   "start": "2026-12-30T00:00:00.000Z"
- },
- "2026-12-29_brown_maine": {
-  "away": "maine",
-  "date": "2026-12-29",
-  "home": "brown",
-  "lines": {
-   "Bovada": {
-    "open": -9.5,
-    "spread": -9.5,
-    "total": 134.5
-   },
-   "Draft Kings": {
-    "open": -10.5,
-    "spread": -9.5,
-    "total": 134.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T22:52:23Z",
-  "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_chicago-st_northwestern": {
   "away": "chicago-st",
@@ -173,21 +153,6 @@
   "phase": "pre",
   "savedAt": "2026-12-29T23:22:41Z",
   "start": "2026-12-29T23:30:00.000Z"
- },
- "2026-12-29_coppin-st_umbc": {
-  "away": "coppin-st",
-  "date": "2026-12-29",
-  "home": "umbc",
-  "lines": {
-   "Draft Kings": {
-    "open": -5.5,
-    "spread": -7.5,
-    "total": 133.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T22:52:23Z",
-  "start": "2026-12-29T23:00:00.000Z"
  },
  "2026-12-29_drake_indiana-st": {
   "away": "drake",
@@ -309,26 +274,6 @@
   "savedAt": "2026-12-29T22:52:23Z",
   "start": "2026-12-29T23:00:00.000Z"
  },
- "2026-12-29_florida_long-island": {
-  "away": "long-island",
-  "date": "2026-12-29",
-  "home": "florida",
-  "lines": {
-   "Bovada": {
-    "open": -40.5,
-    "spread": -40.5,
-    "total": 146.5
-   },
-   "Draft Kings": {
-    "open": -38.5,
-    "spread": -40.5,
-    "total": 146.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T22:52:23Z",
-  "start": "2026-12-29T23:00:00.000Z"
- },
  "2026-12-29_georgia_north-florida": {
   "away": "north-florida",
   "date": "2026-12-29",
@@ -436,8 +381,8 @@
   "lines": {
    "Bovada": {
     "open": -22.5,
-    "spread": -21.0,
-    "total": 132.0
+    "spread": -21.5,
+    "total": 133.0
    },
    "Draft Kings": {
     "open": -23.5,
@@ -446,7 +391,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T01:08:53Z",
+  "savedAt": "2026-12-30T01:23:58Z",
   "start": "2026-12-30T01:30:00.000Z"
  },
  "2026-12-29_kansas-st_omaha": {
