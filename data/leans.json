@@ -1027,5 +1027,45 @@
   "line": 6.5,
   "modelLine": 2.5,
   "ts": "2026-12-29T01:18:00.000Z"
+ },
+ {
+  "id": "2026-12-30_army_holy-cross_holy-cross",
+  "gameId": "2026-12-30_army_holy-cross",
+  "date": "2026-12-30",
+  "home": "Holy Cross",
+  "away": "Army",
+  "neutral": false,
+  "pick": "Holy Cross",
+  "type": "spread",
+  "line": 3.5,
+  "modelLine": -0.5,
+  "ts": "2026-12-30T02:28:00.000Z"
+ },
+ {
+  "id": "2026-12-30_boston-u_loyola-md_loyola-md",
+  "gameId": "2026-12-30_boston-u_loyola-md",
+  "date": "2026-12-30",
+  "home": "Loyola MD",
+  "away": "Boston U",
+  "neutral": false,
+  "pick": "Loyola MD",
+  "type": "spread",
+  "line": 11.5,
+  "modelLine": 8,
+  "ts": "2026-12-30T02:28:00.000Z",
+  "flag": "Boston U has run 6.6 pts/game better than the model's lines (12 games)"
+ },
+ {
+  "id": "2026-12-30_rhode-island_saint-joseph-s_rhode-island",
+  "gameId": "2026-12-30_rhode-island_saint-joseph-s",
+  "date": "2026-12-30",
+  "home": "Saint Joseph's",
+  "away": "Rhode Island",
+  "neutral": false,
+  "pick": "Rhode Island",
+  "type": "spread",
+  "line": 6.5,
+  "modelLine": 2.5,
+  "ts": "2026-12-30T02:28:00.000Z"
  }
 ]
