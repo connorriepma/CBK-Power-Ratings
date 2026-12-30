@@ -2867,5 +2867,13 @@
 {"date":"2026-12-29","home":"utep","away":"non-d1-opponent","neutral":false,"homeScore":107,"awayScore":61,"line":null,"ts":"2026-12-30T03:54:33.000Z"},
 {"date":"2026-12-29","home":"vanderbilt","away":"alcorn-st","neutral":false,"homeScore":106,"awayScore":71,"line":-40.5,"buy":4.0,"ts":"2026-12-30T03:09:21.000Z"},
 {"date":"2026-12-29","home":"vermont","away":"non-d1-opponent","neutral":false,"homeScore":78,"awayScore":53,"line":null,"ts":"2026-12-30T01:53:57.000Z"},
-{"date":"2026-12-29","home":"villanova","away":"fairleigh-dickinson","neutral":false,"homeScore":76,"awayScore":59,"line":-26.0,"buy":4.0,"ts":"2026-12-30T02:09:02.000Z"}
+{"date":"2026-12-29","home":"villanova","away":"fairleigh-dickinson","neutral":false,"homeScore":76,"awayScore":59,"line":-26.0,"buy":4.0,"ts":"2026-12-30T02:09:02.000Z"},
+{"date":"2026-12-30","home":"holy-cross","away":"army","neutral":false,"homeScore":56,"awayScore":75,"line":-0.5,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"loyola-md","away":"boston-u","neutral":false,"homeScore":70,"awayScore":77,"line":8.0,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"michigan","away":"toledo","neutral":false,"homeScore":86,"awayScore":61,"line":-18.0,"buy":1.67,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"nebraska","away":"new-haven","neutral":false,"homeScore":93,"awayScore":53,"line":-37.0,"buy":4.0,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"notre-dame","away":"stanford","neutral":false,"homeScore":60,"awayScore":49,"line":-4.0,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"rice","away":"temple","neutral":false,"homeScore":60,"awayScore":59,"line":-1.5,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"western-carolina","away":"chattanooga","neutral":false,"homeScore":73,"awayScore":72,"line":-4.0,"ts":"2026-12-30T21:28:20.000Z"},
+{"date":"2026-12-30","home":"western-illinois","away":"non-d1-opponent","neutral":false,"homeScore":104,"awayScore":76,"line":null,"ts":"2026-12-30T21:28:20.000Z"}
 ]
