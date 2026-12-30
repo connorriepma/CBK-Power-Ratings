@@ -37311,6 +37311,23 @@
    }
   }
  },
+ "2026-12-29_pacific_utah-st": {
+  "away": "pacific",
+  "date": "2026-12-29",
+  "home": "utah-st",
+  "lines": {
+   "Bovada": {
+    "open": -22.0,
+    "spread": -22.0,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": -21.5,
+    "spread": -21.5,
+    "total": 155.5
+   }
+  }
+ },
  "2026-12-29_prairie-view-a-m_texas-a-m": {
   "away": "prairie-view-a-m",
   "date": "2026-12-29",
