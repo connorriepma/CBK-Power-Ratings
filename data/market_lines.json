@@ -36646,6 +36646,23 @@
    }
   }
  },
+ "2026-12-29_air-force_utah": {
+  "away": "air-force",
+  "date": "2026-12-29",
+  "home": "utah",
+  "lines": {
+   "Bovada": {
+    "open": -12.5,
+    "spread": -11.5,
+    "total": 163.0
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 162.5
+   }
+  }
+ },
  "2026-12-29_alabama_samford": {
   "away": "samford",
   "date": "2026-12-29",
@@ -37490,6 +37507,23 @@
     "open": 4.5,
     "spread": 7.5,
     "total": 141.5
+   }
+  }
+ },
+ "2026-12-29_san-diego-st_ucla": {
+  "away": "san-diego-st",
+  "date": "2026-12-29",
+  "home": "ucla",
+  "lines": {
+   "Bovada": {
+    "open": -9.0,
+    "spread": -9.0,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 146.5
    }
   }
  },
