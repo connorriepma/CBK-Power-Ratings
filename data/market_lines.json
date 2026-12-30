@@ -36760,6 +36760,23 @@
    }
   }
  },
+ "2026-12-29_florida-st_syracuse": {
+  "away": "syracuse",
+  "date": "2026-12-29",
+  "home": "florida-st",
+  "lines": {
+   "Bovada": {
+    "open": 2.0,
+    "spread": 1.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 152.5
+   }
+  }
+ },
  "2026-12-29_florida_long-island": {
   "away": "long-island",
   "date": "2026-12-29",
@@ -36808,6 +36825,23 @@
     "open": -36.5,
     "spread": -33.5,
     "total": 138.5
+   }
+  }
+ },
+ "2026-12-29_south-carolina_south-carolina-st": {
+  "away": "south-carolina-st",
+  "date": "2026-12-29",
+  "home": "south-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -24.5,
+    "spread": -26.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": -24.5,
+    "spread": -25.5,
+    "total": 142.5
    }
   }
  }
