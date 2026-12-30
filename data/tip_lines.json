@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_arkansas_ut-rio-grande-valley": {
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_baylor_mississippi-valley-st": {
@@ -116,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_colorado_denver": {
@@ -136,7 +136,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_columbia_ualbany": {
@@ -163,26 +163,6 @@
     "open": -5.5,
     "spread": -7.5,
     "total": 133.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T22:52:23Z",
-  "start": "2026-12-29T23:00:00.000Z"
- },
- "2026-12-29_delaware-st_rutgers": {
-  "away": "delaware-st",
-  "date": "2026-12-29",
-  "home": "rutgers",
-  "lines": {
-   "Bovada": {
-    "open": -27.5,
-    "spread": -29.0,
-    "total": 150.0
-   },
-   "Draft Kings": {
-    "open": -27.5,
-    "spread": -29.5,
-    "total": 149.5
    }
   },
   "phase": "pre",
@@ -226,7 +206,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_evansville_illinois-st": {
@@ -246,7 +226,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_fairfield_siena": {
@@ -366,7 +346,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_illinois_seattle": {
@@ -426,7 +406,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_kansas-st_omaha": {
@@ -446,7 +426,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_kansas_lsu-new-orleans": {
@@ -466,7 +446,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_marist_mount-st-mary-s": {
@@ -526,7 +506,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_michigan-st_penn": {
@@ -546,7 +526,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_minnesota_utsa": {
@@ -566,7 +546,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_norfolk-st_tennessee": {
@@ -621,7 +601,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_prairie-view-a-m_texas-a-m": {
@@ -641,7 +621,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T00:38:34Z",
+  "savedAt": "2026-12-30T00:53:37Z",
   "start": "2026-12-30T01:00:00.000Z"
  },
  "2026-12-29_quinnipiac_rider": {
