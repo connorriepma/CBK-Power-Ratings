@@ -36714,6 +36714,23 @@
    }
   }
  },
+ "2026-12-29_delaware-st_rutgers": {
+  "away": "delaware-st",
+  "date": "2026-12-29",
+  "home": "rutgers",
+  "lines": {
+   "Bovada": {
+    "open": -27.5,
+    "spread": -28.5,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -27.5,
+    "spread": -29.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-29_houston-christian_oklahoma-st": {
   "away": "houston-christian",
   "date": "2026-12-29",
