@@ -1,4 +1,24 @@
 {
+ "2026-12-30_american_lehigh": {
+  "away": "american",
+  "date": "2026-12-30",
+  "home": "lehigh",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 2.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 2.5,
+    "total": 142.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T21:28:33Z",
+  "start": "2026-12-30T21:30:00.000Z"
+ },
  "2026-12-30_army_holy-cross": {
   "away": "army",
   "date": "2026-12-30",
@@ -39,6 +59,26 @@
   "savedAt": "2026-12-30T18:53:31Z",
   "start": "2026-12-30T19:00:00.000Z"
  },
+ "2026-12-30_california_north-carolina": {
+  "away": "california",
+  "date": "2026-12-30",
+  "home": "north-carolina",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 156.0
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 156.5
+   }
+  },
+  "phase": "post",
+  "savedAt": "2026-12-30T21:28:33Z",
+  "start": "2026-12-30T21:00:00.000Z"
+ },
  "2026-12-30_chattanooga_western-carolina": {
   "away": "chattanooga",
   "date": "2026-12-30",
@@ -58,6 +98,46 @@
   "phase": "post",
   "savedAt": "2026-12-30T18:53:31Z",
   "start": "2026-12-30T18:00:00.000Z"
+ },
+ "2026-12-30_depaul_seton-hall": {
+  "away": "seton-hall",
+  "date": "2026-12-30",
+  "home": "depaul",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -5.0,
+    "total": 129.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -5.5,
+    "total": 128.5
+   }
+  },
+  "phase": "post",
+  "savedAt": "2026-12-30T21:28:33Z",
+  "start": "2026-12-30T21:00:00.000Z"
+ },
+ "2026-12-30_lafayette_navy": {
+  "away": "lafayette",
+  "date": "2026-12-30",
+  "home": "navy",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.0,
+    "total": 133.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 133.5
+   }
+  },
+  "phase": "post",
+  "savedAt": "2026-12-30T21:28:33Z",
+  "start": "2026-12-30T21:00:00.000Z"
  },
  "2026-12-30_michigan_toledo": {
   "away": "toledo",
@@ -118,6 +198,26 @@
   "phase": "pre",
   "savedAt": "2026-12-30T18:53:31Z",
   "start": "2026-12-30T19:00:00.000Z"
+ },
+ "2026-12-30_ohio-st_oregon": {
+  "away": "oregon",
+  "date": "2026-12-30",
+  "home": "ohio-st",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 160.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 160.5
+   }
+  },
+  "phase": "post",
+  "savedAt": "2026-12-30T21:28:33Z",
+  "start": "2026-12-30T21:00:00.000Z"
  },
  "2026-12-30_rice_temple": {
   "away": "temple",
