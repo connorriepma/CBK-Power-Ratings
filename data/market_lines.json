@@ -36680,6 +36680,23 @@
    }
   }
  },
+ "2026-12-29_auburn_morgan-st": {
+  "away": "morgan-st",
+  "date": "2026-12-29",
+  "home": "auburn",
+  "lines": {
+   "Bovada": {
+    "open": -39.5,
+    "spread": -40.0,
+    "total": 156.0
+   },
+   "Draft Kings": {
+    "open": -39.5,
+    "spread": -40.5,
+    "total": 155.5
+   }
+  }
+ },
  "2026-12-29_baylor_mississippi-valley-st": {
   "away": "mississippi-valley-st",
   "date": "2026-12-29",
@@ -37044,6 +37061,23 @@
    }
   }
  },
+ "2026-12-29_illinois-chicago_murray-st": {
+  "away": "illinois-chicago",
+  "date": "2026-12-29",
+  "home": "murray-st",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -12.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -11.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-29_illinois_seattle": {
   "away": "seattle",
   "date": "2026-12-29",
@@ -37092,6 +37126,23 @@
     "open": -36.5,
     "spread": -36.5,
     "total": 136.5
+   }
+  }
+ },
+ "2026-12-29_iowa_south-dakota": {
+  "away": "south-dakota",
+  "date": "2026-12-29",
+  "home": "iowa",
+  "lines": {
+   "Bovada": {
+    "open": -22.5,
+    "spread": -21.0,
+    "total": 132.5
+   },
+   "Draft Kings": {
+    "open": -23.5,
+    "spread": -21.5,
+    "total": 133.5
    }
   }
  },
@@ -37160,6 +37211,23 @@
     "open": -20.5,
     "spread": -21.5,
     "total": 143.5
+   }
+  }
+ },
+ "2026-12-29_miami_nc-state": {
+  "away": "nc-state",
+  "date": "2026-12-29",
+  "home": "miami",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -8.5,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -8.5,
+    "total": 150.5
    }
   }
  },
