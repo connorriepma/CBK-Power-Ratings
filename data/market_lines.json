@@ -36663,6 +36663,23 @@
    }
   }
  },
+ "2026-12-29_brown_maine": {
+  "away": "maine",
+  "date": "2026-12-29",
+  "home": "brown",
+  "lines": {
+   "Bovada": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 134.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -9.5,
+    "total": 134.5
+   }
+  }
+ },
  "2026-12-29_bryant_harvard": {
   "away": "harvard",
   "date": "2026-12-29",
@@ -36697,6 +36714,18 @@
    }
   }
  },
+ "2026-12-29_coppin-st_umbc": {
+  "away": "coppin-st",
+  "date": "2026-12-29",
+  "home": "umbc",
+  "lines": {
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -7.5,
+    "total": 133.5
+   }
+  }
+ },
  "2026-12-29_dartmouth_stonehill": {
   "away": "stonehill",
   "date": "2026-12-29",
@@ -36728,6 +36757,23 @@
     "open": -27.5,
     "spread": -29.5,
     "total": 149.5
+   }
+  }
+ },
+ "2026-12-29_florida_long-island": {
+  "away": "long-island",
+  "date": "2026-12-29",
+  "home": "florida",
+  "lines": {
+   "Bovada": {
+    "open": -40.5,
+    "spread": -40.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": -38.5,
+    "spread": -40.5,
+    "total": 146.5
    }
   }
  },
