@@ -39,26 +39,6 @@
   "savedAt": "2026-12-29T23:52:56Z",
   "start": "2026-12-30T00:00:00.000Z"
  },
- "2026-12-29_bethune-cookman_cincinnati": {
-  "away": "bethune-cookman",
-  "date": "2026-12-29",
-  "home": "cincinnati",
-  "lines": {
-   "Bovada": {
-    "open": -24.5,
-    "spread": -22.5,
-    "total": 147.0
-   },
-   "Draft Kings": {
-    "open": -24.5,
-    "spread": -22.5,
-    "total": 146.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-29T21:51:41Z",
-  "start": "2026-12-29T22:00:00.000Z"
- },
  "2026-12-29_brown_maine": {
   "away": "maine",
   "date": "2026-12-29",
@@ -348,6 +328,26 @@
   "phase": "pre",
   "savedAt": "2026-12-29T23:52:56Z",
   "start": "2026-12-30T00:00:00.000Z"
+ },
+ "2026-12-29_northwestern-st_stephen-f-austin": {
+  "away": "northwestern-st",
+  "date": "2026-12-29",
+  "home": "stephen-f-austin",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -8.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -8.5,
+    "total": 137.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T00:08:11Z",
+  "start": "2026-12-30T00:30:00.000Z"
  },
  "2026-12-29_quinnipiac_rider": {
   "away": "quinnipiac",
