@@ -7,7 +7,7 @@
    "Bovada": {
     "open": 3.5,
     "spread": 3.5,
-    "total": 158.5
+    "total": 158.0
    },
    "Draft Kings": {
     "open": 3.5,
@@ -16,7 +16,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_american_lehigh": {
@@ -87,7 +87,7 @@
    "Bovada": {
     "open": -1.0,
     "spread": -1.0,
-    "total": 154.5
+    "total": 155.0
    },
    "Draft Kings": {
     "open": 1.5,
@@ -96,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_furman_vmi": {
@@ -116,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_lafayette_navy": {
@@ -156,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_ohio-st_oregon": {
@@ -187,7 +187,7 @@
    "Bovada": {
     "open": 4.0,
     "spread": 3.0,
-    "total": 156.0
+    "total": 155.5
    },
    "Draft Kings": {
     "open": 3.5,
@@ -196,7 +196,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_purdue_usc": {
@@ -206,8 +206,8 @@
   "lines": {
    "Bovada": {
     "open": -2.5,
-    "spread": -3.0,
-    "total": 144.5
+    "spread": -2.5,
+    "total": 145.0
    },
    "Draft Kings": {
     "open": -2.5,
@@ -216,7 +216,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_tennessee-tech_wofford": {
@@ -236,7 +236,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:29:50Z",
+  "savedAt": "2026-12-30T22:44:27Z",
   "start": "2026-12-30T23:00:00.000Z"
  }
 }
