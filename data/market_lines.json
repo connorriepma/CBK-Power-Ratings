@@ -36959,6 +36959,23 @@
    }
   }
  },
+ "2026-12-29_marist_mount-st-mary-s": {
+  "away": "marist",
+  "date": "2026-12-29",
+  "home": "mount-st-mary-s",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": 2.5,
+    "total": 128.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 128.5
+   }
+  }
+ },
  "2026-12-29_maryland_radford": {
   "away": "radford",
   "date": "2026-12-29",
