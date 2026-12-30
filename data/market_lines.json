@@ -37561,6 +37561,23 @@
    }
   }
  },
+ "2026-12-30_american_lehigh": {
+  "away": "american",
+  "date": "2026-12-30",
+  "home": "lehigh",
+  "lines": {
+   "Bovada": {
+    "open": 2.5,
+    "spread": 2.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 2.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-30_army_holy-cross": {
   "away": "army",
   "date": "2026-12-30",
