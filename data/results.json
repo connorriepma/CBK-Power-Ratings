@@ -2830,6 +2830,7 @@
 {"date":"2026-12-29","home":"minnesota","away":"utsa","neutral":false,"homeScore":91,"awayScore":56,"line":-26.5,"buy":4.0,"ts":"2026-12-30T02:54:17.000Z"},
 {"date":"2026-12-29","home":"mount-st-mary-s","away":"marist","neutral":false,"homeScore":71,"awayScore":66,"line":1.5,"ts":"2026-12-30T02:24:07.000Z"},
 {"date":"2026-12-29","home":"murray-st","away":"illinois-chicago","neutral":false,"homeScore":102,"awayScore":64,"line":-10.5,"ts":"2026-12-30T03:24:26.000Z"},
+{"date":"2026-12-29","home":"new-mexico","away":"non-d1-opponent","neutral":false,"homeScore":120,"awayScore":58,"line":null,"ts":"2026-12-30T03:54:33.000Z"},
 {"date":"2026-12-29","home":"nicholls","away":"non-d1-opponent","neutral":false,"homeScore":107,"awayScore":81,"line":null,"ts":"2026-12-30T01:23:47.000Z"},
 {"date":"2026-12-29","home":"njit","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":70,"line":null,"ts":"2026-12-29T21:51:26.000Z"},
 {"date":"2026-12-29","home":"northwestern","away":"chicago-st","neutral":false,"homeScore":83,"awayScore":62,"line":-17.0,"buy":1.1,"ts":"2026-12-30T02:54:17.000Z"},
@@ -2851,6 +2852,8 @@
 {"date":"2026-12-29","home":"umbc","away":"coppin-st","neutral":false,"homeScore":63,"awayScore":75,"line":-6.0,"ts":"2026-12-30T01:08:42.000Z"},
 {"date":"2026-12-29","home":"unc-asheville","away":"non-d1-opponent","neutral":false,"homeScore":111,"awayScore":48,"line":null,"ts":"2026-12-29T21:51:26.000Z"},
 {"date":"2026-12-29","home":"unlv","away":"non-d1-opponent","neutral":false,"homeScore":88,"awayScore":62,"line":null,"ts":"2026-12-30T01:53:57.000Z"},
+{"date":"2026-12-29","home":"utah-st","away":"pacific","neutral":false,"homeScore":81,"awayScore":53,"line":-17.0,"ts":"2026-12-30T03:54:33.000Z"},
+{"date":"2026-12-29","home":"utep","away":"non-d1-opponent","neutral":false,"homeScore":107,"awayScore":61,"line":null,"ts":"2026-12-30T03:54:33.000Z"},
 {"date":"2026-12-29","home":"vanderbilt","away":"alcorn-st","neutral":false,"homeScore":106,"awayScore":71,"line":-40.5,"buy":4.0,"ts":"2026-12-30T03:09:21.000Z"},
 {"date":"2026-12-29","home":"vermont","away":"non-d1-opponent","neutral":false,"homeScore":78,"awayScore":53,"line":null,"ts":"2026-12-30T01:53:57.000Z"},
 {"date":"2026-12-29","home":"villanova","away":"fairleigh-dickinson","neutral":false,"homeScore":76,"awayScore":59,"line":-26.0,"buy":4.0,"ts":"2026-12-30T02:09:02.000Z"}
