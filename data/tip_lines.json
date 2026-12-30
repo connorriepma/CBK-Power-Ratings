@@ -19,26 +19,6 @@
   "savedAt": "2026-12-30T22:59:45Z",
   "start": "2026-12-30T23:00:00.000Z"
  },
- "2026-12-30_american_lehigh": {
-  "away": "american",
-  "date": "2026-12-30",
-  "home": "lehigh",
-  "lines": {
-   "Bovada": {
-    "open": 2.5,
-    "spread": 2.5,
-    "total": 142.5
-   },
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 2.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T21:28:33Z",
-  "start": "2026-12-30T21:30:00.000Z"
- },
  "2026-12-30_bucknell_colgate": {
   "away": "colgate",
   "date": "2026-12-30",
@@ -56,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_cleveland-st_wright-st": {
@@ -76,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_davidson_duquesne": {
@@ -96,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_dayton_la-salle": {
@@ -116,7 +96,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_detroit-mercy_milwaukee": {
@@ -136,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_east-tennessee-st_mercer": {
@@ -176,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_furman_vmi": {
@@ -216,7 +196,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_green-bay_oakland": {
@@ -236,7 +216,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_iu-indy_northern-kentucky": {
@@ -256,7 +236,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_northern-illinois_youngstown-st": {
@@ -311,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_purdue_usc": {
@@ -351,7 +331,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_tennessee-tech_wofford": {
@@ -391,7 +371,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T23:29:55Z",
+  "savedAt": "2026-12-30T23:30:17Z",
   "start": "2026-12-31T00:00:00.000Z"
  }
 }
