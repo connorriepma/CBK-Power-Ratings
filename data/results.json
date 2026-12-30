@@ -2795,6 +2795,7 @@
 {"date":"2026-12-29","home":"bowling-green","away":"non-d1-opponent","neutral":false,"homeScore":99,"awayScore":57,"line":null,"ts":"2026-12-30T01:08:42.000Z"},
 {"date":"2026-12-29","home":"brown","away":"maine","neutral":false,"homeScore":62,"awayScore":46,"line":-8.5,"ts":"2026-12-30T01:08:42.000Z"},
 {"date":"2026-12-29","home":"bryant","away":"harvard","neutral":false,"homeScore":51,"awayScore":75,"line":2.5,"ts":"2026-12-29T21:51:26.000Z"},
+{"date":"2026-12-29","home":"central-connecticut","away":"non-d1-opponent","neutral":false,"homeScore":91,"awayScore":54,"line":null,"ts":"2026-12-30T01:53:57.000Z"},
 {"date":"2026-12-29","home":"central-michigan","away":"non-d1-opponent","neutral":false,"homeScore":92,"awayScore":75,"line":null,"ts":"2026-12-29T22:51:56.000Z"},
 {"date":"2026-12-29","home":"cincinnati","away":"bethune-cookman","neutral":false,"homeScore":94,"awayScore":59,"line":-24.5,"buy":4.0,"ts":"2026-12-30T00:07:45.000Z"},
 {"date":"2026-12-29","home":"clemson","away":"virginia","neutral":false,"homeScore":65,"awayScore":74,"line":8.5,"ts":"2026-12-29T21:51:26.000Z"},
@@ -2805,6 +2806,7 @@
 {"date":"2026-12-29","home":"houston","away":"texas-a-m-cc","neutral":false,"homeScore":95,"awayScore":58,"line":-29.0,"buy":4.0,"ts":"2026-12-29T21:51:26.000Z"},
 {"date":"2026-12-29","home":"le-moyne","away":"non-d1-opponent","neutral":false,"homeScore":125,"awayScore":51,"line":null,"ts":"2026-12-30T01:38:52.000Z"},
 {"date":"2026-12-29","home":"maryland","away":"radford","neutral":false,"homeScore":70,"awayScore":53,"line":-17.5,"buy":1.33,"ts":"2026-12-30T01:38:52.000Z"},
+{"date":"2026-12-29","home":"miami-oh","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":61,"line":null,"ts":"2026-12-30T01:53:57.000Z"},
 {"date":"2026-12-29","home":"nicholls","away":"non-d1-opponent","neutral":false,"homeScore":107,"awayScore":81,"line":null,"ts":"2026-12-30T01:23:47.000Z"},
 {"date":"2026-12-29","home":"njit","away":"non-d1-opponent","neutral":false,"homeScore":102,"awayScore":70,"line":null,"ts":"2026-12-29T21:51:26.000Z"},
 {"date":"2026-12-29","home":"ohio","away":"non-d1-opponent","neutral":false,"homeScore":109,"awayScore":63,"line":null,"ts":"2026-12-29T21:51:26.000Z"},
@@ -2815,5 +2817,7 @@
 {"date":"2026-12-29","home":"ualbany","away":"columbia","neutral":false,"homeScore":75,"awayScore":80,"line":10.5,"ts":"2026-12-30T01:38:52.000Z"},
 {"date":"2026-12-29","home":"umass-lowell","away":"non-d1-opponent","neutral":false,"homeScore":85,"awayScore":52,"line":null,"ts":"2026-12-29T21:51:26.000Z"},
 {"date":"2026-12-29","home":"umbc","away":"coppin-st","neutral":false,"homeScore":63,"awayScore":75,"line":-6.0,"ts":"2026-12-30T01:08:42.000Z"},
-{"date":"2026-12-29","home":"unc-asheville","away":"non-d1-opponent","neutral":false,"homeScore":111,"awayScore":48,"line":null,"ts":"2026-12-29T21:51:26.000Z"}
+{"date":"2026-12-29","home":"unc-asheville","away":"non-d1-opponent","neutral":false,"homeScore":111,"awayScore":48,"line":null,"ts":"2026-12-29T21:51:26.000Z"},
+{"date":"2026-12-29","home":"unlv","away":"non-d1-opponent","neutral":false,"homeScore":88,"awayScore":62,"line":null,"ts":"2026-12-30T01:53:57.000Z"},
+{"date":"2026-12-29","home":"vermont","away":"non-d1-opponent","neutral":false,"homeScore":78,"awayScore":53,"line":null,"ts":"2026-12-30T01:53:57.000Z"}
 ]
