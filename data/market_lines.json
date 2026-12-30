@@ -36765,6 +36765,40 @@
    }
   }
  },
+ "2026-12-29_boise-st_lamar": {
+  "away": "lamar",
+  "date": "2026-12-29",
+  "home": "boise-st",
+  "lines": {
+   "Bovada": {
+    "open": -18.5,
+    "spread": -19.5,
+    "total": 169.5
+   },
+   "Draft Kings": {
+    "open": -18.5,
+    "spread": -19.5,
+    "total": 169.5
+   }
+  }
+ },
+ "2026-12-29_bradley_valparaiso": {
+  "away": "valparaiso",
+  "date": "2026-12-29",
+  "home": "bradley",
+  "lines": {
+   "Bovada": {
+    "open": 4.5,
+    "spread": 5.5,
+    "total": 139.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 5.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-29_brown_maine": {
   "away": "maine",
   "date": "2026-12-29",
