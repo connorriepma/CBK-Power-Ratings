@@ -1,4 +1,24 @@
 {
+ "2026-12-30_akron_umass": {
+  "away": "akron",
+  "date": "2026-12-30",
+  "home": "umass",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 158.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 158.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
+ },
  "2026-12-30_american_lehigh": {
   "away": "american",
   "date": "2026-12-30",
@@ -18,46 +38,6 @@
   "phase": "pre",
   "savedAt": "2026-12-30T21:28:33Z",
   "start": "2026-12-30T21:30:00.000Z"
- },
- "2026-12-30_army_holy-cross": {
-  "away": "army",
-  "date": "2026-12-30",
-  "home": "holy-cross",
-  "lines": {
-   "Bovada": {
-    "open": 3.5,
-    "spread": 1.5,
-    "total": 142.5
-   },
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 1.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T19:00:00.000Z"
- },
- "2026-12-30_boston-u_loyola-md": {
-  "away": "boston-u",
-  "date": "2026-12-30",
-  "home": "loyola-md",
-  "lines": {
-   "Bovada": {
-    "open": 10.5,
-    "spread": 9.5,
-    "total": 140.0
-   },
-   "Draft Kings": {
-    "open": 10.5,
-    "spread": 9.5,
-    "total": 139.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T19:00:00.000Z"
  },
  "2026-12-30_california_north-carolina": {
   "away": "california",
@@ -79,26 +59,6 @@
   "savedAt": "2026-12-30T21:28:33Z",
   "start": "2026-12-30T21:00:00.000Z"
  },
- "2026-12-30_chattanooga_western-carolina": {
-  "away": "chattanooga",
-  "date": "2026-12-30",
-  "home": "western-carolina",
-  "lines": {
-   "Bovada": {
-    "open": -2.5,
-    "spread": -2.5,
-    "total": 149.0
-   },
-   "Draft Kings": {
-    "open": -3.5,
-    "spread": -2.5,
-    "total": 149.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T18:00:00.000Z"
- },
  "2026-12-30_depaul_seton-hall": {
   "away": "seton-hall",
   "date": "2026-12-30",
@@ -118,6 +78,46 @@
   "phase": "post",
   "savedAt": "2026-12-30T21:28:33Z",
   "start": "2026-12-30T21:00:00.000Z"
+ },
+ "2026-12-30_east-tennessee-st_mercer": {
+  "away": "east-tennessee-st",
+  "date": "2026-12-30",
+  "home": "mercer",
+  "lines": {
+   "Bovada": {
+    "open": -1.0,
+    "spread": -1.0,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 155.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
+ },
+ "2026-12-30_furman_vmi": {
+  "away": "furman",
+  "date": "2026-12-30",
+  "home": "vmi",
+  "lines": {
+   "Bovada": {
+    "open": 7.0,
+    "spread": 6.5,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": 7.5,
+    "spread": 6.5,
+    "total": 154.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_lafayette_navy": {
   "away": "lafayette",
@@ -139,65 +139,25 @@
   "savedAt": "2026-12-30T21:28:33Z",
   "start": "2026-12-30T21:00:00.000Z"
  },
- "2026-12-30_michigan_toledo": {
-  "away": "toledo",
+ "2026-12-30_northern-illinois_youngstown-st": {
+  "away": "northern-illinois",
   "date": "2026-12-30",
-  "home": "michigan",
+  "home": "youngstown-st",
   "lines": {
    "Bovada": {
-    "open": -24.0,
-    "spread": -24.5,
-    "total": 168.0
+    "open": 1.0,
+    "spread": 2.5,
+    "total": 146.5
    },
    "Draft Kings": {
-    "open": -23.5,
-    "spread": -24.5,
-    "total": 168.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T17:00:00.000Z"
- },
- "2026-12-30_nebraska_new-haven": {
-  "away": "new-haven",
-  "date": "2026-12-30",
-  "home": "nebraska",
-  "lines": {
-   "Bovada": {
-    "open": -38.5,
-    "spread": -37.5,
-    "total": 139.5
-   },
-   "Draft Kings": {
-    "open": -38.5,
-    "spread": -37.5,
-    "total": 139.5
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 146.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T19:00:00.000Z"
- },
- "2026-12-30_notre-dame_stanford": {
-  "away": "stanford",
-  "date": "2026-12-30",
-  "home": "notre-dame",
-  "lines": {
-   "Bovada": {
-    "open": -6.0,
-    "spread": -6.0,
-    "total": 140.5
-   },
-   "Draft Kings": {
-    "open": -5.5,
-    "spread": -6.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T19:00:00.000Z"
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_ohio-st_oregon": {
   "away": "oregon",
@@ -219,24 +179,64 @@
   "savedAt": "2026-12-30T21:28:33Z",
   "start": "2026-12-30T21:00:00.000Z"
  },
- "2026-12-30_rice_temple": {
-  "away": "temple",
+ "2026-12-30_providence_st-johns": {
+  "away": "st-johns",
   "date": "2026-12-30",
-  "home": "rice",
+  "home": "providence",
   "lines": {
    "Bovada": {
-    "open": 1.5,
-    "spread": 1.5,
-    "total": 152.0
+    "open": 4.0,
+    "spread": 3.0,
+    "total": 156.0
    },
    "Draft Kings": {
-    "open": 1.5,
-    "spread": 1.5,
-    "total": 152.5
+    "open": 3.5,
+    "spread": 2.5,
+    "total": 155.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T18:53:31Z",
-  "start": "2026-12-30T19:00:00.000Z"
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
+ },
+ "2026-12-30_purdue_usc": {
+  "away": "usc",
+  "date": "2026-12-30",
+  "home": "purdue",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -3.0,
+    "total": 144.5
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
+ },
+ "2026-12-30_tennessee-tech_wofford": {
+  "away": "tennessee-tech",
+  "date": "2026-12-30",
+  "home": "wofford",
+  "lines": {
+   "Bovada": {
+    "open": 10.5,
+    "spread": 10.0,
+    "total": 173.0
+   },
+   "Draft Kings": {
+    "open": 9.5,
+    "spread": 10.5,
+    "total": 172.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-30T22:29:21Z",
+  "start": "2026-12-30T23:00:00.000Z"
  }
 }
