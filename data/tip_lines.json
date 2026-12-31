@@ -12,11 +12,11 @@
    "Draft Kings": {
     "open": 9.5,
     "spread": 10.5,
-    "total": 144.5
+    "total": 143.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T23:28:16Z",
+  "savedAt": "2026-12-31T23:43:24Z",
   "start": "2027-01-01T00:00:00.000Z"
  },
  "2026-12-31_cal-poly_uc-riverside": {
@@ -93,21 +93,6 @@
   "phase": "pre",
   "savedAt": "2026-12-31T21:57:15Z",
   "start": "2026-12-31T22:00:00.000Z"
- },
- "2026-12-31_eastern-illinois_se-missouri-st": {
-  "away": "se-missouri-st",
-  "date": "2026-12-31",
-  "home": "eastern-illinois",
-  "lines": {
-   "Draft Kings": {
-    "open": 4.5,
-    "spread": 4.5,
-    "total": 139.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-31T21:26:46Z",
-  "start": "2026-12-31T21:30:00.000Z"
  },
  "2026-12-31_eastern-kentucky_west-florida": {
   "away": "eastern-kentucky",
