@@ -37697,6 +37697,23 @@
    }
   }
  },
+ "2026-12-30_colorado-st_wisconsin": {
+  "away": "colorado-st",
+  "date": "2026-12-30",
+  "home": "wisconsin",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -11.5,
+    "total": 148.5
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -11.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-30_davidson_duquesne": {
   "away": "davidson",
   "date": "2026-12-30",
@@ -38063,6 +38080,23 @@
     "open": 1.5,
     "spread": 1.5,
     "total": 151.5
+   }
+  }
+ },
+ "2026-12-30_st-bonaventure_vcu": {
+  "away": "vcu",
+  "date": "2026-12-30",
+  "home": "st-bonaventure",
+  "lines": {
+   "Bovada": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": 6.5,
+    "spread": 6.5,
+    "total": 145.5
    }
   }
  },
