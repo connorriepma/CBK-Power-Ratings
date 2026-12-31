@@ -37782,6 +37782,23 @@
    }
   }
  },
+ "2026-12-30_fordham_saint-louis": {
+  "away": "saint-louis",
+  "date": "2026-12-30",
+  "home": "fordham",
+  "lines": {
+   "Bovada": {
+    "open": 5.5,
+    "spread": 5.0,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": 5.5,
+    "spread": 4.5,
+    "total": 152.5
+   }
+  }
+ },
  "2026-12-30_furman_vmi": {
   "away": "furman",
   "date": "2026-12-30",
@@ -38063,6 +38080,23 @@
     "open": -6.5,
     "spread": -7.5,
     "total": 142.5
+   }
+  }
+ },
+ "2026-12-30_tulane_uab": {
+  "away": "tulane",
+  "date": "2026-12-30",
+  "home": "uab",
+  "lines": {
+   "Bovada": {
+    "open": -5.0,
+    "spread": -4.0,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 150.5
    }
   }
  }
