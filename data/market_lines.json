@@ -37561,6 +37561,23 @@
    }
   }
  },
+ "2026-12-30_akron_umass": {
+  "away": "akron",
+  "date": "2026-12-30",
+  "home": "umass",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 158.0
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 158.5
+   }
+  }
+ },
  "2026-12-30_american_lehigh": {
   "away": "american",
   "date": "2026-12-30",
@@ -37663,6 +37680,23 @@
    }
   }
  },
+ "2026-12-30_east-tennessee-st_mercer": {
+  "away": "east-tennessee-st",
+  "date": "2026-12-30",
+  "home": "mercer",
+  "lines": {
+   "Bovada": {
+    "open": -1.0,
+    "spread": -1.0,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 155.5
+   }
+  }
+ },
  "2026-12-30_lafayette_navy": {
   "away": "lafayette",
   "date": "2026-12-30",
@@ -37714,6 +37748,23 @@
    }
   }
  },
+ "2026-12-30_northern-illinois_youngstown-st": {
+  "away": "northern-illinois",
+  "date": "2026-12-30",
+  "home": "youngstown-st",
+  "lines": {
+   "Bovada": {
+    "open": 1.0,
+    "spread": 2.5,
+    "total": 146.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-30_notre-dame_stanford": {
   "away": "stanford",
   "date": "2026-12-30",
@@ -37748,6 +37799,23 @@
    }
   }
  },
+ "2026-12-30_providence_st-johns": {
+  "away": "st-johns",
+  "date": "2026-12-30",
+  "home": "providence",
+  "lines": {
+   "Bovada": {
+    "open": 4.0,
+    "spread": 3.0,
+    "total": 155.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 2.5,
+    "total": 155.5
+   }
+  }
+ },
  "2026-12-30_rice_temple": {
   "away": "temple",
   "date": "2026-12-30",
@@ -37762,6 +37830,23 @@
     "open": 1.5,
     "spread": 1.5,
     "total": 151.5
+   }
+  }
+ },
+ "2026-12-30_tennessee-tech_wofford": {
+  "away": "tennessee-tech",
+  "date": "2026-12-30",
+  "home": "wofford",
+  "lines": {
+   "Bovada": {
+    "open": 10.5,
+    "spread": 10.0,
+    "total": 173.0
+   },
+   "Draft Kings": {
+    "open": 9.5,
+    "spread": 10.5,
+    "total": 172.5
    }
   }
  }
