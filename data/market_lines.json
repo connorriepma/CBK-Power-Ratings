@@ -38551,6 +38551,23 @@
    }
   }
  },
+ "2026-12-31_jacksonville-st_middle-tennessee": {
+  "away": "middle-tennessee",
+  "date": "2026-12-31",
+  "home": "jacksonville-st",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 139.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 139.5
+   }
+  }
+ },
  "2026-12-31_jacksonville_ut-arlington": {
   "away": "jacksonville",
   "date": "2026-12-31",
