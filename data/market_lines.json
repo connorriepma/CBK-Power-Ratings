@@ -38304,6 +38304,23 @@
    }
   }
  },
+ "2026-12-31_arkansas-st_james-madison": {
+  "away": "arkansas-st",
+  "date": "2026-12-31",
+  "home": "james-madison",
+  "lines": {
+   "Bovada": {
+    "open": -3.0,
+    "spread": -2.5,
+    "total": 164.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 164.5
+   }
+  }
+ },
  "2026-12-31_austin-peay_queens": {
   "away": "austin-peay",
   "date": "2026-12-31",
