@@ -39,26 +39,6 @@
   "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
- "2026-12-30_davidson_duquesne": {
-  "away": "davidson",
-  "date": "2026-12-30",
-  "home": "duquesne",
-  "lines": {
-   "Bovada": {
-    "open": 3.0,
-    "spread": 4.0,
-    "total": 134.5
-   },
-   "Draft Kings": {
-    "open": 2.5,
-    "spread": 4.5,
-    "total": 135.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T23:45:15Z",
-  "start": "2026-12-31T00:00:00.000Z"
- },
  "2026-12-30_dayton_la-salle": {
   "away": "la-salle",
   "date": "2026-12-30",
@@ -136,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T02:01:52Z",
+  "savedAt": "2026-12-31T02:17:05Z",
   "start": "2026-12-31T02:30:00.000Z"
  },
  "2026-12-30_fordham_saint-louis": {
@@ -218,26 +198,6 @@
   "phase": "pre",
   "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
- },
- "2026-12-30_green-bay_oakland": {
-  "away": "green-bay",
-  "date": "2026-12-30",
-  "home": "oakland",
-  "lines": {
-   "Bovada": {
-    "open": -3.0,
-    "spread": -3.0,
-    "total": 150.5
-   },
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": -3.5,
-    "total": 150.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T23:45:15Z",
-  "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_iu-indy_northern-kentucky": {
   "away": "iu-indy",
@@ -413,26 +373,6 @@
   "phase": "pre",
   "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
- },
- "2026-12-30_the-citadel_unc-greensboro": {
-  "away": "the-citadel",
-  "date": "2026-12-30",
-  "home": "unc-greensboro",
-  "lines": {
-   "Bovada": {
-    "open": -6.5,
-    "spread": -7.5,
-    "total": 142.5
-   },
-   "Draft Kings": {
-    "open": -6.5,
-    "spread": -7.5,
-    "total": 142.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T23:45:15Z",
-  "start": "2026-12-31T00:00:00.000Z"
  },
  "2026-12-30_tulane_uab": {
   "away": "tulane",
