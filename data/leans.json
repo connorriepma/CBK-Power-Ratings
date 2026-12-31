@@ -1067,5 +1067,31 @@
   "line": 6.5,
   "modelLine": 2.5,
   "ts": "2026-12-30T02:28:00.000Z"
+ },
+ {
+  "id": "2026-12-31_kennesaw-st_western-kentucky_kennesaw-st",
+  "gameId": "2026-12-31_kennesaw-st_western-kentucky",
+  "date": "2026-12-31",
+  "home": "Kennesaw St",
+  "away": "Western Kentucky",
+  "neutral": false,
+  "pick": "Kennesaw St",
+  "type": "spread",
+  "line": 1.5,
+  "modelLine": -1.5,
+  "ts": "2026-12-31T18:48:00.000Z"
+ },
+ {
+  "id": "2026-12-31_jacksonville-st_middle-tennessee_middle-tennessee",
+  "gameId": "2026-12-31_jacksonville-st_middle-tennessee",
+  "date": "2026-12-31",
+  "home": "Jacksonville St",
+  "away": "Middle Tennessee",
+  "neutral": false,
+  "pick": "Middle Tennessee",
+  "type": "spread",
+  "line": 1.5,
+  "modelLine": -1,
+  "ts": "2026-12-31T18:48:00.000Z"
  }
 ]
