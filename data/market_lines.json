@@ -38350,6 +38350,35 @@
    }
   }
  },
+ "2026-12-31_cal-st-bakersfield_utah-valley": {
+  "away": "cal-st-bakersfield",
+  "date": "2026-12-31",
+  "home": "utah-valley",
+  "lines": {
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -6.5,
+    "total": 151.5
+   }
+  }
+ },
+ "2026-12-31_cal-st-northridge_sacramento-st": {
+  "away": "cal-st-northridge",
+  "date": "2026-12-31",
+  "home": "sacramento-st",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 2.0,
+    "total": 168.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 2.5,
+    "total": 168.5
+   }
+  }
+ },
  "2026-12-31_campbell_unc-wilmington": {
   "away": "campbell",
   "date": "2026-12-31",
@@ -38381,6 +38410,18 @@
     "open": -7.5,
     "spread": -7.5,
     "total": 154.5
+   }
+  }
+ },
+ "2026-12-31_charleston_northeastern": {
+  "away": "northeastern",
+  "date": "2026-12-31",
+  "home": "charleston",
+  "lines": {
+   "Draft Kings": {
+    "open": -7.5,
+    "spread": -7.5,
+    "total": 163.5
    }
   }
  },
@@ -38432,6 +38473,23 @@
     "open": -7.5,
     "spread": -6.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-31_fiu_new-mexico-st": {
+  "away": "fiu",
+  "date": "2026-12-31",
+  "home": "new-mexico-st",
+  "lines": {
+   "Bovada": {
+    "open": -3.0,
+    "spread": -2.0,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -3.5,
+    "spread": -2.5,
+    "total": 153.5
    }
   }
  },
@@ -38515,6 +38573,23 @@
    }
   }
  },
+ "2026-12-31_marshall_south-alabama": {
+  "away": "south-alabama",
+  "date": "2026-12-31",
+  "home": "marshall",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -9.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -9.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-31_missouri-st_sam-houston-st": {
   "away": "missouri-st",
   "date": "2026-12-31",
@@ -38546,6 +38621,40 @@
     "open": -7.5,
     "spread": -7.5,
     "total": 135.5
+   }
+  }
+ },
+ "2026-12-31_montana-st_portland-st": {
+  "away": "portland-st",
+  "date": "2026-12-31",
+  "home": "montana-st",
+  "lines": {
+   "Bovada": {
+    "open": -7.5,
+    "spread": -7.5,
+    "total": 152.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 152.5
+   }
+  }
+ },
+ "2026-12-31_northern-arizona_weber-st": {
+  "away": "northern-arizona",
+  "date": "2026-12-31",
+  "home": "weber-st",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 5.0,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 4.5,
+    "total": 154.5
    }
   }
  }
