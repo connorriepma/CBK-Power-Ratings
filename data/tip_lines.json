@@ -1,24 +1,4 @@
 {
- "2026-12-30_bucknell_colgate": {
-  "away": "colgate",
-  "date": "2026-12-30",
-  "home": "bucknell",
-  "lines": {
-   "Bovada": {
-    "open": 3.5,
-    "spread": 3.5,
-    "total": 141.0
-   },
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 3.5,
-    "total": 140.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T23:45:15Z",
-  "start": "2026-12-31T00:00:00.000Z"
- },
  "2026-12-30_cleveland-st_wright-st": {
   "away": "wright-st",
   "date": "2026-12-30",
@@ -138,6 +118,26 @@
   "phase": "pre",
   "savedAt": "2026-12-31T00:16:00Z",
   "start": "2026-12-31T00:30:00.000Z"
+ },
+ "2026-12-30_east-carolina_memphis": {
+  "away": "east-carolina",
+  "date": "2026-12-30",
+  "home": "memphis",
+  "lines": {
+   "Bovada": {
+    "open": -18.5,
+    "spread": -17.0,
+    "total": 157.5
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -17.5,
+    "total": 156.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-31T02:01:52Z",
+  "start": "2026-12-31T02:30:00.000Z"
  },
  "2026-12-30_fordham_saint-louis": {
   "away": "saint-louis",
