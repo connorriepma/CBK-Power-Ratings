@@ -37765,6 +37765,23 @@
    }
   }
  },
+ "2026-12-30_duke_georgia-tech": {
+  "away": "duke",
+  "date": "2026-12-30",
+  "home": "georgia-tech",
+  "lines": {
+   "Bovada": {
+    "open": 20.0,
+    "spread": 21.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": 19.5,
+    "spread": 20.5,
+    "total": 149.5
+   }
+  }
+ },
  "2026-12-30_east-tennessee-st_mercer": {
   "away": "east-tennessee-st",
   "date": "2026-12-30",
