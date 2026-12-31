@@ -119,6 +119,26 @@
   "savedAt": "2026-12-30T23:45:15Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
+ "2026-12-30_duke_georgia-tech": {
+  "away": "duke",
+  "date": "2026-12-30",
+  "home": "georgia-tech",
+  "lines": {
+   "Bovada": {
+    "open": 20.0,
+    "spread": 20.5,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": 19.5,
+    "spread": 20.5,
+    "total": 149.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-31T00:00:29Z",
+  "start": "2026-12-31T00:30:00.000Z"
+ },
  "2026-12-30_east-tennessee-st_mercer": {
   "away": "east-tennessee-st",
   "date": "2026-12-30",
@@ -373,5 +393,25 @@
   "phase": "pre",
   "savedAt": "2026-12-30T23:45:15Z",
   "start": "2026-12-31T00:00:00.000Z"
+ },
+ "2026-12-30_tulane_uab": {
+  "away": "tulane",
+  "date": "2026-12-30",
+  "home": "uab",
+  "lines": {
+   "Bovada": {
+    "open": -5.0,
+    "spread": -4.5,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 150.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-31T00:00:29Z",
+  "start": "2026-12-31T00:30:00.000Z"
  }
 }
