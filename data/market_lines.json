@@ -37952,6 +37952,23 @@
    }
   }
  },
+ "2026-12-30_lindenwood_siu-edwardsville": {
+  "away": "lindenwood",
+  "date": "2026-12-30",
+  "home": "siu-edwardsville",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -5.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-30_little-rock_stetson": {
   "away": "stetson",
   "date": "2026-12-30",
