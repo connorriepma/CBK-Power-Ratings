@@ -159,26 +159,6 @@
   "savedAt": "2026-12-30T23:45:15Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
- "2026-12-30_furman_vmi": {
-  "away": "furman",
-  "date": "2026-12-30",
-  "home": "vmi",
-  "lines": {
-   "Bovada": {
-    "open": 7.0,
-    "spread": 6.5,
-    "total": 155.0
-   },
-   "Draft Kings": {
-    "open": 7.5,
-    "spread": 6.5,
-    "total": 154.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
- },
  "2026-12-30_george-mason_richmond": {
   "away": "richmond",
   "date": "2026-12-30",
@@ -296,7 +276,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T01:31:32Z",
+  "savedAt": "2026-12-31T01:46:44Z",
   "start": "2026-12-31T02:00:00.000Z"
  },
  "2026-12-30_little-rock_stetson": {
@@ -346,7 +326,7 @@
   "lines": {
    "Bovada": {
     "open": -10.5,
-    "spread": -10.5,
+    "spread": -10.0,
     "total": 142.0
    },
    "Draft Kings": {
@@ -356,7 +336,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T01:31:32Z",
+  "savedAt": "2026-12-31T01:46:44Z",
   "start": "2026-12-31T02:00:00.000Z"
  },
  "2026-12-30_purdue-fort-wayne_robert-morris": {
@@ -373,26 +353,6 @@
   "phase": "pre",
   "savedAt": "2026-12-30T23:45:15Z",
   "start": "2026-12-31T00:00:00.000Z"
- },
- "2026-12-30_purdue_usc": {
-  "away": "usc",
-  "date": "2026-12-30",
-  "home": "purdue",
-  "lines": {
-   "Bovada": {
-    "open": -2.5,
-    "spread": -2.5,
-    "total": 145.0
-   },
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": -2.5,
-    "total": 144.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_rhode-island_saint-joseph-s": {
   "away": "rhode-island",
