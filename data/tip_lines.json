@@ -121,7 +121,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:27:33Z",
+  "savedAt": "2026-12-31T22:42:27Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_creighton_marquette": {
@@ -271,7 +271,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:27:33Z",
+  "savedAt": "2026-12-31T22:42:27Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_long-beach-st_uc-irvine": {
@@ -282,7 +282,7 @@
    "Bovada": {
     "open": 10.5,
     "spread": 10.0,
-    "total": 142.5
+    "total": 142.0
    },
    "Draft Kings": {
     "open": 9.5,
@@ -291,7 +291,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:27:33Z",
+  "savedAt": "2026-12-31T22:42:27Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_marshall_south-alabama": {
@@ -362,16 +362,16 @@
    "Bovada": {
     "open": -5.5,
     "spread": -5.5,
-    "total": 143.0
+    "total": 143.5
    },
    "Draft Kings": {
     "open": -5.5,
     "spread": -5.5,
-    "total": 142.5
+    "total": 143.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:27:33Z",
+  "savedAt": "2026-12-31T22:42:27Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_northern-arizona_weber-st": {
