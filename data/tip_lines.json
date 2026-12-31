@@ -27,7 +27,7 @@
    "Bovada": {
     "open": -1.5,
     "spread": -1.5,
-    "total": 162.0
+    "total": 162.5
    },
    "Draft Kings": {
     "open": -1.5,
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T21:41:36Z",
+  "savedAt": "2026-12-31T21:56:52Z",
   "start": "2026-12-31T22:00:00.000Z"
  },
  "2026-12-31_cal-st-bakersfield_utah-valley": {
@@ -66,7 +66,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T21:41:36Z",
+  "savedAt": "2026-12-31T21:56:52Z",
   "start": "2026-12-31T22:00:00.000Z"
  },
  "2026-12-31_cal-st-northridge_sacramento-st": {
@@ -141,7 +141,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T21:41:36Z",
+  "savedAt": "2026-12-31T21:56:52Z",
   "start": "2026-12-31T22:00:00.000Z"
  },
  "2026-12-31_eastern-illinois_se-missouri-st": {
@@ -192,11 +192,11 @@
    "Draft Kings": {
     "open": -6.5,
     "spread": -5.5,
-    "total": 149.5
+    "total": 148.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T21:41:36Z",
+  "savedAt": "2026-12-31T21:56:52Z",
   "start": "2026-12-31T22:00:00.000Z"
  },
  "2026-12-31_fiu_new-mexico-st": {
@@ -251,7 +251,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T21:41:36Z",
+  "savedAt": "2026-12-31T21:56:52Z",
   "start": "2026-12-31T22:00:00.000Z"
  },
  "2026-12-31_jacksonville_ut-arlington": {
