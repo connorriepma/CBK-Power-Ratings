@@ -37697,6 +37697,23 @@
    }
   }
  },
+ "2026-12-30_furman_vmi": {
+  "away": "furman",
+  "date": "2026-12-30",
+  "home": "vmi",
+  "lines": {
+   "Bovada": {
+    "open": 7.0,
+    "spread": 6.5,
+    "total": 155.0
+   },
+   "Draft Kings": {
+    "open": 7.5,
+    "spread": 6.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-30_lafayette_navy": {
   "away": "lafayette",
   "date": "2026-12-30",
@@ -37813,6 +37830,23 @@
     "open": 3.5,
     "spread": 2.5,
     "total": 155.5
+   }
+  }
+ },
+ "2026-12-30_purdue_usc": {
+  "away": "usc",
+  "date": "2026-12-30",
+  "home": "purdue",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 144.5
    }
   }
  },
