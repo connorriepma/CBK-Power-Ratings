@@ -121,7 +121,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:42:27Z",
+  "savedAt": "2026-12-31T22:57:29Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_creighton_marquette": {
@@ -219,21 +219,6 @@
   "savedAt": "2026-12-31T21:26:46Z",
   "start": "2026-12-31T21:00:00.000Z"
  },
- "2026-12-31_georgia-southern_louisiana": {
-  "away": "louisiana",
-  "date": "2026-12-31",
-  "home": "georgia-southern",
-  "lines": {
-   "Draft Kings": {
-    "open": -2.5,
-    "spread": 1.5,
-    "total": 138.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-31T19:53:57Z",
-  "start": "2026-12-31T20:00:00.000Z"
- },
  "2026-12-31_jacksonville-st_middle-tennessee": {
   "away": "middle-tennessee",
   "date": "2026-12-31",
@@ -261,7 +246,7 @@
   "lines": {
    "Bovada": {
     "open": 1.5,
-    "spread": 1.0,
+    "spread": 1.5,
     "total": 157.0
    },
    "Draft Kings": {
@@ -271,7 +256,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:42:27Z",
+  "savedAt": "2026-12-31T22:57:29Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_long-beach-st_uc-irvine": {
@@ -291,7 +276,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:42:27Z",
+  "savedAt": "2026-12-31T22:57:29Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_marshall_south-alabama": {
@@ -313,26 +298,6 @@
   "phase": "post",
   "savedAt": "2026-12-31T21:26:46Z",
   "start": "2026-12-31T21:00:00.000Z"
- },
- "2026-12-31_missouri-st_sam-houston-st": {
-  "away": "missouri-st",
-  "date": "2026-12-31",
-  "home": "sam-houston-st",
-  "lines": {
-   "Bovada": {
-    "open": -15.5,
-    "spread": -14.0,
-    "total": 145.5
-   },
-   "Draft Kings": {
-    "open": -14.5,
-    "spread": -13.5,
-    "total": 145.5
-   }
-  },
-  "phase": "post",
-  "savedAt": "2026-12-31T21:26:46Z",
-  "start": "2026-12-31T20:30:00.000Z"
  },
  "2026-12-31_montana-st_portland-st": {
   "away": "portland-st",
@@ -371,7 +336,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T22:42:27Z",
+  "savedAt": "2026-12-31T22:57:29Z",
   "start": "2026-12-31T23:00:00.000Z"
  },
  "2026-12-31_northern-arizona_weber-st": {
