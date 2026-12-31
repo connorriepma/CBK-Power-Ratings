@@ -38287,6 +38287,23 @@
    }
   }
  },
+ "2026-12-31_abilene-christian_north-florida": {
+  "away": "north-florida",
+  "date": "2026-12-31",
+  "home": "abilene-christian",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -7.0,
+    "total": 162.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 162.5
+   }
+  }
+ },
  "2026-12-31_appalachian-st_troy": {
   "away": "troy",
   "date": "2026-12-31",
