@@ -67,7 +67,7 @@
    "Bovada": {
     "open": -10.5,
     "spread": -11.5,
-    "total": 148.0
+    "total": 148.5
    },
    "Draft Kings": {
     "open": -9.5,
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_davidson_duquesne": {
@@ -256,7 +256,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_georgetown_xavier": {
@@ -267,7 +267,7 @@
    "Bovada": {
     "open": 2.5,
     "spread": 1.5,
-    "total": 158.5
+    "total": 158.0
    },
    "Draft Kings": {
     "open": 3.5,
@@ -276,7 +276,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_green-bay_oakland": {
@@ -326,8 +326,8 @@
   "lines": {
    "Bovada": {
     "open": -7.5,
-    "spread": -7.5,
-    "total": 157.0
+    "spread": -7.0,
+    "total": 157.5
    },
    "Draft Kings": {
     "open": -7.5,
@@ -336,7 +336,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_louisville_virginia-tech": {
@@ -356,7 +356,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_northern-illinois_youngstown-st": {
@@ -462,7 +462,7 @@
    "Bovada": {
     "open": -3.5,
     "spread": -4.5,
-    "total": 159.0
+    "total": 160.0
    },
    "Draft Kings": {
     "open": -4.5,
@@ -471,7 +471,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_st-bonaventure_vcu": {
@@ -482,7 +482,7 @@
    "Bovada": {
     "open": 6.5,
     "spread": 6.5,
-    "total": 145.5
+    "total": 145.0
    },
    "Draft Kings": {
     "open": 6.5,
@@ -491,7 +491,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T00:31:00Z",
+  "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
  "2026-12-30_tennessee-tech_wofford": {
