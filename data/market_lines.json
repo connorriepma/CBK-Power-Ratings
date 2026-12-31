@@ -38469,6 +38469,23 @@
    }
   }
  },
+ "2026-12-31_lipscomb_west-georgia": {
+  "away": "west-georgia",
+  "date": "2026-12-31",
+  "home": "lipscomb",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -5.0,
+    "total": 163.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -5.5,
+    "total": 163.5
+   }
+  }
+ },
  "2026-12-31_louisiana-monroe_old-dominion": {
   "away": "louisiana-monroe",
   "date": "2026-12-31",
