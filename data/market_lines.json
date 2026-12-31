@@ -37629,6 +37629,23 @@
    }
   }
  },
+ "2026-12-30_bucknell_colgate": {
+  "away": "colgate",
+  "date": "2026-12-30",
+  "home": "bucknell",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 140.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 3.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-30_california_north-carolina": {
   "away": "california",
   "date": "2026-12-30",
