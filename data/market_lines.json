@@ -37680,6 +37680,23 @@
    }
   }
  },
+ "2026-12-30_cleveland-st_wright-st": {
+  "away": "wright-st",
+  "date": "2026-12-30",
+  "home": "cleveland-st",
+  "lines": {
+   "Bovada": {
+    "open": 10.5,
+    "spread": 12.0,
+    "total": 151.0
+   },
+   "Draft Kings": {
+    "open": 10.5,
+    "spread": 11.5,
+    "total": 150.5
+   }
+  }
+ },
  "2026-12-30_davidson_duquesne": {
   "away": "davidson",
   "date": "2026-12-30",
@@ -37697,6 +37714,23 @@
    }
   }
  },
+ "2026-12-30_dayton_la-salle": {
+  "away": "la-salle",
+  "date": "2026-12-30",
+  "home": "dayton",
+  "lines": {
+   "Bovada": {
+    "open": -11.0,
+    "spread": -9.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -10.5,
+    "spread": -9.5,
+    "total": 143.5
+   }
+  }
+ },
  "2026-12-30_depaul_seton-hall": {
   "away": "seton-hall",
   "date": "2026-12-30",
@@ -37711,6 +37745,23 @@
     "open": -4.5,
     "spread": -5.5,
     "total": 128.5
+   }
+  }
+ },
+ "2026-12-30_detroit-mercy_milwaukee": {
+  "away": "milwaukee",
+  "date": "2026-12-30",
+  "home": "detroit-mercy",
+  "lines": {
+   "Bovada": {
+    "open": 4.0,
+    "spread": 3.0,
+    "total": 154.5
+   },
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 3.5,
+    "total": 153.5
    }
   }
  },
@@ -37748,6 +37799,23 @@
    }
   }
  },
+ "2026-12-30_george-mason_richmond": {
+  "away": "richmond",
+  "date": "2026-12-30",
+  "home": "george-mason",
+  "lines": {
+   "Bovada": {
+    "open": -9.0,
+    "spread": -8.5,
+    "total": 145.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -8.5,
+    "total": 145.5
+   }
+  }
+ },
  "2026-12-30_green-bay_oakland": {
   "away": "green-bay",
   "date": "2026-12-30",
@@ -37762,6 +37830,23 @@
     "open": -2.5,
     "spread": -3.5,
     "total": 150.5
+   }
+  }
+ },
+ "2026-12-30_iu-indy_northern-kentucky": {
+  "away": "iu-indy",
+  "date": "2026-12-30",
+  "home": "northern-kentucky",
+  "lines": {
+   "Bovada": {
+    "open": -2.5,
+    "spread": -2.0,
+    "total": 161.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -2.5,
+    "total": 160.5
    }
   }
  },
@@ -37884,6 +37969,18 @@
    }
   }
  },
+ "2026-12-30_purdue-fort-wayne_robert-morris": {
+  "away": "robert-morris",
+  "date": "2026-12-30",
+  "home": "purdue-fort-wayne",
+  "lines": {
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 140.5
+   }
+  }
+ },
  "2026-12-30_purdue_usc": {
   "away": "usc",
   "date": "2026-12-30",
@@ -37898,6 +37995,23 @@
     "open": -2.5,
     "spread": -2.5,
     "total": 144.5
+   }
+  }
+ },
+ "2026-12-30_rhode-island_saint-joseph-s": {
+  "away": "rhode-island",
+  "date": "2026-12-30",
+  "home": "saint-joseph-s",
+  "lines": {
+   "Bovada": {
+    "open": -7.0,
+    "spread": -6.0,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 143.5
    }
   }
  },
