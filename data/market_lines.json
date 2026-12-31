@@ -37799,6 +37799,23 @@
    }
   }
  },
+ "2026-12-30_east-carolina_memphis": {
+  "away": "east-carolina",
+  "date": "2026-12-30",
+  "home": "memphis",
+  "lines": {
+   "Bovada": {
+    "open": -18.5,
+    "spread": -17.0,
+    "total": 157.5
+   },
+   "Draft Kings": {
+    "open": -19.5,
+    "spread": -17.5,
+    "total": 156.5
+   }
+  }
+ },
  "2026-12-30_east-tennessee-st_mercer": {
   "away": "east-tennessee-st",
   "date": "2026-12-30",
