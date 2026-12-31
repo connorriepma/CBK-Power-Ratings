@@ -38476,6 +38476,18 @@
    }
   }
  },
+ "2026-12-31_eastern-illinois_se-missouri-st": {
+  "away": "se-missouri-st",
+  "date": "2026-12-31",
+  "home": "eastern-illinois",
+  "lines": {
+   "Draft Kings": {
+    "open": 4.5,
+    "spread": 4.5,
+    "total": 139.5
+   }
+  }
+ },
  "2026-12-31_elon_north-carolina-a-t": {
   "away": "north-carolina-a-t",
   "date": "2026-12-31",
