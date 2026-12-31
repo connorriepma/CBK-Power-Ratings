@@ -38435,6 +38435,18 @@
    }
   }
  },
+ "2026-12-31_georgia-southern_louisiana": {
+  "away": "louisiana",
+  "date": "2026-12-31",
+  "home": "georgia-southern",
+  "lines": {
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": 1.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-31_georgia-st_southern-miss": {
   "away": "southern-miss",
   "date": "2026-12-31",
@@ -38500,6 +38512,23 @@
     "open": -14.5,
     "spread": -13.5,
     "total": 139.5
+   }
+  }
+ },
+ "2026-12-31_missouri-st_sam-houston-st": {
+  "away": "missouri-st",
+  "date": "2026-12-31",
+  "home": "sam-houston-st",
+  "lines": {
+   "Bovada": {
+    "open": -15.5,
+    "spread": -14.0,
+    "total": 145.5
+   },
+   "Draft Kings": {
+    "open": -14.5,
+    "spread": -13.5,
+    "total": 145.5
    }
   }
  },
