@@ -6,17 +6,17 @@
   "lines": {
    "Bovada": {
     "open": 8.0,
-    "spread": 10.0,
-    "total": 143.5
+    "spread": 9.5,
+    "total": 142.5
    },
    "Draft Kings": {
     "open": 9.5,
     "spread": 10.5,
-    "total": 143.5
+    "total": 142.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-31T23:43:24Z",
+  "savedAt": "2026-12-31T23:58:27Z",
   "start": "2027-01-01T00:00:00.000Z"
  },
  "2026-12-31_cal-poly_uc-riverside": {
@@ -128,26 +128,6 @@
     "open": -6.5,
     "spread": -5.5,
     "total": 148.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-31T21:57:15Z",
-  "start": "2026-12-31T22:00:00.000Z"
- },
- "2026-12-31_jacksonville-st_middle-tennessee": {
-  "away": "middle-tennessee",
-  "date": "2026-12-31",
-  "home": "jacksonville-st",
-  "lines": {
-   "Bovada": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 139.5
-   },
-   "Draft Kings": {
-    "open": 1.5,
-    "spread": -1.5,
-    "total": 139.5
    }
   },
   "phase": "pre",
