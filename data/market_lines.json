@@ -37680,6 +37680,23 @@
    }
   }
  },
+ "2026-12-30_davidson_duquesne": {
+  "away": "davidson",
+  "date": "2026-12-30",
+  "home": "duquesne",
+  "lines": {
+   "Bovada": {
+    "open": 3.0,
+    "spread": 4.0,
+    "total": 135.0
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 3.5,
+    "total": 135.5
+   }
+  }
+ },
  "2026-12-30_depaul_seton-hall": {
   "away": "seton-hall",
   "date": "2026-12-30",
@@ -37728,6 +37745,23 @@
     "open": 7.5,
     "spread": 6.5,
     "total": 154.5
+   }
+  }
+ },
+ "2026-12-30_green-bay_oakland": {
+  "away": "green-bay",
+  "date": "2026-12-30",
+  "home": "oakland",
+  "lines": {
+   "Bovada": {
+    "open": -3.0,
+    "spread": -2.5,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": -2.5,
+    "spread": -3.5,
+    "total": 150.5
    }
   }
  },
@@ -37898,6 +37932,23 @@
     "open": 9.5,
     "spread": 10.5,
     "total": 172.5
+   }
+  }
+ },
+ "2026-12-30_the-citadel_unc-greensboro": {
+  "away": "the-citadel",
+  "date": "2026-12-30",
+  "home": "unc-greensboro",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -7.5,
+    "total": 142.5
    }
   }
  }
