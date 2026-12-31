@@ -37867,6 +37867,23 @@
    }
   }
  },
+ "2026-12-30_george-washington_loyola-chicago": {
+  "away": "george-washington",
+  "date": "2026-12-30",
+  "home": "loyola-chicago",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 4.0,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 4.5,
+    "total": 141.5
+   }
+  }
+ },
  "2026-12-30_georgetown_xavier": {
   "away": "xavier",
   "date": "2026-12-30",
@@ -37983,6 +38000,23 @@
     "open": -23.5,
     "spread": -24.5,
     "total": 168.5
+   }
+  }
+ },
+ "2026-12-30_morehead-st_ut-martin": {
+  "away": "morehead-st",
+  "date": "2026-12-30",
+  "home": "ut-martin",
+  "lines": {
+   "Bovada": {
+    "open": -10.5,
+    "spread": -10.0,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": -11.5,
+    "spread": -9.5,
+    "total": 141.5
    }
   }
  },
