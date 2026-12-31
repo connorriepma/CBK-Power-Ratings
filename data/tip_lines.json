@@ -1,24 +1,4 @@
 {
- "2026-12-30_akron_umass": {
-  "away": "akron",
-  "date": "2026-12-30",
-  "home": "umass",
-  "lines": {
-   "Bovada": {
-    "open": 3.5,
-    "spread": 3.5,
-    "total": 158.0
-   },
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 3.5,
-    "total": 158.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
- },
  "2026-12-30_bucknell_colgate": {
   "away": "colgate",
   "date": "2026-12-30",
@@ -158,26 +138,6 @@
   "phase": "pre",
   "savedAt": "2026-12-31T00:16:00Z",
   "start": "2026-12-31T00:30:00.000Z"
- },
- "2026-12-30_east-tennessee-st_mercer": {
-  "away": "east-tennessee-st",
-  "date": "2026-12-30",
-  "home": "mercer",
-  "lines": {
-   "Bovada": {
-    "open": -1.0,
-    "spread": -1.0,
-    "total": 155.0
-   },
-   "Draft Kings": {
-    "open": 1.5,
-    "spread": -1.5,
-    "total": 155.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_fordham_saint-louis": {
   "away": "saint-louis",
@@ -319,6 +279,26 @@
   "savedAt": "2026-12-30T23:45:15Z",
   "start": "2026-12-31T00:00:00.000Z"
  },
+ "2026-12-30_lindenwood_siu-edwardsville": {
+  "away": "lindenwood",
+  "date": "2026-12-30",
+  "home": "siu-edwardsville",
+  "lines": {
+   "Bovada": {
+    "open": -6.5,
+    "spread": -6.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -5.5,
+    "total": 138.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2026-12-31T01:31:32Z",
+  "start": "2026-12-31T02:00:00.000Z"
+ },
  "2026-12-30_little-rock_stetson": {
   "away": "stetson",
   "date": "2026-12-30",
@@ -359,45 +339,25 @@
   "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
  },
- "2026-12-30_northern-illinois_youngstown-st": {
-  "away": "northern-illinois",
+ "2026-12-30_morehead-st_ut-martin": {
+  "away": "morehead-st",
   "date": "2026-12-30",
-  "home": "youngstown-st",
+  "home": "ut-martin",
   "lines": {
    "Bovada": {
-    "open": 1.0,
-    "spread": 2.5,
-    "total": 146.5
+    "open": -10.5,
+    "spread": -10.5,
+    "total": 142.0
    },
    "Draft Kings": {
-    "open": 1.5,
-    "spread": 2.5,
-    "total": 145.5
+    "open": -11.5,
+    "spread": -9.5,
+    "total": 141.5
    }
   },
   "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
- },
- "2026-12-30_providence_st-johns": {
-  "away": "st-johns",
-  "date": "2026-12-30",
-  "home": "providence",
-  "lines": {
-   "Bovada": {
-    "open": 4.0,
-    "spread": 3.0,
-    "total": 155.5
-   },
-   "Draft Kings": {
-    "open": 3.5,
-    "spread": 2.5,
-    "total": 155.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
+  "savedAt": "2026-12-31T01:31:32Z",
+  "start": "2026-12-31T02:00:00.000Z"
  },
  "2026-12-30_purdue-fort-wayne_robert-morris": {
   "away": "robert-morris",
@@ -493,26 +453,6 @@
   "phase": "pre",
   "savedAt": "2026-12-31T00:46:21Z",
   "start": "2026-12-31T01:00:00.000Z"
- },
- "2026-12-30_tennessee-tech_wofford": {
-  "away": "tennessee-tech",
-  "date": "2026-12-30",
-  "home": "wofford",
-  "lines": {
-   "Bovada": {
-    "open": 10.5,
-    "spread": 10.0,
-    "total": 173.0
-   },
-   "Draft Kings": {
-    "open": 9.5,
-    "spread": 10.5,
-    "total": 172.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-30T22:59:45Z",
-  "start": "2026-12-30T23:00:00.000Z"
  },
  "2026-12-30_the-citadel_unc-greensboro": {
   "away": "the-citadel",
