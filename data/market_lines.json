@@ -38384,6 +38384,23 @@
    }
   }
  },
+ "2026-12-31_coastal-carolina_louisiana-tech": {
+  "away": "louisiana-tech",
+  "date": "2026-12-31",
+  "home": "coastal-carolina",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 1.0,
+    "total": 138.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 138.5
+   }
+  }
+ },
  "2026-12-31_drexel_william-mary": {
   "away": "drexel",
   "date": "2026-12-31",
@@ -38432,6 +38449,23 @@
     "open": -7.5,
     "spread": -6.5,
     "total": 146.5
+   }
+  }
+ },
+ "2026-12-31_jacksonville_ut-arlington": {
+  "away": "jacksonville",
+  "date": "2026-12-31",
+  "home": "ut-arlington",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -3.5,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -3.5,
+    "total": 151.5
    }
   }
  },
