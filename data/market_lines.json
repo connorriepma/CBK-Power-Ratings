@@ -38488,6 +38488,23 @@
    }
   }
  },
+ "2026-12-31_eastern-washington_southern-utah": {
+  "away": "southern-utah",
+  "date": "2026-12-31",
+  "home": "eastern-washington",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 149.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -5.5,
+    "total": 148.5
+   }
+  }
+ },
  "2026-12-31_elon_north-carolina-a-t": {
   "away": "north-carolina-a-t",
   "date": "2026-12-31",
