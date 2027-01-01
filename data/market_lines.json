@@ -38384,6 +38384,23 @@
    }
   }
  },
+ "2026-12-31_cal-baptist_uc-santa-barbara": {
+  "away": "uc-santa-barbara",
+  "date": "2026-12-31",
+  "home": "cal-baptist",
+  "lines": {
+   "Bovada": {
+    "open": 8.5,
+    "spread": 10.0,
+    "total": 141.0
+   },
+   "Draft Kings": {
+    "open": 7.5,
+    "spread": 9.5,
+    "total": 139.5
+   }
+  }
+ },
  "2026-12-31_cal-poly_uc-riverside": {
   "away": "cal-poly",
   "date": "2026-12-31",
@@ -38682,6 +38699,23 @@
    }
   }
  },
+ "2026-12-31_idaho_utah-tech": {
+  "away": "utah-tech",
+  "date": "2026-12-31",
+  "home": "idaho",
+  "lines": {
+   "Bovada": {
+    "open": -6.0,
+    "spread": -6.0,
+    "total": 156.0
+   },
+   "Draft Kings": {
+    "open": -6.5,
+    "spread": -6.5,
+    "total": 154.5
+   }
+  }
+ },
  "2026-12-31_jacksonville-st_middle-tennessee": {
   "away": "middle-tennessee",
   "date": "2026-12-31",
@@ -38900,6 +38934,23 @@
     "open": 2.5,
     "spread": 4.5,
     "total": 154.5
+   }
+  }
+ },
+ "2026-12-31_southern-indiana_tennessee-st": {
+  "away": "tennessee-st",
+  "date": "2026-12-31",
+  "home": "southern-indiana",
+  "lines": {
+   "Bovada": {
+    "open": 8.0,
+    "spread": 9.0,
+    "total": 150.5
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 9.5,
+    "total": 150.5
    }
   }
  }
