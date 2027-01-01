@@ -79,26 +79,6 @@
   "savedAt": "2027-01-01T00:59:31Z",
   "start": "2027-01-01T01:00:00.000Z"
  },
- "2026-12-31_kennesaw-st_western-kentucky": {
-  "away": "western-kentucky",
-  "date": "2026-12-31",
-  "home": "kennesaw-st",
-  "lines": {
-   "Bovada": {
-    "open": 1.5,
-    "spread": 1.5,
-    "total": 157.0
-   },
-   "Draft Kings": {
-    "open": 1.5,
-    "spread": 1.5,
-    "total": 157.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-31T22:57:54Z",
-  "start": "2026-12-31T23:00:00.000Z"
- },
  "2026-12-31_north-texas_wichita-st": {
   "away": "north-texas",
   "date": "2026-12-31",
@@ -127,7 +107,7 @@
    "Bovada": {
     "open": 8.0,
     "spread": 9.0,
-    "total": 150.0
+    "total": 150.5
    },
    "Draft Kings": {
     "open": 8.5,
@@ -136,7 +116,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:59:31Z",
+  "savedAt": "2027-01-01T01:14:44Z",
   "start": "2027-01-01T01:30:00.000Z"
  }
 }
