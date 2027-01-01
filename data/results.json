@@ -2937,6 +2937,7 @@
 {"date":"2026-12-31","home":"howard","away":"non-d1-opponent","neutral":false,"homeScore":100,"awayScore":69,"line":null,"ts":"2026-12-31T21:26:16.000Z"},
 {"date":"2026-12-31","home":"jacksonville-st","away":"middle-tennessee","neutral":false,"homeScore":62,"awayScore":61,"line":1.0,"ts":"2026-12-31T23:58:16.000Z"},
 {"date":"2026-12-31","home":"james-madison","away":"arkansas-st","neutral":false,"homeScore":96,"awayScore":93,"line":-3.0,"ts":"2026-12-31T21:41:23.000Z"},
+{"date":"2026-12-31","home":"kennesaw-st","away":"western-kentucky","neutral":false,"homeScore":61,"awayScore":65,"line":-1.5,"ts":"2027-01-01T01:14:25.000Z"},
 {"date":"2026-12-31","home":"lipscomb","away":"west-georgia","neutral":false,"homeScore":83,"awayScore":74,"line":-6.0,"ts":"2026-12-31T22:27:05.000Z"},
 {"date":"2026-12-31","home":"long-beach-st","away":"uc-irvine","neutral":false,"homeScore":51,"awayScore":59,"line":8.5,"ts":"2027-01-01T00:59:07.000Z"},
 {"date":"2026-12-31","home":"marshall","away":"south-alabama","neutral":false,"homeScore":70,"awayScore":73,"line":-8.0,"ts":"2026-12-31T23:12:49.000Z"},
