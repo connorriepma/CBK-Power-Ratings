@@ -38379,6 +38379,18 @@
    }
   }
  },
+ "2026-12-31_cal-st-fullerton_uc-san-diego": {
+  "away": "uc-san-diego",
+  "date": "2026-12-31",
+  "home": "cal-st-fullerton",
+  "lines": {
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -6.5,
+    "total": 165.5
+   }
+  }
+ },
  "2026-12-31_cal-st-northridge_sacramento-st": {
   "away": "cal-st-northridge",
   "date": "2026-12-31",
@@ -38459,6 +38471,23 @@
    }
   }
  },
+ "2026-12-31_creighton_marquette": {
+  "away": "marquette",
+  "date": "2026-12-31",
+  "home": "creighton",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 147.5
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": -1.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-31_drexel_william-mary": {
   "away": "drexel",
   "date": "2026-12-31",
@@ -38485,6 +38514,23 @@
     "open": 4.5,
     "spread": 4.5,
     "total": 139.5
+   }
+  }
+ },
+ "2026-12-31_eastern-kentucky_west-florida": {
+  "away": "eastern-kentucky",
+  "date": "2026-12-31",
+  "home": "west-florida",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.0,
+    "total": 148.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 148.5
    }
   }
  },
