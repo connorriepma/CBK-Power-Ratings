@@ -38522,6 +38522,23 @@
    }
   }
  },
+ "2026-12-31_cornell_gonzaga": {
+  "away": "cornell",
+  "date": "2026-12-31",
+  "home": "gonzaga",
+  "lines": {
+   "Bovada": {
+    "open": -33.0,
+    "spread": -32.5,
+    "total": 164.5
+   },
+   "Draft Kings": {
+    "open": -33.5,
+    "spread": -32.5,
+    "total": 165.5
+   }
+  }
+ },
  "2026-12-31_creighton_marquette": {
   "away": "marquette",
   "date": "2026-12-31",
