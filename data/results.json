@@ -2935,6 +2935,7 @@
 {"date":"2026-12-31","home":"florida-atlantic","away":"charlotte","neutral":false,"homeScore":82,"awayScore":77,"line":1.5,"ts":"2027-01-01T01:29:29.000Z"},
 {"date":"2026-12-31","home":"georgia-southern","away":"louisiana","neutral":false,"homeScore":77,"awayScore":74,"line":-1.5,"ts":"2026-12-31T22:42:18.000Z"},
 {"date":"2026-12-31","home":"georgia-st","away":"southern-miss","neutral":false,"homeScore":82,"awayScore":64,"line":-6.5,"ts":"2026-12-31T21:26:16.000Z"},
+{"date":"2026-12-31","home":"gonzaga","away":"cornell","neutral":false,"homeScore":112,"awayScore":66,"line":-25.5,"buy":4.0,"ts":"2027-01-01T03:14:47.000Z"},
 {"date":"2026-12-31","home":"hampton","away":"non-d1-opponent","neutral":false,"homeScore":88,"awayScore":73,"line":null,"ts":"2026-12-31T21:26:16.000Z"},
 {"date":"2026-12-31","home":"howard","away":"non-d1-opponent","neutral":false,"homeScore":100,"awayScore":69,"line":null,"ts":"2026-12-31T21:26:16.000Z"},
 {"date":"2026-12-31","home":"jacksonville-st","away":"middle-tennessee","neutral":false,"homeScore":62,"awayScore":61,"line":1.0,"ts":"2026-12-31T23:58:16.000Z"},
