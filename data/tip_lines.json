@@ -56,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:44:13Z",
+  "savedAt": "2027-01-01T00:59:16Z",
   "start": "2027-01-01T01:00:00.000Z"
  },
  "2026-12-31_idaho_utah-tech": {
@@ -76,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:44:13Z",
+  "savedAt": "2027-01-01T00:59:16Z",
   "start": "2027-01-01T01:00:00.000Z"
  },
  "2026-12-31_kennesaw-st_western-kentucky": {
@@ -146,8 +146,8 @@
   "lines": {
    "Bovada": {
     "open": -10.0,
-    "spread": -9.0,
-    "total": 146.5
+    "spread": -9.5,
+    "total": 147.0
    },
    "Draft Kings": {
     "open": -9.5,
@@ -156,7 +156,27 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:44:13Z",
+  "savedAt": "2027-01-01T00:59:16Z",
   "start": "2027-01-01T01:00:00.000Z"
+ },
+ "2026-12-31_southern-indiana_tennessee-st": {
+  "away": "tennessee-st",
+  "date": "2026-12-31",
+  "home": "southern-indiana",
+  "lines": {
+   "Bovada": {
+    "open": 8.0,
+    "spread": 9.0,
+    "total": 150.0
+   },
+   "Draft Kings": {
+    "open": 8.5,
+    "spread": 9.5,
+    "total": 150.5
+   }
+  },
+  "phase": "pre",
+  "savedAt": "2027-01-01T00:59:16Z",
+  "start": "2027-01-01T01:30:00.000Z"
  }
 }
