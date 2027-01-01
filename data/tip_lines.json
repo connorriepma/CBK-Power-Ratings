@@ -19,26 +19,6 @@
   "savedAt": "2026-12-31T23:58:52Z",
   "start": "2027-01-01T00:00:00.000Z"
  },
- "2026-12-31_cal-poly_uc-riverside": {
-  "away": "cal-poly",
-  "date": "2026-12-31",
-  "home": "uc-riverside",
-  "lines": {
-   "Bovada": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 162.5
-   },
-   "Draft Kings": {
-    "open": -1.5,
-    "spread": -1.5,
-    "total": 162.5
-   }
-  },
-  "phase": "pre",
-  "savedAt": "2026-12-31T21:57:15Z",
-  "start": "2026-12-31T22:00:00.000Z"
- },
  "2026-12-31_charlotte_florida-atlantic": {
   "away": "charlotte",
   "date": "2026-12-31",
@@ -76,7 +56,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:29:09Z",
+  "savedAt": "2027-01-01T00:44:13Z",
   "start": "2027-01-01T01:00:00.000Z"
  },
  "2026-12-31_idaho_utah-tech": {
@@ -96,7 +76,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:29:09Z",
+  "savedAt": "2027-01-01T00:44:13Z",
   "start": "2027-01-01T01:00:00.000Z"
  },
  "2026-12-31_kennesaw-st_western-kentucky": {
@@ -176,7 +156,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T00:29:09Z",
+  "savedAt": "2027-01-01T00:44:13Z",
   "start": "2027-01-01T01:00:00.000Z"
  }
 }
