@@ -43449,5 +43449,12 @@
   "away": "Georgia St",
   "neutral": false,
   "conf": true
+ },
+ {
+  "date": "2027-01-15",
+  "home": "USC Upstate",
+  "away": "Non D1 Opponent",
+  "neutral": false,
+  "conf": false
  }
 ]
