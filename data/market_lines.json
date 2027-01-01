@@ -38367,6 +38367,23 @@
    }
   }
  },
+ "2026-12-31_butler_uconn": {
+  "away": "uconn",
+  "date": "2026-12-31",
+  "home": "butler",
+  "lines": {
+   "Bovada": {
+    "open": 8.0,
+    "spread": 9.5,
+    "total": 142.5
+   },
+   "Draft Kings": {
+    "open": 9.5,
+    "spread": 10.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-31_cal-poly_uc-riverside": {
   "away": "cal-poly",
   "date": "2026-12-31",
