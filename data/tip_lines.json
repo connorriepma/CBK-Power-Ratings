@@ -7,16 +7,16 @@
    "Bovada": {
     "open": 1.0,
     "spread": 1.5,
-    "total": 134.0
+    "total": 134.5
    },
    "Draft Kings": {
     "open": 1.5,
     "spread": 1.5,
-    "total": 134.5
+    "total": 133.5
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T21:43:46Z",
+  "savedAt": "2027-01-01T21:58:52Z",
   "start": "2027-01-01T22:00:00.000Z"
  },
  "2027-01-01_charleston-southern_longwood": {
@@ -36,7 +36,7 @@
    }
   },
   "phase": "pre",
-  "savedAt": "2027-01-01T21:43:46Z",
+  "savedAt": "2027-01-01T21:58:52Z",
   "start": "2027-01-01T22:00:00.000Z"
  },
  "2027-01-01_drake_murray-st": {
