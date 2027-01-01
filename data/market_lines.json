@@ -38682,6 +38682,23 @@
    }
   }
  },
+ "2026-12-31_long-beach-st_uc-irvine": {
+  "away": "uc-irvine",
+  "date": "2026-12-31",
+  "home": "long-beach-st",
+  "lines": {
+   "Bovada": {
+    "open": 10.5,
+    "spread": 10.0,
+    "total": 142.0
+   },
+   "Draft Kings": {
+    "open": 9.5,
+    "spread": 9.5,
+    "total": 142.5
+   }
+  }
+ },
  "2026-12-31_louisiana-monroe_old-dominion": {
   "away": "louisiana-monroe",
   "date": "2026-12-31",
@@ -38764,6 +38781,23 @@
     "open": -6.5,
     "spread": -7.5,
     "total": 152.5
+   }
+  }
+ },
+ "2026-12-31_montana_northern-colorado": {
+  "away": "northern-colorado",
+  "date": "2026-12-31",
+  "home": "montana",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 143.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 143.5
    }
   }
  },
