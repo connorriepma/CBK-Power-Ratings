@@ -38471,6 +38471,23 @@
    }
   }
  },
+ "2026-12-31_charlotte_florida-atlantic": {
+  "away": "charlotte",
+  "date": "2026-12-31",
+  "home": "florida-atlantic",
+  "lines": {
+   "Bovada": {
+    "open": 2.0,
+    "spread": 3.0,
+    "total": 151.5
+   },
+   "Draft Kings": {
+    "open": 2.5,
+    "spread": 2.5,
+    "total": 151.5
+   }
+  }
+ },
  "2026-12-31_coastal-carolina_louisiana-tech": {
   "away": "louisiana-tech",
   "date": "2026-12-31",
