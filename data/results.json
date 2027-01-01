@@ -2965,5 +2965,11 @@
 {"date":"2026-12-31","home":"weber-st","away":"northern-arizona","neutral":false,"homeScore":67,"awayScore":81,"line":1.0,"ts":"2026-12-31T23:12:49.000Z"},
 {"date":"2026-12-31","home":"west-florida","away":"eastern-kentucky","neutral":false,"homeScore":69,"awayScore":70,"line":0.5,"ot":1,"ts":"2027-01-01T00:28:34.000Z"},
 {"date":"2026-12-31","home":"wichita-st","away":"north-texas","neutral":false,"homeScore":80,"awayScore":78,"line":-11.5,"ts":"2027-01-01T03:29:51.000Z"},
-{"date":"2026-12-31","home":"william-mary","away":"drexel","neutral":false,"homeScore":90,"awayScore":76,"line":-8.0,"ts":"2026-12-31T21:26:16.000Z"}
+{"date":"2026-12-31","home":"william-mary","away":"drexel","neutral":false,"homeScore":90,"awayScore":76,"line":-8.0,"ts":"2026-12-31T21:26:16.000Z"},
+{"date":"2027-01-01","home":"manhattan","away":"merrimack","neutral":false,"homeScore":68,"awayScore":72,"line":2.5,"ts":"2027-01-01T21:43:38.000Z"},
+{"date":"2027-01-01","home":"marist","away":"canisius","neutral":false,"homeScore":82,"awayScore":54,"line":-9.5,"ts":"2027-01-01T21:43:38.000Z"},
+{"date":"2027-01-01","home":"quinnipiac","away":"saint-peter-s","neutral":false,"homeScore":61,"awayScore":60,"line":-4.0,"ts":"2027-01-01T21:43:38.000Z"},
+{"date":"2027-01-01","home":"sacred-heart","away":"niagara","neutral":false,"homeScore":89,"awayScore":72,"line":-4.0,"ts":"2027-01-01T21:43:38.000Z"},
+{"date":"2027-01-01","home":"usc-upstate","away":"unc-asheville","neutral":false,"homeScore":76,"awayScore":68,"line":0.5,"ts":"2027-01-01T21:43:38.000Z"},
+{"date":"2027-01-01","home":"winthrop","away":"gardner-webb","neutral":false,"homeScore":90,"awayScore":72,"line":-7.5,"ts":"2027-01-01T21:43:38.000Z"}
 ]
