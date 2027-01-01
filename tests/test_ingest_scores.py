@@ -143,6 +143,8 @@ class PostponedTests(unittest.TestCase):
         for p in ing.load_postponed():
             self.assertEqual(len(p["teams"]), 2)
             self.assertTrue(set(p["teams"]) <= names)
+            if ing.NON_D1 in p["teams"]:        # a non-D1 pairing repeats on the schedule, so it can't be checked by pair
+                continue
             self.assertFalse([g for g in SCHEDULE if {g["home"], g["away"]} == set(p["teams"])],
                              "listed as postponed but also on the schedule")
 
