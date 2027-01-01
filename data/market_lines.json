@@ -38367,6 +38367,23 @@
    }
   }
  },
+ "2026-12-31_cal-poly_uc-riverside": {
+  "away": "cal-poly",
+  "date": "2026-12-31",
+  "home": "uc-riverside",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 162.5
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 162.5
+   }
+  }
+ },
  "2026-12-31_cal-st-bakersfield_utah-valley": {
   "away": "cal-st-bakersfield",
   "date": "2026-12-31",
