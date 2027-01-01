@@ -1093,5 +1093,19 @@
   "line": 1.5,
   "modelLine": -1,
   "ts": "2026-12-31T18:48:00.000Z"
+ },
+ {
+  "id": "2027-01-01_canisius_marist_canisius",
+  "gameId": "2027-01-01_canisius_marist",
+  "date": "2027-01-01",
+  "home": "Marist",
+  "away": "Canisius",
+  "neutral": false,
+  "pick": "Canisius",
+  "type": "spread",
+  "line": 12.5,
+  "modelLine": 9.5,
+  "ts": "2027-01-01T06:52:00.000Z",
+  "flag": "Canisius has run 7.4 pts/game worse than the model's lines (13 games)"
  }
 ]
