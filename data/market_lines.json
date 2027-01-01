@@ -39039,6 +39039,23 @@
    }
   }
  },
+ "2027-01-01_presbyterian_radford": {
+  "away": "presbyterian",
+  "date": "2027-01-01",
+  "home": "radford",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 139.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": -1.5,
+    "total": 139.5
+   }
+  }
+ },
  "2027-01-01_quinnipiac_saint-peter-s": {
   "away": "saint-peter-s",
   "date": "2027-01-01",
