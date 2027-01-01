@@ -38869,6 +38869,23 @@
    }
   }
  },
+ "2026-12-31_north-texas_wichita-st": {
+  "away": "north-texas",
+  "date": "2026-12-31",
+  "home": "wichita-st",
+  "lines": {
+   "Bovada": {
+    "open": -10.0,
+    "spread": -9.5,
+    "total": 147.0
+   },
+   "Draft Kings": {
+    "open": -9.5,
+    "spread": -9.5,
+    "total": 147.5
+   }
+  }
+ },
  "2026-12-31_northern-arizona_weber-st": {
   "away": "northern-arizona",
   "date": "2026-12-31",
