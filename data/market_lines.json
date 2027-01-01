@@ -38953,5 +38953,107 @@
     "total": 150.5
    }
   }
+ },
+ "2027-01-01_canisius_marist": {
+  "away": "canisius",
+  "date": "2027-01-01",
+  "home": "marist",
+  "lines": {
+   "Bovada": {
+    "open": -11.5,
+    "spread": -13.5,
+    "total": 133.0
+   },
+   "Draft Kings": {
+    "open": -12.5,
+    "spread": -13.5,
+    "total": 133.5
+   }
+  }
+ },
+ "2027-01-01_gardner-webb_winthrop": {
+  "away": "gardner-webb",
+  "date": "2027-01-01",
+  "home": "winthrop",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 157.0
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -5.5,
+    "total": 156.5
+   }
+  }
+ },
+ "2027-01-01_manhattan_merrimack": {
+  "away": "merrimack",
+  "date": "2027-01-01",
+  "home": "manhattan",
+  "lines": {
+   "Bovada": {
+    "open": 3.5,
+    "spread": 4.5,
+    "total": 133.5
+   },
+   "Draft Kings": {
+    "open": 3.5,
+    "spread": 4.5,
+    "total": 132.5
+   }
+  }
+ },
+ "2027-01-01_niagara_sacred-heart": {
+  "away": "niagara",
+  "date": "2027-01-01",
+  "home": "sacred-heart",
+  "lines": {
+   "Bovada": {
+    "open": -4.5,
+    "spread": -6.0,
+    "total": 153.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -5.5,
+    "total": 153.5
+   }
+  }
+ },
+ "2027-01-01_quinnipiac_saint-peter-s": {
+  "away": "saint-peter-s",
+  "date": "2027-01-01",
+  "home": "quinnipiac",
+  "lines": {
+   "Bovada": {
+    "open": -3.5,
+    "spread": -4.0,
+    "total": 131.5
+   },
+   "Draft Kings": {
+    "open": -4.5,
+    "spread": -4.5,
+    "total": 131.5
+   }
+  }
+ },
+ "2027-01-01_unc-asheville_usc-upstate": {
+  "away": "unc-asheville",
+  "date": "2027-01-01",
+  "home": "usc-upstate",
+  "lines": {
+   "Bovada": {
+    "open": -1.5,
+    "spread": 1.0,
+    "total": 144.0
+   },
+   "Draft Kings": {
+    "open": -1.5,
+    "spread": 1.5,
+    "total": 143.5
+   }
+  }
  }
 }
