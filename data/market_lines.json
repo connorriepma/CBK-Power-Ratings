@@ -38971,6 +38971,23 @@
    }
   }
  },
+ "2027-01-01_drake_murray-st": {
+  "away": "drake",
+  "date": "2027-01-01",
+  "home": "murray-st",
+  "lines": {
+   "Bovada": {
+    "open": -16.5,
+    "spread": -15.5,
+    "total": 156.5
+   },
+   "Draft Kings": {
+    "open": -15.5,
+    "spread": -15.5,
+    "total": 155.5
+   }
+  }
+ },
  "2027-01-01_gardner-webb_winthrop": {
   "away": "gardner-webb",
   "date": "2027-01-01",
