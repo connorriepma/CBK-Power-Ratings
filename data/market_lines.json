@@ -38988,6 +38988,23 @@
    }
   }
  },
+ "2027-01-01_iona_siena": {
+  "away": "iona",
+  "date": "2027-01-01",
+  "home": "siena",
+  "lines": {
+   "Bovada": {
+    "open": -8.5,
+    "spread": -8.0,
+    "total": 165.0
+   },
+   "Draft Kings": {
+    "open": -8.5,
+    "spread": -7.5,
+    "total": 165.5
+   }
+  }
+ },
  "2027-01-01_manhattan_merrimack": {
   "away": "merrimack",
   "date": "2027-01-01",
