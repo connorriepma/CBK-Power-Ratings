@@ -38665,6 +38665,23 @@
    }
   }
  },
+ "2026-12-31_kennesaw-st_western-kentucky": {
+  "away": "western-kentucky",
+  "date": "2026-12-31",
+  "home": "kennesaw-st",
+  "lines": {
+   "Bovada": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 157.0
+   },
+   "Draft Kings": {
+    "open": 1.5,
+    "spread": 1.5,
+    "total": 157.5
+   }
+  }
+ },
  "2026-12-31_lipscomb_west-georgia": {
   "away": "west-georgia",
   "date": "2026-12-31",
