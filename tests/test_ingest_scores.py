@@ -139,7 +139,7 @@ class PostponedTests(unittest.TestCase):
         self.assertEqual((rows[0]["status"], adds), ("NEW", []))
 
     def test_repo_postponed_list_is_valid(self):
-        names = {t["team"] for t in TEAMS}
+        names = {t["team"] for t in TEAMS} | {ing.NON_D1}
         for p in ing.load_postponed():
             self.assertEqual(len(p["teams"]), 2)
             self.assertTrue(set(p["teams"]) <= names)
