@@ -2931,6 +2931,7 @@
 {"date":"2026-12-31","home":"eastern-illinois","away":"se-missouri-st","neutral":false,"homeScore":64,"awayScore":88,"line":0.5,"ts":"2026-12-31T23:43:11.000Z"},
 {"date":"2026-12-31","home":"eastern-washington","away":"southern-utah","neutral":false,"homeScore":93,"awayScore":84,"line":-6.5,"ts":"2027-01-01T00:13:29.000Z"},
 {"date":"2026-12-31","home":"elon","away":"north-carolina-a-t","neutral":false,"homeScore":65,"awayScore":74,"line":-5.5,"ts":"2026-12-31T21:26:16.000Z"},
+{"date":"2026-12-31","home":"florida-atlantic","away":"charlotte","neutral":false,"homeScore":82,"awayScore":77,"line":1.5,"ts":"2027-01-01T01:29:29.000Z"},
 {"date":"2026-12-31","home":"georgia-southern","away":"louisiana","neutral":false,"homeScore":77,"awayScore":74,"line":-1.5,"ts":"2026-12-31T22:42:18.000Z"},
 {"date":"2026-12-31","home":"georgia-st","away":"southern-miss","neutral":false,"homeScore":82,"awayScore":64,"line":-6.5,"ts":"2026-12-31T21:26:16.000Z"},
 {"date":"2026-12-31","home":"hampton","away":"non-d1-opponent","neutral":false,"homeScore":88,"awayScore":73,"line":null,"ts":"2026-12-31T21:26:16.000Z"},
