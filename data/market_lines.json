@@ -39022,6 +39022,23 @@
    }
   }
  },
+ "2027-01-01_fairfield_rider": {
+  "away": "fairfield",
+  "date": "2027-01-01",
+  "home": "rider",
+  "lines": {
+   "Bovada": {
+    "open": 9.5,
+    "spread": 9.5,
+    "total": 138.0
+   },
+   "Draft Kings": {
+    "open": 9.5,
+    "spread": 9.5,
+    "total": 138.5
+   }
+  }
+ },
  "2027-01-01_gardner-webb_winthrop": {
   "away": "gardner-webb",
   "date": "2027-01-01",
