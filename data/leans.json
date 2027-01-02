@@ -1107,5 +1107,71 @@
   "modelLine": 9.5,
   "ts": "2027-01-01T06:52:00.000Z",
   "flag": "Canisius has run 7.4 pts/game worse than the model's lines (13 games)"
+ },
+ {
+  "id": "2027-01-02_chattanooga_the-citadel_the-citadel",
+  "gameId": "2027-01-02_chattanooga_the-citadel",
+  "date": "2027-01-02",
+  "home": "The Citadel",
+  "away": "Chattanooga",
+  "neutral": false,
+  "pick": "The Citadel",
+  "type": "spread",
+  "line": 7.5,
+  "modelLine": 5,
+  "ts": "2027-01-02T00:08:00.000Z"
+ },
+ {
+  "id": "2027-01-02_miami_pittsburgh_pittsburgh",
+  "gameId": "2027-01-02_miami_pittsburgh",
+  "date": "2027-01-02",
+  "home": "Pittsburgh",
+  "away": "Miami",
+  "neutral": false,
+  "pick": "Pittsburgh",
+  "type": "spread",
+  "line": 6.5,
+  "modelLine": 4,
+  "ts": "2027-01-02T00:08:00.000Z"
+ },
+ {
+  "id": "2027-01-02_ucf_utah_ucf",
+  "gameId": "2027-01-02_ucf_utah",
+  "date": "2027-01-02",
+  "home": "UCF",
+  "away": "Utah",
+  "neutral": false,
+  "pick": "UCF",
+  "type": "spread",
+  "line": -10.5,
+  "modelLine": -13,
+  "ts": "2027-01-02T00:08:00.000Z",
+  "flag": "Utah has run 7.4 pts/game worse than the model's lines (14 games)"
+ },
+ {
+  "id": "2027-01-02_george-mason_rhode-island_rhode-island",
+  "gameId": "2027-01-02_george-mason_rhode-island",
+  "date": "2027-01-02",
+  "home": "Rhode Island",
+  "away": "George Mason",
+  "neutral": false,
+  "pick": "Rhode Island",
+  "type": "spread",
+  "line": 3.5,
+  "modelLine": 0,
+  "ts": "2027-01-02T00:08:00.000Z"
+ },
+ {
+  "id": "2027-01-02_smu_virginia_smu",
+  "gameId": "2027-01-02_smu_virginia",
+  "date": "2027-01-02",
+  "home": "Virginia",
+  "away": "SMU",
+  "neutral": false,
+  "pick": "SMU",
+  "type": "spread",
+  "line": 14.5,
+  "modelLine": 12,
+  "ts": "2027-01-02T00:08:00.000Z"
  }
 ]
