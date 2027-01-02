@@ -38988,6 +38988,23 @@
    }
   }
  },
+ "2027-01-01_charleston-southern_longwood": {
+  "away": "charleston-southern",
+  "date": "2027-01-01",
+  "home": "longwood",
+  "lines": {
+   "Bovada": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 162.5
+   },
+   "Draft Kings": {
+    "open": -5.5,
+    "spread": -4.5,
+    "total": 162.5
+   }
+  }
+ },
  "2027-01-01_drake_murray-st": {
   "away": "drake",
   "date": "2027-01-01",
